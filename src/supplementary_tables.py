@@ -18,6 +18,7 @@ from __future__ import annotations
 import numpy as np
 import argparse
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -132,8 +133,8 @@ def main() -> None:
     rel = json.loads((R / "stage_reliability/stage_reliability.json").read_text())
     pooled9 = [{"cohort": "POOLED " + k, **flat(v["pooled"])} for k, v in na.items()]
     pooled9.append({"cohort": "POOLED ca_stage_agesex_neuron_disattenuated", **flat(rel["pooled_partial_disattenuated"])})
-    sheets["S9_stage_reliability"] = pd.concat([pd.DataFrame(pooled9), s9], ignore_index=True)
-    sheets["S10_stage_neuron_adj_null"] = pd.read_csv(R / "stage_neuron_adjusted/stage_neuron_adjusted_null.csv")
+    sheets["S9_casecontrol_neuron_adj"] = pd.concat([pd.DataFrame(pooled9), s9], ignore_index=True)
+    sheets["S10_casecontrol_adj_null"] = pd.read_csv(R / "stage_neuron_adjusted/stage_neuron_adjusted_null.csv")
     fu = json.loads((R / "stage_followups/stage_followups.json").read_text())
     within = pd.DataFrame([{"test": k, **{kk: (str(vv) if isinstance(vv, list) else vv) for kk, vv in v.items()}}
                            for k, v in fu["within_cohort"].items()])
@@ -151,7 +152,7 @@ def main() -> None:
             [pd.DataFrame([{"cohort": "POOLED (4 cohorts)", "metric": k, **flat(v)} for k, v in pp.items()]),
              sheets["S12_null_specificity_matched"]], ignore_index=True)
     ex = json.loads((R / "stage_extra/stage_extra_report.json").read_text())
-    sheets["S13_stage_extra"] = pd.concat([pd.DataFrame([{"spec": "POOLED " + k.replace("pooled_", ""), **flat(v)}
+    sheets["S13_casecontrol_extra"] = pd.concat([pd.DataFrame([{"spec": "POOLED " + k.replace("pooled_", ""), **flat(v)}
                                                          for k, v in ex.items() if k.startswith("pooled")]),
                                            pd.read_csv(R / "stage_extra/stage_extra_per_cohort.csv")], ignore_index=True)
     nb = json.loads((R / "seaad_neun/seaad_neun_report.json").read_text())["neun_density_beyond"]
@@ -294,7 +295,7 @@ def main() -> None:
                                  "rho": v[spec]["rho"], "p": v[spec]["p"], "ci95": str(v[spec]["ci95"])})
         sheets["S23_msbb_neuropathology"] = pd.DataFrame(rows)
     if (R / "seaad_v11/seaad_regulators_within_type.csv").exists():
-        sheets["S24_seaad_regulators_within_type"] = pd.read_csv(R / "seaad_v11/seaad_regulators_within_type.csv")
+        sheets["S24_seaad_regulators_in_type"] = pd.read_csv(R / "seaad_v11/seaad_regulators_within_type.csv")
         sheets["S24b_seaad_copathology"] = pd.read_csv(R / "seaad_v11/seaad_copathology.csv")
     if (R / "cohort_v11/cohort_followups_v11.json").exists():
         cj = jl("cohort_v11/cohort_followups_v11.json")
@@ -338,31 +339,40 @@ def main() -> None:
     if (R / "bretigea_v12/bretigea_random_r2_v13.json").exists():
         sheets["S26b_bretigea_random_r2"] = pd.DataFrame(json_rows(jl("bretigea_v12/bretigea_random_r2_v13.json")))
 
-    # v15: small composition-independent signal (pooled spike-in, unexplained share, SEA-AD within subclass)
-    if (R / "spike_small_v14/spike_small_signal_power.csv").exists():
-        sheets["S34_small_signal_bulk"] = pd.read_csv(R / "spike_small_v14/spike_small_signal_power.csv")
-        u = jl("spike_small_v14/unexplained_share_v14.json")
-        sheets["S34b_unexplained_share_obs"] = pd.DataFrame(
-            [{"cohort": c, "n_ad": v["n_ad"], "observed_unexplained": v["obs_unexplained"],
-              **{f"{k}_{m}": v[k][m] for k in ("spec", "strength_tertile") for m in ("null_median", "null_q95", "excess_over_median", "p_upper")}}
-             for c, v in u.items()])
+    # small composition-independent signal (pooled spike-in, unexplained share, SEA-AD within subclass)
+    if (R / "small_signal/small_signal_bulk_power.csv").exists():
+        sheets["S34_small_signal_bulk"] = pd.read_csv(R / "small_signal/small_signal_bulk_power.csv")
+        b = jl("small_signal/small_signal_bulk.json")
+        cal = [{"cohort": c, "n_ad": v["n_ad"], "share_target": float(t), "f": v["f_for_share"][t],
+                "achieved_share_median": v["achieved_share_median"][t]} for c, v in b["cohorts"].items() for t in v["f_for_share"]]
+        sheets["S34c_spike_calibration"] = pd.DataFrame(cal)
+        obsrows = [{"cohort": c, "statistic": "rho", "observed": v["obs_rho"], "null_median": v["null_rho_median"],
+                    "p_upper": v["p_upper_rho_obs"]} for c, v in b["cohorts"].items()]
+        obsrows += [{"cohort": "pooled", "statistic": k, "stouffer_p": v["stouffer_p"], "stouffer_sqrt_n_p": v["stouffer_sqrt_n_p"]}
+                    for k, v in b["observed_pooled"].items()]
+        u = jl("small_signal/unexplained_share.json")
+        obsrows += [{"cohort": c, "statistic": "unexplained", "n_ad": v["n_ad"], "observed": v["obs_unexplained"],
+                     **{f"{k}_{m}": v[k][m] for k in ("spec", "strength_tertile") for m in ("null_median", "null_q95", "excess_over_median", "p_upper")}}
+                    for c, v in u.items()]
+        sheets["S34b_observed_tests"] = pd.DataFrame(obsrows)
     wrows, prow = [], []
     for lab in ("MTG", "DLPFC"):
-        f = R / f"seaad_within_v14/within_subclass_v14_{lab}.json"
+        f = R / f"seaad_within/within_subclass_{lab}.json"
         if not f.exists():
             continue
-        w = jl(f"seaad_within_v14/within_subclass_v14_{lab}.json")
+        w = jl(f"seaad_within/within_subclass_{lab}.json")
         for r in w["per_subclass_cps"]:
             for k in ("age_sex", "tech", "supertype"):
                 wrows.append({"region": lab, "subclass": r["subclass"], "n_donors": r.get("n_donors"),
-                              "n_supertypes_used": r.get("n_supertypes_used"), "adjustment": k,
+                              "n_supertypes_used": r.get("n_supertypes_used"),
+                              "supertype_pc_variance_share": r.get("supertype_pc_variance_share"), "adjustment": k,
                               "partial_rho_cps": r[k]["partial_rho"], "null_median": r[k]["null_median"],
                               "null_q025": r[k]["null_q025_q975"][0], "null_q975": r[k]["null_q025_q975"][1],
-                              "p_two_sided": r[k]["p_two_sided"], "p_upper": r[k]["p_upper"]})
+                              "p_two_sided": r[k]["p_two_sided"]})
         for k, v in w["concordance"].items():
-            wrows.append({"region": lab, "subclass": f"concordance_{k}", "adjustment": "none", "partial_rho_cps": v["observed"],
-                          "null_median": v["null_median"], "null_q025": v["null_q05_q95"][0], "null_q975": v["null_q05_q95"][1],
-                          "p_upper": v["p_upper"], "p_two_sided": None})
+            wrows.append({"region": lab, "subclass": f"concordance_{k} (descriptive)", "adjustment": "tech residual",
+                          "partial_rho_cps": v["observed"], "null_median": v["null_median"],
+                          "null_q025": v["null_q05_q95"][0], "null_q975": v["null_q05_q95"][1]})
         for r in w["power"]:
             prow.append({"region": lab, **r})
     if wrows:
@@ -370,16 +380,18 @@ def main() -> None:
         sheets["S35b_within_subclass_power"] = pd.DataFrame(prow)
 
     titles = {
-        "S34": "Small composition-independent signal in the bulk cohorts (v15): detection rate by share of C-A variance for the neuron "
-               "coupling and the share of C-A variance not explained by five cell scores, per cohort and pooled (Stouffer, unweighted and "
-               "sqrt(n)-weighted), 200 spiked replicates against 500 specificity-matched sets; sheet b: observed unexplained share against "
-               "1,000 specificity- and strength-matched sets",
+        "S34": "Power for a small composition-independent component in the bulk cohorts: detection rate (with Monte Carlo SE) by share "
+               "of C-A score variance for the neuron coupling and the share of C-A variance not explained by five cell scores, per cohort "
+               "and pooled (Stouffer, unweighted and sqrt(n)-weighted; p capped at N/(N+1)); 400 random specificity-matched "
+               "pseudo-classifiers spiked per level against 1,000 specificity-matched sets, so size is nominal; share = var(change)/var(spiked "
+               "score); sheet b: observed classifier tests per cohort and pooled; sheet c: calibration of the spike (f) and achieved shares",
         "S35": "SEA-AD single subclasses (MTG 84 donors, DLPFC 80 donors): partial Spearman of the subclass C-A score with CPS (age, sex; "
-               "+ RIN, PMI, pH; + supertype proportions) against 1,000 expression-matched random gene sets (same genes in every subclass), "
-               "means over neuronal and non-neuronal subclasses, cross-subclass concordance (null 5th-95th percentiles); sheet b: power for a "
-               "CPS-aligned component added to 100 random-gene baselines",
+               "+ RIN, PMI, pH; + first two principal components of centred-log-ratio supertype proportions) against 1,000 expression-matched "
+               "random gene sets (same genes in every subclass), two-sided; means over neuronal and non-neuronal subclasses; cross-subclass "
+               "concordance after removing RIN, PMI and pH (descriptive only; the null is not matched for it); sheet b: power for a "
+               "CPS-aligned component added to 100 separate random-gene baselines, per covariate set",
         "S21": "Spike-in positive control in the real cohorts: observed coupling against matched nulls, strata coverage; sheet b: grid "
-               "of spiked signal sizes with detection rates (upper limits and power are in the spike-in bound table)",
+               "of spiked signal sizes with detection rates (upper limits and power are in {{S31}})",
         "S23": "MSBB (GSE84422) subject-level tangle density sum, CERAD sum, neuritic plaque density, Braak stage and CDR: all subjects, "
                "AD (CERAD) and AD with CDR >= 1; neuron score vs pH and PMI",
         "S24": "SEA-AD within-cell-type expression of the Neff key regulators against the all-nuclei C-A score, CPS and Braak stage "
@@ -392,7 +404,7 @@ def main() -> None:
         "S27": "Direction of the classifier per cell-type class: observed coupling, class-mean centroid rows, within-class permutation and random "
                "signs of centroid rows; C1-C2 and B1-B2 contrasts against cell scores and their within-class and specificity-matched nulls. "
                "The specificity-matched rows here come from a separate run with its own seed (500 sets); the canonical specificity-matched "
-               "null for the C-A score is the specificity-matched null table",
+               "null for the C-A score is in {{S12}}",
         "S33": "De novo subtyping of AD samples per independent cohort (1,500 highest-MAD genes, marker genes removed; consensus NMF and "
                "k-means on 10 PCs, k = 2-4; unadjusted and after regressing out five cell scores): eta2 of the neuron score, cross-validated "
                "balanced accuracy of labels from five cell scores against 100 expression-matched random-gene score sets drawn outside the "
@@ -438,15 +450,16 @@ def main() -> None:
            "S19": "S18", "S6": "S19", "S20": "S20"}
     def ren(k):
         t = k.split("_")[0]
-        base, suf = (t[:-1], t[-1]) if t[-1] == "b" else (t, "")
+        base, suf = (t[:-1], t[-1]) if t[-1] in "bc" else (t, "")
         return REN[base] + suf + k[len(t):]
     if a.ren is not None:
         REN = json.loads(a.ren.read_text())
-    titles = {REN[k]: v for k, v in titles.items() if k in REN}
-    sheets = {k: v for k, v in sheets.items() if k.split("_")[0].rstrip("b") in REN}
+    titles = {REN[k]: re.sub(r"\{\{(S\d+)\}\}", lambda m: "Supplementary Table " + REN.get(m.group(1), m.group(1)), v)
+              for k, v in titles.items() if k in REN}
+    sheets = {k: v for k, v in sheets.items() if k.split("_")[0].rstrip("bc") in REN}
     sheets = {ren(k): v for k, v in sheets.items()}
-    sheets = dict(sorted(sheets.items(), key=lambda kv: (int(kv[0].split("_")[0].rstrip("b")[1:]), kv[0])))
-    readme = pd.DataFrame([{"sheet": k, "table": k.split("_")[0], "title": titles.get(k.split("_")[0].rstrip("b"), "")} for k in sheets])
+    sheets = dict(sorted(sheets.items(), key=lambda kv: (int(kv[0].split("_")[0].rstrip("bc")[1:]), kv[0])))
+    readme = pd.DataFrame([{"sheet": k, "table": k.split("_")[0], "title": titles.get(k.split("_")[0].rstrip("bc"), "")} for k in sheets])
     readme = pd.concat([pd.DataFrame([{"sheet": "README", "table": "", "title":
                         "rho = Spearman or partial Spearman; ci95_hksj = Hartung-Knapp CI; pi95 = 95% prediction interval; "
                         "p_empirical = (k+1)/(N+1), one-sided; se_boot = bootstrap SE of Fisher z"}]), readme], ignore_index=True)

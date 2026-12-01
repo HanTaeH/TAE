@@ -1,10 +1,10 @@
-"""Observed share of C-A variance not explained by the five marker scores, against matched nulls (v14).
+"""Observed share of C-A variance not explained by the five marker scores, against matched nulls (observed test).
 
-Companion to spike_small_signal_v14.py: the observed test only, with 1,000 sets per null and both the
+Companion to small_signal_bulk.py: the observed test only, with 1,000 sets per null and both the
 specificity-matched (expression decile x specificity class) and strength-matched (expression tertile x 1-unit
 log2 neuron-to-glia bins) nulls.
 
-Usage: python unexplained_share_v14.py --data <raw> --ref <seaad_mtg_reference.csv.gz> --out <dir>
+Usage: python unexplained_share.py --data <raw> --ref <seaad_mtg_reference.csv.gz> --out <dir>
 """
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ from classifier_specificity import NEURONAL
 from gse33000_null_followup import draw
 from meta_reanalysis import ca_score
 from pilot_gse33000 import CELL_MARKERS, NEURON_MARKERS, SEED, zscore_rows
-from spike_small_signal_v14 import COH, cell_matrix, unexplained
+from small_signal_bulk import COH, cell_matrix, unexplained
 from validate_cohorts import cohorts
 
 
@@ -63,7 +63,7 @@ def main() -> None:
                       "p_upper": round(float(((nv >= obs).sum() + 1) / (len(nv) + 1)), 4)}
         out[cname] = row
         print(cname, json.dumps(row), flush=True)
-    (a.out / "unexplained_share_v14.json").write_text(json.dumps(out, indent=2))
+    (a.out / "unexplained_share.json").write_text(json.dumps(out, indent=2))
 
 
 if __name__ == "__main__":

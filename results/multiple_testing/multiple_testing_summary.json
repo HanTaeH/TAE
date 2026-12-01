@@ -1,12 +1,12 @@
 {
-  "n_tests": 2428,
+  "n_tests": 2530,
   "by_family": {
     "exploratory": {
-      "n": 2377,
+      "n": 2479,
       "n_adjusted_for_neuron": 126,
-      "n_p05": 911,
-      "n_q05_family": 673,
-      "n_q05_global": 673
+      "n_p05": 947,
+      "n_q05_family": 697,
+      "n_q05_global": 697
     },
     "primary": {
       "n": 2,

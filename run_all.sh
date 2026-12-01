@@ -106,15 +106,15 @@ done; wait
 python3 denovo_clustering_v13.py --data "$DATA" --out "$OUT/denovo_v13" --merge
 python3 bretigea_random_r2_v13.py --data "$DATA" --out "$OUT/bretigea_v12"
 python3 scheme_overview_v13.py --res "$OUT" --out "$OUT/figures"
-# v15: smaller signals - pooled spike-in and unexplained share (bulk), SEA-AD single subclasses (MTG; DLPFC donor objects
+# smaller signals - unexplained share and pseudo-classifier spike-in power, alone and pooled (bulk), SEA-AD single subclasses (MTG; DLPFC donor objects
 # aggregated from the public bucket, about 1 h)
-python3 spike_small_signal_v14.py --data "$DATA" --ref "$REF_DIR/seaad_mtg_reference.csv.gz" --out "$OUT/spike_small_v14"
-python3 unexplained_share_v14.py --data "$DATA" --ref "$REF_DIR/seaad_mtg_reference.csv.gz" --out "$OUT/spike_small_v14"
+python3 unexplained_share.py --data "$DATA" --ref "$REF_DIR/seaad_mtg_reference.csv.gz" --out "$OUT/small_signal"
+python3 small_signal_bulk.py --data "$DATA" --ref "$REF_DIR/seaad_mtg_reference.csv.gz" --out "$OUT/small_signal"
 [ -f "$REF_DIR/donors_dfc_all/donor_meta.csv" ] || for i in 0 1 2; do
   python3 seaad_donor_aggregate.py --out "$REF_DIR/donors_dfc_all" --prefix PFC/RNAseq/donors_objects/ --shard $i/3 --tmp "/tmp/seaad_dl_$i" &
 done; wait
-python3 seaad_within_subclass_v14.py --donors "$REF_DIR/donors" --cps "$REF_DIR/Global_and_Local_CPS.20260105.csv" --data "$DATA" --out "$OUT/seaad_within_v14" --label MTG
-python3 seaad_within_subclass_v14.py --donors "$REF_DIR/donors_dfc_all" --cps "$REF_DIR/Global_and_Local_CPS.20260105.csv" --data "$DATA" --out "$OUT/seaad_within_v14" --label DLPFC
+python3 seaad_within_subclass.py --donors "$REF_DIR/donors" --cps "$REF_DIR/Global_and_Local_CPS.20260105.csv" --data "$DATA" --out "$OUT/seaad_within" --label MTG
+python3 seaad_within_subclass.py --donors "$REF_DIR/donors_dfc_all" --cps "$REF_DIR/Global_and_Local_CPS.20260105.csv" --data "$DATA" --out "$OUT/seaad_within" --label DLPFC
 # figures (Fig. 1a and 2-5, S1, S3) and the literature flow (Fig. S2)
 python3 main_figures.py "$OUT" "$OUT/figures"
 python3 prisma_plot.py "$OUT/literature/prisma_counts.json" "$OUT/figures/FigS2_prisma.png"
@@ -128,6 +128,6 @@ fi
 python3 multiple_testing.py "$OUT"
 MS=${MS:-$(cd .. && pwd)/manuscript}
 mkdir -p "$OUT/manuscript"
-python3 manuscript_tokens.py --src "$MS/draft_v15_src_2026-12-01.md" --out "$OUT/manuscript/draft_v15.md" --ren "$OUT/supplementary/ren_v15.json" \
-  --extra "$MS/Supplementary_Note_v15_src_2026-12-01.md" "$OUT/manuscript/Supplementary_Note_v15.md"
-python3 supplementary_tables.py --res "$OUT" --ren "$OUT/supplementary/ren_v15.json" --out "$OUT/supplementary/Supplementary_Tables_v15.xlsx"
+python3 manuscript_tokens.py --src "$MS/draft_v16_src_2026-12-01.md" --out "$OUT/manuscript/draft_v16.md" --ren "$OUT/supplementary/ren_v16.json" \
+  --extra "$MS/Supplementary_Note_v16_src_2026-12-01.md" "$OUT/manuscript/Supplementary_Note_v16.md"
+python3 supplementary_tables.py --res "$OUT" --ren "$OUT/supplementary/ren_v16.json" --out "$OUT/supplementary/Supplementary_Tables_v16.xlsx"

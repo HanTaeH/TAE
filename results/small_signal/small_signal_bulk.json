@@ -1,0 +1,263 @@
+{
+  "design": "spike into random specificity-matched pseudo-classifiers; share = var(change)/var(spiked)",
+  "reps": 400,
+  "n_null": 1000,
+  "cohorts": {
+    "GSE33000_PFC": {
+      "n_ad": 310,
+      "obs_rho": -0.928,
+      "obs_unexplained": 0.175,
+      "null_rho_median": -0.891,
+      "null_unexplained_median": 0.227,
+      "p_upper_rho_obs": 0.998,
+      "p_upper_unexplained_obs": 0.988,
+      "f_for_share": {
+        "0.0": 0.0,
+        "0.01": 0.0083,
+        "0.02": 0.0117,
+        "0.03": 0.0143,
+        "0.04": 0.0169,
+        "0.05": 0.0195,
+        "0.06": 0.0214,
+        "0.08": 0.0249,
+        "0.1": 0.0283,
+        "0.12": 0.0314,
+        "0.15": 0.0356,
+        "0.2": 0.0426,
+        "0.25": 0.0495,
+        "0.3": 0.0564
+      },
+      "achieved_share_median": {
+        "0.0": 0.0,
+        "0.01": 0.009,
+        "0.02": 0.018,
+        "0.03": 0.027,
+        "0.04": 0.037,
+        "0.05": 0.049,
+        "0.06": 0.058,
+        "0.08": 0.078,
+        "0.1": 0.097,
+        "0.12": 0.118,
+        "0.15": 0.143,
+        "0.2": 0.197,
+        "0.25": 0.25,
+        "0.3": 0.293
+      }
+    },
+    "GSE132903_MTG": {
+      "n_ad": 97,
+      "obs_rho": -0.921,
+      "obs_unexplained": 0.115,
+      "null_rho_median": -0.861,
+      "null_unexplained_median": 0.138,
+      "p_upper_rho_obs": 0.9261,
+      "p_upper_unexplained_obs": 0.7822,
+      "f_for_share": {
+        "0.0": 0.0,
+        "0.01": 0.007,
+        "0.02": 0.0103,
+        "0.03": 0.0124,
+        "0.04": 0.0144,
+        "0.05": 0.0164,
+        "0.06": 0.0185,
+        "0.08": 0.0218,
+        "0.1": 0.0247,
+        "0.12": 0.0276,
+        "0.15": 0.0318,
+        "0.2": 0.0383,
+        "0.25": 0.0449,
+        "0.3": 0.0518
+      },
+      "achieved_share_median": {
+        "0.0": 0.0,
+        "0.01": 0.009,
+        "0.02": 0.02,
+        "0.03": 0.028,
+        "0.04": 0.036,
+        "0.05": 0.047,
+        "0.06": 0.059,
+        "0.08": 0.079,
+        "0.1": 0.1,
+        "0.12": 0.12,
+        "0.15": 0.147,
+        "0.2": 0.198,
+        "0.25": 0.262,
+        "0.3": 0.305
+      }
+    },
+    "GSE118553_Temporal_Cortex": {
+      "n_ad": 52,
+      "obs_rho": -0.85,
+      "obs_unexplained": 0.12,
+      "null_rho_median": -0.838,
+      "null_unexplained_median": 0.17,
+      "p_upper_rho_obs": 0.5804,
+      "p_upper_unexplained_obs": 0.9291,
+      "f_for_share": {
+        "0.0": 0.0,
+        "0.01": 0.0091,
+        "0.02": 0.0126,
+        "0.03": 0.0156,
+        "0.04": 0.0186,
+        "0.05": 0.0211,
+        "0.06": 0.0231,
+        "0.08": 0.0272,
+        "0.1": 0.031,
+        "0.12": 0.0342,
+        "0.15": 0.0391,
+        "0.2": 0.0472,
+        "0.25": 0.0551,
+        "0.3": 0.0629
+      },
+      "achieved_share_median": {
+        "0.0": 0.0,
+        "0.01": 0.01,
+        "0.02": 0.019,
+        "0.03": 0.029,
+        "0.04": 0.042,
+        "0.05": 0.054,
+        "0.06": 0.059,
+        "0.08": 0.084,
+        "0.1": 0.1,
+        "0.12": 0.125,
+        "0.15": 0.161,
+        "0.2": 0.211,
+        "0.25": 0.273,
+        "0.3": 0.323
+      }
+    },
+    "GSE125583_FG": {
+      "n_ad": 219,
+      "obs_rho": -0.927,
+      "obs_unexplained": 0.151,
+      "null_rho_median": -0.942,
+      "null_unexplained_median": 0.092,
+      "p_upper_rho_obs": 0.1938,
+      "p_upper_unexplained_obs": 0.019,
+      "f_for_share": {
+        "0.0": 0.0,
+        "0.01": 0.0178,
+        "0.02": 0.0255,
+        "0.03": 0.0316,
+        "0.04": 0.0362,
+        "0.05": 0.0408,
+        "0.06": 0.0454,
+        "0.08": 0.0534,
+        "0.1": 0.0602,
+        "0.12": 0.0669,
+        "0.15": 0.0768,
+        "0.2": 0.0917,
+        "0.25": 0.1068,
+        "0.3": 0.122
+      },
+      "achieved_share_median": {
+        "0.0": 0.0,
+        "0.01": 0.009,
+        "0.02": 0.02,
+        "0.03": 0.029,
+        "0.04": 0.038,
+        "0.05": 0.047,
+        "0.06": 0.057,
+        "0.08": 0.078,
+        "0.1": 0.095,
+        "0.12": 0.115,
+        "0.15": 0.144,
+        "0.2": 0.196,
+        "0.25": 0.249,
+        "0.3": 0.291
+      }
+    }
+  },
+  "summary": {
+    "rho": {
+      "GSE33000_PFC": {
+        "size": 0.055,
+        "share_at_50pct": 0.077,
+        "share_at_80pct": 0.11
+      },
+      "GSE132903_MTG": {
+        "size": 0.033,
+        "share_at_50pct": 0.263,
+        "share_at_80pct": null
+      },
+      "GSE118553_Temporal_Cortex": {
+        "size": 0.04,
+        "share_at_50pct": null,
+        "share_at_80pct": null
+      },
+      "GSE125583_FG": {
+        "size": 0.048,
+        "share_at_50pct": 0.072,
+        "share_at_80pct": 0.105
+      },
+      "stouffer": {
+        "size": 0.05,
+        "share_at_50pct": 0.052,
+        "share_at_80pct": 0.079
+      },
+      "stouffer_sqrt_n": {
+        "size": 0.045,
+        "share_at_50pct": 0.046,
+        "share_at_80pct": 0.071
+      }
+    },
+    "unexpl": {
+      "GSE33000_PFC": {
+        "size": 0.077,
+        "share_at_50pct": 0.053,
+        "share_at_80pct": 0.091
+      },
+      "GSE132903_MTG": {
+        "size": 0.045,
+        "share_at_50pct": 0.108,
+        "share_at_80pct": 0.163
+      },
+      "GSE118553_Temporal_Cortex": {
+        "size": 0.05,
+        "share_at_50pct": 0.124,
+        "share_at_80pct": 0.2
+      },
+      "GSE125583_FG": {
+        "size": 0.048,
+        "share_at_50pct": 0.049,
+        "share_at_80pct": 0.07
+      },
+      "stouffer": {
+        "size": 0.043,
+        "share_at_50pct": 0.035,
+        "share_at_80pct": 0.049
+      },
+      "stouffer_sqrt_n": {
+        "size": 0.043,
+        "share_at_50pct": 0.033,
+        "share_at_80pct": 0.048
+      }
+    }
+  },
+  "observed_pooled": {
+    "rho_spec": {
+      "stouffer_p": 0.9665,
+      "stouffer_sqrt_n_p": 0.9802
+    },
+    "unexpl_spec": {
+      "stouffer_p": 0.8879,
+      "stouffer_sqrt_n_p": 0.8529
+    },
+    "unexpl_spec_all4": {
+      "stouffer_p": 0.8805,
+      "stouffer_sqrt_n_p": 0.8473
+    },
+    "unexpl_strength_tertile_all4": {
+      "stouffer_p": 0.0836,
+      "stouffer_sqrt_n_p": 0.046
+    },
+    "unexpl_spec_without_GSE125583": {
+      "stouffer_p": 0.9944,
+      "stouffer_sqrt_n_p": 0.996
+    },
+    "unexpl_strength_tertile_without_GSE125583": {
+      "stouffer_p": 0.5749,
+      "stouffer_sqrt_n_p": 0.5344
+    }
+  }
+}

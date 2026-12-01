@@ -1,4 +1,4 @@
-"""Composition-free test of the Neff C-A axis within single SEA-AD subclasses, with a spike-in (v14).
+"""Test of the Neff C-A axis within single SEA-AD subclasses, with a spike-in.
 
 Within one subclass (e.g. L2/3 IT neurons, astrocytes) the cell-type composition of a pseudobulk is fixed by
 construction, so any C-A variation between donors is composition-independent (apart from supertype shifts
@@ -14,19 +14,27 @@ in every subclass, as for the classifier):
                  also produce concordance; random genes share them, so the test is against the null, and the
                  observed value is also reported after regressing RIN, PMI and pH out of each subclass score.
 
-T1 is repeated after adding RIN, PMI and brain pH, and after adding the donor's supertype proportions within
-the subclass (supertype composition is the composition left inside a subclass), to the covariates. Because all
-subclasses come from the same donors, subclass p-values are not combined; instead the mean partial rho over
-neuronal and over non-neuronal subclasses is compared with the same mean in the null (the same random genes in
-every subclass, so the dependence is kept).
+T1 is repeated with nested covariate sets: age and sex; + RIN, PMI and brain pH; + the donor's supertype
+make-up within the subclass (supertype composition is the composition left inside a subclass), entered as the
+first two principal components of centred-log-ratio supertype proportions (supertypes with mean share > 2%),
+so that a sum-to-one block of up to 15 proportions does not over-fit 80 donors. Supertype proportions shift
+with progression themselves (they partly mediate it), so this third model is a decomposition - how much of an
+association is carried by supertype make-up - not a test of a separate signal. Because all subclasses come
+from the same donors, subclass p-values are not combined; instead the mean partial rho over neuronal and over
+non-neuronal subclasses is compared with the same mean in the null (the same random genes in every subclass, so
+the dependence is kept). All p-values, per subclass and for the means, are two-sided.
+T2 is computed on scores with RIN, PMI and pH regressed out and is descriptive only: the random genes are
+matched on all-nuclei expression, not within-subclass expression, so the null is not matched for concordance.
 
 Share of variance = var(score with component - score without) / var(score with component).
 Power (no existing signal assumed): for 100 random gene sets from the null, a CPS-aligned component
 f * z(CPS)_j * (C - A)_g (C - A of the inherited centroid rows) is added in every subclass, with f calibrated per
 subclass so that it explains the target share of that subclass's C-A variance; power is the share of sets whose
-statistic then lies beyond the null (two-sided p < 0.05 per subclass; upper tail for the means).
+statistic then lies beyond the null (two-sided p < 0.05), for each covariate set. The power baselines are
+drawn separately from the 1,000 null sets. The test detects only a component aligned with progression; a
+donor-level component unrelated to CPS is outside its scope.
 
-Usage: python seaad_within_subclass_v14.py --donors <dir with npz + donor_meta.csv + genes.txt>
+Usage: python seaad_within_subclass.py --donors <dir with npz + donor_meta.csv + genes.txt>
          --cps Global_and_Local_CPS.20260105.csv --data <raw> --out <dir> [--label MTG]
 """
 from __future__ import annotations
@@ -143,9 +151,17 @@ def main() -> None:
         tech = m[["age", "female", "RIN", "PMI", "Brain pH"]].values
         sp = sup[s].reindex(cols[s]).fillna(0)
         sp = sp.loc[:, sp.mean() > 0.02]
-        spv = sp.values[:, 1:] if sp.shape[1] > 1 else np.zeros((len(cols[s]), 0))   # drop one (sums to 1)
-        covs[s] = {"age_sex": base, "tech": tech, "supertype": np.column_stack([base, spv]),
-                   "n_supertypes": int(sp.shape[1])}
+        if sp.shape[1] > 1:
+            clr = np.log(sp.values + 1e-3)
+            clr = clr - clr.mean(1, keepdims=True)
+            clr = clr - clr.mean(0)
+            u, d, _ = np.linalg.svd(clr, full_matrices=False)
+            k = min(2, sp.shape[1] - 1)
+            spv, ve = u[:, :k] * d[:k], float((d[:k] ** 2).sum() / (d ** 2).sum())
+        else:
+            spv, ve = np.zeros((len(cols[s]), 0)), 0.0
+        covs[s] = {"age_sex": base, "tech": tech, "supertype": np.column_stack([tech, spv]),
+                   "n_supertypes": int(sp.shape[1]), "supertype_pc_var": round(ve, 3)}
 
     def mats(gene_ids):
         out = {}
@@ -170,8 +186,14 @@ def main() -> None:
         o["mean_non_neuronal"] = float(np.mean([o[s] for s in gli_subs]))
         return o
 
+    def tech_resid(v, s):
+        T_ = np.column_stack([np.ones(len(v)), covs[s]["tech"]])
+        b, *_ = np.linalg.lstsq(T_, v, rcond=None)
+        return v - T_ @ b
+
     def concordance(sc):
         conc = {}
+        sc = {s: tech_resid(v, s) for s, v in sc.items()}
         for name, sel in (("all", subs), ("neuronal", neu_subs), ("non_neuronal", gli_subs)):
             rs = []
             for s1, s2 in combinations(sel, 2):
@@ -194,30 +216,28 @@ def main() -> None:
         for k in ADJ:
             null[k].append(cps_stats(sc, k))
         null_conc.append(concordance(sc))
-        if i < a.n_power:
-            null_sets.append(M)
+    null_sets = [mats(draw()) for _ in range(a.n_power)]   # power baselines, separate from the null
     null = {k: pd.DataFrame(v) for k, v in null.items()}
     null_conc = pd.DataFrame(null_conc)
     p2 = lambda nv, o: float(((np.abs(nv - np.median(nv)) >= abs(o - np.median(nv))).sum() + 1) / (len(nv) + 1))
-    pu = lambda nv, o: float(((nv >= o).sum() + 1) / (len(nv) + 1))
     keys = subs + ["mean_neuronal", "mean_non_neuronal"]
     per = []
     for s in keys:
         row = {"subclass": s}
         if s in L:
             row.update({"n_donors": len(cols[s]), "n_classifier_genes": int(Mobs[s][0].shape[0]),
-                        "n_supertypes_used": covs[s]["n_supertypes"]})
+                        "n_supertypes_used": covs[s]["n_supertypes"],
+                        "supertype_pc_variance_share": covs[s]["supertype_pc_var"]})
         for k in ADJ:
             nv = null[k][s].values
             row[k] = {"partial_rho": round(obs[k][s], 3), "null_median": round(float(np.median(nv)), 3),
                       "null_q025_q975": [round(float(np.quantile(nv, .025)), 3), round(float(np.quantile(nv, .975)), 3)],
-                      "p_two_sided": round(p2(nv, obs[k][s]), 4), "p_upper": round(pu(nv, obs[k][s]), 4)}
+                      "p_two_sided": round(p2(nv, obs[k][s]), 4)}
         per.append(row)
         print(json.dumps(row), flush=True)
     conc = {k: {"observed": round(obs_conc[k], 3), "null_median": round(float(null_conc[k].median()), 3),
                 "null_q05_q95": [round(float(null_conc[k].quantile(.05)), 3), round(float(null_conc[k].quantile(.95)), 3)],
-                "p_upper": round(pu(null_conc[k].values, obs_conc[k]), 4),
-                "p_lower": round(float(((null_conc[k].values <= obs_conc[k]).sum() + 1) / (len(null_conc) + 1)), 4)}
+                "descriptive_only": True}
             for k in obs_conc}
     print(json.dumps(conc), flush=True)
     # power on random-gene baselines: calibrate f per subclass on the first 20 sets
@@ -234,19 +254,21 @@ def main() -> None:
             for v in SHARES}
     prow = []
     for v in SHARES:
-        det = {k: 0 for k in keys}
+        det = {(adj, k): 0 for adj in ADJ for k in keys}
         for M in null_sets:
-            st = cps_stats(scores(M, fmap[v]), "age_sex")
-            for k in keys:
-                nv = null["age_sex"][k].values
-                det[k] += (p2(nv, st[k]) if k in subs else pu(nv, st[k])) < .05
-        prow.append({"share": v, **{k: round(det[k] / len(null_sets), 3) for k in keys}})
-        print(json.dumps(prow[-1]), flush=True)
+            scm = scores(M, fmap[v])
+            for adj in ADJ:
+                st = cps_stats(scm, adj)
+                for k in keys:
+                    det[(adj, k)] += p2(null[adj][k].values, st[k]) < .05
+        for adj in ADJ:
+            prow.append({"model": adj, "share": v, **{k: round(det[(adj, k)] / len(null_sets), 3) for k in keys}})
+            print(json.dumps(prow[-1]), flush=True)
     pd.DataFrame(prow).to_csv(a.out / f"within_subclass_power_{a.label}.csv", index=False)
     rep_ = {"label": a.label, "n_donors": int(len(meta)), "min_nuclei": MIN_NUC, "n_null": a.n_null,
             "n_power_sets": len(null_sets), "per_subclass_cps": per, "concordance": conc,
             "f_for_share": {str(k): {s: round(x, 4) for s, x in d.items()} for k, d in fmap.items()}, "power": prow}
-    (a.out / f"within_subclass_v14_{a.label}.json").write_text(json.dumps(rep_, indent=2))
+    (a.out / f"within_subclass_{a.label}.json").write_text(json.dumps(rep_, indent=2))
 
 
 if __name__ == "__main__":

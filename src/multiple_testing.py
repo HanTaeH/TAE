@@ -64,7 +64,7 @@ def collect(res: Path) -> pd.DataFrame:
     # v11: every JSON result file (not only *report.json), except this step's own output and the literature counts
     # simulation outputs are power checks, not tests of the data, and are not counted
     skip = {"multiple_testing", "literature", "supplementary", "figures", "positive_control", "simulation",
-            "simulation_revision", "seaad_v11"}
+            "simulation_revision", "seaad_v11", "spike_small_v14", "seaad_within_v14"}
     files = [f for f in sorted(res.glob("*/*.json")) if f.parent.name not in skip]
     for f in dict.fromkeys(files):
         name = f.stem.replace("_report", "")
@@ -82,7 +82,11 @@ def collect(res: Path) -> pd.DataFrame:
             elif isinstance(o, list):
                 for i, v in enumerate(o):
                     walk(v, path + [str(v.get("cohort", i)) if isinstance(v, dict) else str(i)])
-        walk(json.loads(f.read_text()), [])
+        obj = json.loads(f.read_text())
+        if name == "small_signal_bulk":  # power simulations are not tests; keep the classifier's observed p-values
+            obj = {"cohorts": {c: {"p_upper_rho_obs": v["p_upper_rho_obs"]} for c, v in obj["cohorts"].items()},
+                   "observed_pooled": obj["observed_pooled"]}
+        walk(obj, [])
     nf = res / "stage_neuron_adjusted/stage_neuron_adjusted_null.csv"
     if nf.exists():  # random-gene null after neuron adjustment (one-sided empirical p per cohort)
         for _, r in pd.read_csv(nf).iterrows():
