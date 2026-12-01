@@ -85,10 +85,11 @@ def main() -> None:
     cs = cc.assign(music_neuron=neu).join(pd.DataFrame(clr(mu), index=mu.index,
                                                         columns=[f"clr_{k}" for k in mu.columns[:-1]]))
     cs = cs.sort_values(["donor_id", "tissue_clean"]).drop_duplicates("donor_id")
-    cs = cs[pd.to_numeric(cs["duration_months"], errors="coerce").notna()]
+    cs["duration_months"] = pd.to_numeric(cs["duration_months"], errors="coerce")
+    cs = cs[cs["duration_months"].notna() & (cs["duration_months"] > 0)]
     t = pd.to_numeric(cs["duration_months"]).values
     glia = (cs["subtype"] == "ALS-Glia").astype(float).values
-    z = lambda a: (a - a.mean(0)) / a.std(0)
+    z = lambda a: (a - np.nanmean(a, 0)) / np.nanstd(a, 0)
     sv = {"n_donors": int(len(cs)), "median_months_by_subtype": cs.groupby("subtype")["duration_months"].median().to_dict(),
           "n_by_subtype": cs["subtype"].value_counts().to_dict()}
     sv["glia_unadjusted"] = cox(t, glia[:, None], ["glia"])
@@ -105,14 +106,14 @@ def main() -> None:
     bulbar = cs["site_of_motor_onset"].astype(str).str.contains("Bulbar", case=False).astype(float).values
     okc = age.notna().values
     if okc.sum() > 50:
-        Xc = np.column_stack([glia, z(age.values), bulbar])[okc]
+        Xc = np.column_stack([glia, z(age.values.astype(float)), bulbar])[okc]
         sv["glia_plus_onset_age_site"] = cox(t[okc], Xc, ["glia", "onset_age", "bulbar"])
         sv["glia_plus_onset_age_site_music_neuron"] = cox(
             t[okc], np.column_stack([Xc, z(cs["music_neuron"].values)[okc]]), ["glia", "onset_age", "bulbar", "music_neuron"])
     out["survival_cortex_donor"] = sv
 
     # ---------------- spinal
-    sp_path = R / "spinal_ALS/spinal_clusters_scores.csv"
+    sp_path = R / "spinal_ALS_adjusted/spinal_clusters_scores.csv"
     if sp_path.exists():
         from sklearn.linear_model import LogisticRegression
         from sklearn.model_selection import RepeatedStratifiedKFold, cross_val_score
@@ -137,7 +138,8 @@ def main() -> None:
                                   both["cortex"] == "ALS-Glia", both["cord"] == 1).values)[1])}
         # survival on the cord clusters
         sd = sp.sort_values(["donor_id", "tissue_clean"]).drop_duplicates("donor_id")
-        sd = sd[pd.to_numeric(sd["duration_months"], errors="coerce").notna()]
+        sd["duration_months"] = pd.to_numeric(sd["duration_months"], errors="coerce")
+        sd = sd[sd["duration_months"].notna() & (sd["duration_months"] > 0)]
         sdm = ms.reindex(sd.index)
         okd = sdm.notna().all(axis=1).values
         sd, sdm = sd[okd], sdm[okd].div(sdm[okd].sum(axis=1), axis=0)

@@ -174,6 +174,10 @@ def run_cortex(vst: pd.DataFrame, meta: pd.DataFrame, out: Path, n_null: int, re
     # T2 matched null
     st = strata(vst, ref)
     nul = []
+    cached = out / "T2_null_draws.csv"
+    if cached.exists() and len(pd.read_csv(cached)) >= n_null:  # resume after interruption
+        nul = pd.read_csv(cached).to_dict("records")
+        n_null = 0
     for i in range(n_null):
         p0 = dancer.predict(dancer.eigengenes(vst, null_colors(gc, st, rng)), model)
         nul.append({"r2_glia": r2(p0["logit_glia_vs_ox"].values, F), "r2_te": r2(p0["logit_te_vs_ox"].values, F),
@@ -196,6 +200,10 @@ def run_cortex(vst: pd.DataFrame, meta: pd.DataFrame, out: Path, n_null: int, re
     res["T3"] = {"calls_adjusted": pa["subtype"].value_counts().to_dict(),
                  "kappa_adjusted_vs_original": round(kappa(pred["subtype"], pa["subtype"]), 3),
                  "crosstab": pd.crosstab(pred["subtype"], pa["subtype"]).to_dict()}
+
+    pred.join(cs).join(props.add_prefix("nnls_")).join(pa[["subtype"]].rename(columns={"subtype": "subtype_adjusted"})) \
+        .to_csv(out / "cortex_calls_scores.csv")
+    (out / "report_T1_T3.json").write_text(json.dumps(res, indent=2, default=str))
 
     # T4 spike-in power along a composition-independent Glia-vs-Ox direction
     is_g = (pred["subtype"] == "ALS-Glia").values.astype(float)
