@@ -338,7 +338,46 @@ def main() -> None:
     if (R / "bretigea_v12/bretigea_random_r2_v13.json").exists():
         sheets["S26b_bretigea_random_r2"] = pd.DataFrame(json_rows(jl("bretigea_v12/bretigea_random_r2_v13.json")))
 
+    # v15: small composition-independent signal (pooled spike-in, unexplained share, SEA-AD within subclass)
+    if (R / "spike_small_v14/spike_small_signal_power.csv").exists():
+        sheets["S34_small_signal_bulk"] = pd.read_csv(R / "spike_small_v14/spike_small_signal_power.csv")
+        u = jl("spike_small_v14/unexplained_share_v14.json")
+        sheets["S34b_unexplained_share_obs"] = pd.DataFrame(
+            [{"cohort": c, "n_ad": v["n_ad"], "observed_unexplained": v["obs_unexplained"],
+              **{f"{k}_{m}": v[k][m] for k in ("spec", "strength_tertile") for m in ("null_median", "null_q95", "excess_over_median", "p_upper")}}
+             for c, v in u.items()])
+    wrows, prow = [], []
+    for lab in ("MTG", "DLPFC"):
+        f = R / f"seaad_within_v14/within_subclass_v14_{lab}.json"
+        if not f.exists():
+            continue
+        w = jl(f"seaad_within_v14/within_subclass_v14_{lab}.json")
+        for r in w["per_subclass_cps"]:
+            for k in ("age_sex", "tech", "supertype"):
+                wrows.append({"region": lab, "subclass": r["subclass"], "n_donors": r.get("n_donors"),
+                              "n_supertypes_used": r.get("n_supertypes_used"), "adjustment": k,
+                              "partial_rho_cps": r[k]["partial_rho"], "null_median": r[k]["null_median"],
+                              "null_q025": r[k]["null_q025_q975"][0], "null_q975": r[k]["null_q025_q975"][1],
+                              "p_two_sided": r[k]["p_two_sided"], "p_upper": r[k]["p_upper"]})
+        for k, v in w["concordance"].items():
+            wrows.append({"region": lab, "subclass": f"concordance_{k}", "adjustment": "none", "partial_rho_cps": v["observed"],
+                          "null_median": v["null_median"], "null_q025": v["null_q05_q95"][0], "null_q975": v["null_q05_q95"][1],
+                          "p_upper": v["p_upper"], "p_two_sided": None})
+        for r in w["power"]:
+            prow.append({"region": lab, **r})
+    if wrows:
+        sheets["S35_seaad_within_subclass"] = pd.DataFrame(wrows)
+        sheets["S35b_within_subclass_power"] = pd.DataFrame(prow)
+
     titles = {
+        "S34": "Small composition-independent signal in the bulk cohorts (v15): detection rate by share of C-A variance for the neuron "
+               "coupling and the share of C-A variance not explained by five cell scores, per cohort and pooled (Stouffer, unweighted and "
+               "sqrt(n)-weighted), 200 spiked replicates against 500 specificity-matched sets; sheet b: observed unexplained share against "
+               "1,000 specificity- and strength-matched sets",
+        "S35": "SEA-AD single subclasses (MTG 84 donors, DLPFC 80 donors): partial Spearman of the subclass C-A score with CPS (age, sex; "
+               "+ RIN, PMI, pH; + supertype proportions) against 1,000 expression-matched random gene sets (same genes in every subclass), "
+               "means over neuronal and non-neuronal subclasses, cross-subclass concordance (null 5th-95th percentiles); sheet b: power for a "
+               "CPS-aligned component added to 100 random-gene baselines",
         "S21": "Spike-in positive control in the real cohorts: observed coupling against matched nulls, strata coverage; sheet b: grid "
                "of spiked signal sizes with detection rates (upper limits and power are in the spike-in bound table)",
         "S23": "MSBB (GSE84422) subject-level tangle density sum, CERAD sum, neuritic plaque density, Braak stage and CDR: all subjects, "
