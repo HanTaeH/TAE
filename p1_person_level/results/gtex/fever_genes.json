@@ -1,0 +1,127 @@
+{
+ "fever_genes": [
+  "CRELD1",
+  "AHSA1",
+  "MKNK2",
+  "STIP1",
+  "CDK2AP2",
+  "NQO1",
+  "RBM3",
+  "PCBD1",
+  "CIRBP",
+  "AUP1",
+  "FKBP4"
+ ],
+ "source": "Dai et al. 2021, Front Neurosci 15:614142",
+ "sea_ad_all": {
+  "genes_with_a_value": 9,
+  "genes_ranked": 11723,
+  "outer_0.05": {
+   "observed": 6,
+   "random_matched_mean": 0.94946,
+   "p_random_at_least_as_many": 0.00013999860001399987
+  },
+  "outer_0.1": {
+   "observed": 9,
+   "random_matched_mean": 1.82504,
+   "p_random_at_least_as_many": 9.99990000099999e-06
+  },
+  "outer_0.2": {
+   "observed": 9,
+   "random_matched_mean": 3.57479,
+   "p_random_at_least_as_many": 0.0001799982000179998
+  },
+  "mean_distance_from_middle": {
+   "observed": 0.46011639038168084,
+   "random_matched_mean": 0.24898665235482004,
+   "random_matched_max": 0.4301089027268333,
+   "p_random_at_least_as_far": 9.99990000099999e-06
+  },
+  "below_tenth": [
+   "RBM3",
+   "CIRBP"
+  ],
+  "above_ninth_tenth": [
+   "CRELD1",
+   "AHSA1",
+   "MKNK2",
+   "STIP1",
+   "NQO1",
+   "AUP1",
+   "FKBP4"
+  ]
+ },
+ "sea_ad_without_cirbp_rbm3": {
+  "genes_with_a_value": 7,
+  "genes_ranked": 11723,
+  "outer_0.05": {
+   "observed": 4,
+   "random_matched_mean": 0.76605,
+   "p_random_at_least_as_many": 0.003689963100368996
+  },
+  "outer_0.1": {
+   "observed": 7,
+   "random_matched_mean": 1.4552,
+   "p_random_at_least_as_many": 1.999980000199998e-05
+  },
+  "outer_0.2": {
+   "observed": 7,
+   "random_matched_mean": 2.81657,
+   "p_random_at_least_as_many": 0.0017299827001729983
+  },
+  "mean_distance_from_middle": {
+   "observed": 0.450890191442951,
+   "random_matched_mean": 0.25023640383373347,
+   "random_matched_max": 0.45909140761141104,
+   "p_random_at_least_as_far": 1.999980000199998e-05
+  },
+  "below_tenth": [],
+  "above_ninth_tenth": [
+   "CRELD1",
+   "AHSA1",
+   "MKNK2",
+   "STIP1",
+   "NQO1",
+   "AUP1",
+   "FKBP4"
+  ]
+ },
+ "gtex_without_cirbp_rbm3": {
+  "donors": 336,
+  "genes_with_a_value": 9,
+  "genes_ranked": 17076,
+  "outer_0.05": {
+   "observed": 8,
+   "random_matched_mean": 0.7013,
+   "p_random_at_least_as_many": 9.99990000099999e-06
+  },
+  "outer_0.1": {
+   "observed": 8,
+   "random_matched_mean": 1.42991,
+   "p_random_at_least_as_many": 1.999980000199998e-05
+  },
+  "outer_0.2": {
+   "observed": 9,
+   "random_matched_mean": 3.0563,
+   "p_random_at_least_as_many": 5.999940000599994e-05
+  },
+  "mean_distance_from_middle": {
+   "observed": 0.4693982457510217,
+   "random_matched_mean": 0.23293595663829678,
+   "random_matched_max": 0.4248457874599828,
+   "p_random_at_least_as_far": 9.99990000099999e-06
+  },
+  "below_tenth": [
+   "CRELD1",
+   "AHSA1",
+   "MKNK2",
+   "STIP1",
+   "CDK2AP2",
+   "PCBD1",
+   "AUP1",
+   "FKBP4"
+  ],
+  "above_ninth_tenth": [],
+  "median_r_with_anchor": -0.42938635277008086
+ }
+}

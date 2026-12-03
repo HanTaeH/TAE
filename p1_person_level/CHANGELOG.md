@@ -117,3 +117,38 @@ Analyses added after these results were seen (not in the plan, reported as such)
   axis score itself goes with dementia (0.31, p 0.011), and given the response nothing of that is left
   (0.01). The statement is withdrawn: about two thirds of the dementia association runs through the axis,
   and what lies outside it (0.13) is at the border of detection in this sample.
+
+## 2026-12-03 (night): literature check and the published fever genes (exploratory)
+
+After the GTEx check the literature on the state before death and post-mortem brain expression was read
+(the results document lists each source and how much of it was read). Two points bear on this study.
+
+- Dai et al. 2021 (Front Neurosci 15:614142) compared ROSMAP bulk brain expression by the recorded
+  terminal state. Fever had the largest footprint (344 genes), and eleven genes stayed associated with
+  fever after correction for cell-type proportions, CIRBP and RBM3 among them. That study did not look at
+  a person-level response, at other tissues or at dementia (neuropathology was regressed out beforehand).
+- The preprint replicated here reports that a proteostasis and cellular-stress program goes with higher
+  pathology-adjusted responses, and the atlas paper of the same group (medRxiv 2024.10.31.24316513) lists
+  CIRBP as the gene with the largest variation across diagnosis. Neither mentions the state before death
+  in the parts that were read.
+
+Analysis added (in no plan, reported as such):
+
+- `fever_genes.py`: position of the eleven published fever genes (a) among all genes ranked by their
+  correlation with the response in SEA-AD and (b) among all genes ranked by their correlation with the
+  CIRBP and RBM3 anchor across GTEx donors (cortical tissues), against 100,000 random gene sets matched
+  by the number of subclasses in which a gene is measured (a) or by expression decile (b). No direction
+  is tested, because the paper gives none.
+  Result: in SEA-AD all nine genes with a value lie in the outer tenths (random sets: 1.8 on average,
+  none of 100,000 with nine); CIRBP and RBM3 at the bottom, the seven others in the top tenth. In GTEx
+  eight of the nine other genes lie in the bottom tenth of the correlation with the anchor (random sets:
+  1.4 on average, one of 100,000 with eight); the ninth, NQO1, is at the 17th percentile.
+  The tenth was chosen after a first look at the positions. With the outer twentieths or fifths, and with
+  a statistic that has no threshold (mean distance of the rank percentile from the middle), the result is
+  the same (p between 0.00001 and 0.004 over all twelve combinations).
+  Limits: the gene list was copied from the text of the paper; the direction of each gene with fever is
+  not given there, and the full list (its Supplementary Table 2) was not obtained. FKBP4 and STIP1 are
+  also in the heat-shock set of `programs.py`, which was written down after exploratory result 6; the
+  other fever genes are in no marker set of this study. Five of the seven genes other than CIRBP and RBM3
+  are measured in only one to three of the 20 SEA-AD subclasses. Neither SEA-AD nor the open GTEx files
+  hold a record of fever, so the link between the axis and body temperature stays indirect.
