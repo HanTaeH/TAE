@@ -208,7 +208,44 @@ Added after the first run (reported as such):
   noisy readouts of one factor with that correlation would leave (0.05). The daily variation runs along
   the axis; it is not a separate signal in a few genes.
 
+Added when the result was written up (key `brain_clock_genes_against_phase_fast`; the planned numbers and
+the additions above are unchanged by the rerun):
+
+- Is the estimated phase a time for the brain as well? In the fast deaths (224 donors) each of the eleven
+  clock genes of the brain (donor mean over the brain tissues) follows the phase from the other organs:
+  share of its variance in the first harmonic 0.11 (NPAS2) to 0.56 (CIART), median 0.36. The genes peak in
+  the same order as in the other organs and a median of 2.2 hours later (range -0.3 to 3.8; the other
+  organs measured the same way, each against the phase from the donor's remaining organs). The agreement
+  with the peaks known from the other organs is present along the ARNTL axis (6.2; phases shuffled among
+  the donors, 95th percentile 0.85) and a quarter of a cycle away (0.77; 0.35), p 0.0005 each, and stays
+  when the signature score is removed from the genes first (5.5 and 0.76). A state that only shifts the
+  clock genes along the ARNTL axis could not give the second part. This qualifies the bullet above on the
+  clock genes of the brain: a plane built from the brain alone is not the cycle (and is not used), but the
+  clock genes of the brain do follow the phase from the other organs.
+- Bound for the error of the phase. An error of the phase lowers the share of every variable that follows
+  the cycle by the same factor, and no true share exceeds 1. The largest share of a clock gene of the brain
+  (0.56) is therefore a lower bound of that factor, and the share of the signature (0.127) is at most 0.23
+  in terms of the cycle that the clock genes of the brain follow. Together with the planned correction
+  (0.15) and the half of the donors with the longer vector (0.20): 0.13 observed, 0.15 to 0.23 after
+  allowing for the error of the phase. The reading rule "larger part in sudden deaths" stays not met.
+
+Reading aids (arithmetic on the values above and one published anchor; not further results):
+
+- Clock time. The analysis assigns none. Talamanca et al. 2023 give 10 a.m. for the peak accumulation of
+  the targets of CLOCK:BMAL1. Here NR1D1, NR1D2, DBP, TEF, CIART, PER3 and PER2 peak 7.6 to 14.2 (mean 10.9)
+  hours after the ARNTL peak in the other organs. On this rough anchor the heat-shock set of the brain
+  tissues (20.9 to 23.5, median 22.3 hours after the ARNTL peak) peaks at about 9.30 p.m. (8 to 10.30 p.m.
+  over the tissues); with CRY1 and CRY2 counted among the targets (mean 12.1) at about 8.15 p.m. The paper
+  reports "between 8 and 10 p.m." for the heat-shock genes in brain tissues.
+- Slow against fast deaths. The variance of the score in the slow deaths is 6.5 times that in the fast
+  deaths (ratio of the standard deviations 2.54). A cycle of the amplitude seen in the fast deaths (0.13 to
+  0.23 of their variance) would be 2 to 4% of the variance in the slow deaths if the deaths are spread
+  evenly over the day, and at most twice that for any other spread over the day. This does not depend on
+  the phases estimated in the slow deaths.
+
 Limits: the internal time is estimated, not recorded, and its error is known only from the agreement
-between tissues; a first harmonic is assumed; the correction for the error of the phase assumes independent
-errors in the two halves. What the larger part of the axis is (the part that does not follow the time of
-day, and that widens in slow deaths) is not shown by this analysis.
+between tissues and from the clock genes of the brain; a first harmonic is assumed; the correction for the
+error of the phase assumes independent errors in the two halves; the temperature rhythm of a donor need
+not have followed the clock (illness, unusual hours), and such variation would count here as not daily.
+What the larger part of the axis is (the part that does not follow the time of day, and that widens in
+slow deaths) is not shown by this analysis.

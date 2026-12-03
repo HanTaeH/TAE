@@ -839,5 +839,222 @@
    }
   }
  },
- "signature_genes_in_heat_shock_set": []
+ "signature_genes_in_heat_shock_set": [],
+ "brain_clock_genes_against_phase_fast": {
+  "n": 224,
+  "as_measured": {
+   "genes": {
+    "ARNTL": {
+     "share": 0.36182155938561167,
+     "peak_hours_after_arntl": 2.4136844162335844,
+     "peak_hours_in_other_organs": 24.0,
+     "peak_hours_in_other_organs_same_method": 0.4096565983660819,
+     "cos_coefficient": 0.6928770142266641,
+     "sin_coefficient": 0.5072071201578353
+    },
+    "NPAS2": {
+     "share": 0.11386834778300303,
+     "peak_hours_after_arntl": 1.5887397787452107,
+     "peak_hours_in_other_organs": 1.6692557696265802,
+     "peak_hours_in_other_organs_same_method": 1.90077574014827,
+     "cos_coefficient": 0.4375984814682123,
+     "sin_coefficient": 0.19328769749542116
+    },
+    "NR1D1": {
+     "share": 0.4451484807435917,
+     "peak_hours_after_arntl": 11.083271496544418,
+     "peak_hours_in_other_organs": 7.606358830767579,
+     "peak_hours_in_other_organs_same_method": 7.316805415888318,
+     "cos_coefficient": -0.9018024411739218,
+     "sin_coefficient": 0.22068512680312274
+    },
+    "NR1D2": {
+     "share": 0.3596076093113849,
+     "peak_hours_after_arntl": 12.761793662036654,
+     "peak_hours_in_other_organs": 10.23441110968958,
+     "peak_hours_in_other_organs_same_method": 9.955561167815642,
+     "cos_coefficient": -0.8271156254961642,
+     "sin_coefficient": -0.1671799905802461
+    },
+    "DBP": {
+     "share": 0.4574796786080798,
+     "peak_hours_after_arntl": 13.208603438801667,
+     "peak_hours_in_other_organs": 10.362177684514982,
+     "peak_hours_in_other_organs_same_method": 10.939334826657568,
+     "cos_coefficient": -0.908143833712264,
+     "sin_coefficient": -0.2973369062303898
+    },
+    "TEF": {
+     "share": 0.22576304124573,
+     "peak_hours_after_arntl": 13.690199007062779,
+     "peak_hours_in_other_organs": 11.037044474378911,
+     "peak_hours_in_other_organs_same_method": 11.169440492057436,
+     "cos_coefficient": -0.6092767652980137,
+     "sin_coefficient": -0.288693443066055
+    },
+    "CIART": {
+     "share": 0.5557699973085124,
+     "peak_hours_after_arntl": 12.709213597833433,
+     "peak_hours_in_other_organs": 11.08192061534061,
+     "peak_hours_in_other_organs_same_method": 10.9671210053007,
+     "cos_coefficient": -1.0305438042424009,
+     "sin_coefficient": -0.19357233709245336
+    },
+    "PER2": {
+     "share": 0.24736283408524373,
+     "peak_hours_after_arntl": 16.285679318719854,
+     "peak_hours_in_other_organs": 14.229007591922207,
+     "peak_hours_in_other_organs_same_method": 13.569527179480577,
+     "cos_coefficient": -0.31037640883647183,
+     "sin_coefficient": -0.6444881614594493
+    },
+    "PER3": {
+     "share": 0.45531066111345897,
+     "peak_hours_after_arntl": 13.129560877057704,
+     "peak_hours_in_other_organs": 12.01161125738022,
+     "peak_hours_in_other_organs_same_method": 11.879385558002411,
+     "cos_coefficient": -0.9112794276328846,
+     "sin_coefficient": -0.2776222487296003
+    },
+    "CRY1": {
+     "share": 0.14202937842136076,
+     "peak_hours_after_arntl": 21.925787842712495,
+     "peak_hours_in_other_organs": 19.02522077165923,
+     "peak_hours_in_other_organs_same_method": 19.754720373767782,
+     "cos_coefficient": 0.4483442731437954,
+     "sin_coefficient": -0.27059926640483895
+    },
+    "CRY2": {
+     "share": 0.161137327826001,
+     "peak_hours_after_arntl": 15.354658435885888,
+     "peak_hours_in_other_organs": 13.688638401669587,
+     "peak_hours_in_other_organs_same_method": 13.476024192327179,
+     "cos_coefficient": -0.36795287298675117,
+     "sin_coefficient": -0.44351434992025174
+    }
+   },
+   "agreement_cos_part": 6.236469121945615,
+   "agreement_sin_part": 0.7736056830598615,
+   "brain_later_than_other_organs_hours_median_min_max": [
+    2.1710674689447123,
+    -0.3120359614030592,
+    3.766466080656101
+   ],
+   "p_cos_part": 0.0004997501249375312,
+   "p_sin_part": 0.0004997501249375312,
+   "null_q95_cos_sin": [
+    0.846653420395619,
+    0.35000437486662583
+   ],
+   "mean_cosine_brain_peak_minus_other_organs_peak": 0.8246111934938188
+  },
+  "after_removing_signature_score": {
+   "genes": {
+    "ARNTL": {
+     "share": 0.3111161178927252,
+     "peak_hours_after_arntl": 2.8378093796764365,
+     "peak_hours_in_other_organs": 24.0,
+     "peak_hours_in_other_organs_same_method": 0.4096565983660819,
+     "cos_coefficient": 0.5881458444824564,
+     "sin_coefficient": 0.5402056399369227
+    },
+    "NPAS2": {
+     "share": 0.09319707853483206,
+     "peak_hours_after_arntl": 1.8475313870931662,
+     "peak_hours_in_other_organs": 1.6692557696265802,
+     "peak_hours_in_other_organs_same_method": 1.90077574014827,
+     "cos_coefficient": 0.3840234142208495,
+     "sin_coefficient": 0.20172771249792504
+    },
+    "NR1D1": {
+     "share": 0.3672215847691771,
+     "peak_hours_after_arntl": 11.027932770206247,
+     "peak_hours_in_other_organs": 7.606358830767579,
+     "peak_hours_in_other_organs_same_method": 7.316805415888318,
+     "cos_coefficient": -0.8159183182381582,
+     "sin_coefficient": 0.21224202927444172
+    },
+    "NR1D2": {
+     "share": 0.3899152455225614,
+     "peak_hours_after_arntl": 12.714172333114247,
+     "peak_hours_in_other_organs": 10.23441110968958,
+     "peak_hours_in_other_organs_same_method": 9.955561167815642,
+     "cos_coefficient": -0.8630111027541438,
+     "sin_coefficient": -0.16326397678895294
+    },
+    "DBP": {
+     "share": 0.3699035668554824,
+     "peak_hours_after_arntl": 13.516500184238332,
+     "peak_hours_in_other_organs": 10.362177684514982,
+     "peak_hours_in_other_organs_same_method": 10.939334826657568,
+     "cos_coefficient": -0.7946423985904669,
+     "sin_coefficient": -0.3331804887525311
+    },
+    "TEF": {
+     "share": 0.18394327372027053,
+     "peak_hours_after_arntl": 14.000719275766764,
+     "peak_hours_in_other_organs": 11.037044474378911,
+     "peak_hours_in_other_organs_same_method": 11.169440492057436,
+     "cos_coefficient": -0.5284073546087412,
+     "sin_coefficient": -0.3052088125209163
+    },
+    "CIART": {
+     "share": 0.4435817339350757,
+     "peak_hours_after_arntl": 13.00903073835969,
+     "peak_hours_in_other_organs": 11.08192061534061,
+     "peak_hours_in_other_organs_same_method": 10.9671210053007,
+     "cos_coefficient": -0.9066772648958323,
+     "sin_coefficient": -0.24524240972401104
+    },
+    "PER2": {
+     "share": 0.24036661580683893,
+     "peak_hours_after_arntl": 16.529811232672174,
+     "peak_hours_in_other_organs": 14.229007591922207,
+     "peak_hours_in_other_organs_same_method": 13.569527179480577,
+     "cos_coefficient": -0.26469854110681174,
+     "sin_coefficient": -0.6534165527354255
+    },
+    "PER3": {
+     "share": 0.37046761279639084,
+     "peak_hours_after_arntl": 13.397760571284433,
+     "peak_hours_in_other_organs": 12.01161125738022,
+     "peak_hours_in_other_organs_same_method": 11.879385558002411,
+     "cos_coefficient": -0.8043624441369341,
+     "sin_coefficient": -0.3082248642148644
+    },
+    "CRY1": {
+     "share": 0.08043267522252318,
+     "peak_hours_after_arntl": 21.181156276736946,
+     "peak_hours_in_other_organs": 19.02522077165923,
+     "peak_hours_in_other_organs_same_method": 19.754720373767782,
+     "cos_coefficient": 0.2922201839770047,
+     "sin_coefficient": -0.26573825296894926
+    },
+    "CRY2": {
+     "share": 0.13929193329304534,
+     "peak_hours_after_arntl": 16.296089960365254,
+     "peak_hours_in_other_organs": 13.688638401669587,
+     "peak_hours_in_other_organs_same_method": 13.476024192327179,
+     "cos_coefficient": -0.23158836269972996,
+     "sin_coefficient": -0.48425875785211986
+    }
+   },
+   "agreement_cos_part": 5.468725521183949,
+   "agreement_sin_part": 0.7576518585075913,
+   "brain_later_than_other_organs_hours_median_min_max": [
+    2.577165357580767,
+    -0.05324435305510386,
+    3.711127354317928
+   ],
+   "p_cos_part": 0.0004997501249375312,
+   "p_sin_part": 0.0004997501249375312,
+   "null_q95_cos_sin": [
+    0.8564272893273134,
+    0.35590532132259656
+   ],
+   "mean_cosine_brain_peak_minus_other_organs_peak": 0.8003415526199693
+  },
+  "largest_gene_share": 0.5557699973085124,
+  "upper_bound_of_signature_share": 0.227887288101898
+ }
 }

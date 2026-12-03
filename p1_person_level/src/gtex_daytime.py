@@ -25,6 +25,9 @@ Added after the first run (not in the addendum; keys 'variants', 'brain_own_cloc
   other tissues), to compare with the published statement that the heat-shock rhythm is strongest in brain;
   and the daily share of three readouts of the axis (CIRBP and RBM3, the signature, the heat-shock set) after
   one of the others is removed (key 'daily_part_after_adjustment_fast').
+Added when the result was written up (key 'brain_clock_genes_against_phase_fast'): the clock genes of the
+  brain, gene by gene, against the phase from the other organs in the fast deaths, to see whether the
+  estimated phase behaves as a time in the brain as well (see the comment in the code).
 Inputs: GTEx arrays (P1_GTEX, P1_GTEX_BODY), programs/gene_correlation_with_response.csv.gz,
   gtex/gtex_body_scores.csv.
 Outputs: gtex/gtex_daytime.json, gtex_daytime_donors.csv, gtex_daytime_genes.csv, gtex_daytime_tissues.csv.
@@ -238,5 +241,40 @@ if __name__ == "__main__":
                 e = harmonic_perm(cm.resid(rd[a][:, None], rd[b][:, None])[:, 0], Bf.phase.values, rng, 2000)
                 adj[a]["after_removing_" + b] = {"share": e["share"], "p_perm": e["p_perm"], "null_q95": e["null_q95"], "r_between_the_two": float(np.corrcoef(rd[a], rd[b])[0, 1])}
     res["daily_part_after_adjustment_fast"] = adj; res["signature_genes_in_heat_shock_set"] = sorted(set(genes[np.concatenate([pos, neg])]) & set(HSP))
+    # added when the result was written up: is the estimated phase a time for the brain too? The clock genes of
+    # the brain (donor means, fast deaths) against the phase from the other organs, gene by gene, and the
+    # agreement of their harmonic with the peak known from the other organs, split into the part along the
+    # ARNTL axis (cosine) and the part a quarter of a cycle away (sine). A state that only shifts the clock
+    # genes along the ARNTL axis cannot produce the sine part. Null: phases shuffled among the donors, all
+    # genes refitted together (keeps the correlation between the genes).
+    dmc = lambda v: pd.Series(ga.tissue_z(v, Tc.tissue), index=Tc.donor.values).groupby(level=0).mean()
+    Cb = pd.DataFrame({x: dmc(Xb[:, i]) for i, x in enumerate(REF)}).reindex(Bf.index); assert Cb.notna().values.all()
+    phf = Bf.phase.values; th = np.array([h[x] for x in REF]) / 24 * TWO_PI; lo = []
+    for t in PH_T:   # like for like: each other organ against the phase from the donor's remaining organs
+        pt = without(t); ii = np.where((T.tissue.values == t) & fast)[0]; phi = pt.reindex(T.donor.values[ii]).values; ok = ~np.isnan(phi)
+        bq = np.linalg.lstsq(np.column_stack([np.ones(int(ok.sum())), np.cos(phi[ok]), np.sin(phi[ok])]), X[ii[ok]], rcond=None)[0]; lo.append(np.arctan2(bq[2], bq[1]))
+    lo = np.array(lo); th2 = np.arctan2(np.sin(lo).mean(0), np.cos(lo).mean(0))
+
+    def clock_against_phase(Z):
+        Z = (Z - Z.mean(0)) / Z.std(0, ddof=1)
+        def coef(phi):
+            return np.linalg.lstsq(np.column_stack([np.ones(len(phi)), np.cos(phi), np.sin(phi)]), Z, rcond=None)[0][1:]
+        conc = lambda q: np.array([(q[0] * np.cos(th)).sum(), (q[1] * np.sin(th)).sum()])
+        q = coef(phf); obs = conc(q); nullc = np.array([conc(coef(rng.permutation(phf))) for _ in range(2000)])
+        per = {x: {"share": harmonic(Z[:, i], phf)[0], "peak_hours_after_arntl": float(hours(np.arctan2(q[1, i], q[0, i]))), "peak_hours_in_other_organs": float(h[x]),
+                   "peak_hours_in_other_organs_same_method": float(hours(th2[i])), "cos_coefficient": float(q[0, i]), "sin_coefficient": float(q[1, i])} for i, x in enumerate(REF)}
+        dl = np.arctan2(q[1], q[0]) - th2; dl = np.arctan2(np.sin(dl), np.cos(dl)) / TWO_PI * 24
+        return {"genes": per, "agreement_cos_part": float(obs[0]), "agreement_sin_part": float(obs[1]),
+                "brain_later_than_other_organs_hours_median_min_max": [float(np.median(dl)), float(dl.min()), float(dl.max())],
+                "p_cos_part": float(((nullc[:, 0] >= obs[0]).sum() + 1) / 2001), "p_sin_part": float(((nullc[:, 1] >= obs[1]).sum() + 1) / 2001),
+                "null_q95_cos_sin": [float(x) for x in np.quantile(nullc, .95, axis=0)],
+                "mean_cosine_brain_peak_minus_other_organs_peak": float(np.cos(np.arctan2(q[1], q[0]) - th).mean())}
+
+    res["brain_clock_genes_against_phase_fast"] = {"n": int(len(Bf)), "as_measured": clock_against_phase(Cb.values),
+                                                   "after_removing_signature_score": clock_against_phase(cm.resid(Cb.values, Bf.signature.values[:, None]))}
+    # the error of the phase lowers every share by the same factor, and no true share exceeds 1: the largest
+    # share of a clock gene of the brain is a lower bound of that factor, which bounds the share of the axis
+    bcg = res["brain_clock_genes_against_phase_fast"]; top = max(v["share"] for v in bcg["as_measured"]["genes"].values())
+    bcg["largest_gene_share"] = float(top); bcg["upper_bound_of_signature_share"] = float(res["axis_against_time"]["fast"]["signature"]["share"] / top)
     json.dump(res, open(f"{out}/gtex_daytime.json", "w"), indent=1)
     print(gt.round(2).to_string()); print(W.round(3).to_string()); print(json.dumps(res, indent=1))
