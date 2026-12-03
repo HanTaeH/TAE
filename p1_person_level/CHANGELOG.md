@@ -255,7 +255,7 @@ slow deaths) is not shown by this analysis.
 Scripts `recount_catalog.py` (screen of the 18,918 human and mouse studies of recount3 by their metadata),
 `temperature_design.py` (runs of each contrast, from the metadata), `temperature_signatures.py` (readouts A,
 B and D), `temperature_seaad.py` (readout C), `temperature_markers.py` (description, added after the
-results). Outputs in `results/temperature/`. 24 contrasts from 20 studies; candidate pool 5,105 genes, of
+results). Outputs in `results/temperature/`. 24 contrasts from 18 studies (ten human, eight mouse); candidate pool 5,105 genes, of
 which 211 are removed in the strict version (axis signature, CIRBP, RBM3, heat-shock set, fever genes).
 The plan was followed without change. The two loadings of the axis (SEA-AD, GTEx) correlate at 0.47 over
 the pool (0.44 without the removed genes), which is why both were required.
