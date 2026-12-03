@@ -1,0 +1,576 @@
+{
+ "main": {
+  "pituitary": {
+   "donors_shared_with_brain": 268,
+   "signature_genes_positive_negative": [
+    99,
+    100
+   ],
+   "spearman_brain_vs_tissue": 0.603360749404475,
+   "random_abs_q50_q95_max": [
+    0.20389832716871759,
+    0.3578694389877602,
+    0.4996511947592557
+   ],
+   "p_abs": 0.001996007984031936,
+   "random_signed_q05_q50_q95": [
+    0.029033251519438023,
+    0.20389832716871759,
+    0.3578694389877602
+   ],
+   "cross_gene_share_of_covariance": 0.9723966008261661,
+   "same_gene_correlation_signature_genes": 0.24860682676572382,
+   "same_gene_correlation_all_genes": 0.18874945585848926,
+   "pearson_all_pairs": 0.7343370049634177,
+   "pairs_without_shared_batch": [
+    140,
+    0.7628023327342787
+   ]
+  },
+  "heart_left_ventricle": {
+   "donors_shared_with_brain": 161,
+   "signature_genes_positive_negative": [
+    86,
+    95
+   ],
+   "spearman_brain_vs_tissue": 0.45052622498274675,
+   "random_abs_q50_q95_max": [
+    0.15865970784449046,
+    0.3265397112951458,
+    0.46840924775707393
+   ],
+   "p_abs": 0.003992015968063872,
+   "random_signed_q05_q50_q95": [
+    -0.00537410858063032,
+    0.15717880147227975,
+    0.3265397112951458
+   ],
+   "cross_gene_share_of_covariance": 0.9649116862277075,
+   "same_gene_correlation_signature_genes": 0.20706202617154285,
+   "same_gene_correlation_all_genes": 0.1611350562525673,
+   "pearson_all_pairs": 0.6399604913688561,
+   "pairs_without_shared_batch": [
+    88,
+    0.6894211125235307
+   ]
+  },
+  "muscle_skeletal": {
+   "donors_shared_with_brain": 328,
+   "signature_genes_positive_negative": [
+    82,
+    96
+   ],
+   "spearman_brain_vs_tissue": 0.30685927575374033,
+   "random_abs_q50_q95_max": [
+    0.13557649080018314,
+    0.32375625807232655,
+    0.5220179405441472
+   ],
+   "p_abs": 0.06986027944111776,
+   "random_signed_q05_q50_q95": [
+    -0.07127088262879505,
+    0.13074805771063205,
+    0.32340888022248515
+   ],
+   "cross_gene_share_of_covariance": 0.9454633511946778,
+   "same_gene_correlation_signature_genes": 0.1445452217265033,
+   "same_gene_correlation_all_genes": 0.13714627132621657,
+   "pearson_all_pairs": 0.2905462866257506,
+   "pairs_without_shared_batch": [
+    212,
+    0.25928467448210696
+   ]
+  },
+  "thyroid": {
+   "donors_shared_with_brain": 265,
+   "signature_genes_positive_negative": [
+    92,
+    99
+   ],
+   "spearman_brain_vs_tissue": 0.5925843768942082,
+   "random_abs_q50_q95_max": [
+    0.1679554804678936,
+    0.3420577709281779,
+    0.4733553437624938
+   ],
+   "p_abs": 0.001996007984031936,
+   "random_signed_q05_q50_q95": [
+    -0.024347457408529904,
+    0.16728259327564196,
+    0.3420577709281779
+   ],
+   "cross_gene_share_of_covariance": 0.9773533569647664,
+   "same_gene_correlation_signature_genes": 0.24286096570645285,
+   "same_gene_correlation_all_genes": 0.18084075151395465,
+   "pearson_all_pairs": 0.7335158705002008,
+   "pairs_without_shared_batch": [
+    156,
+    0.7299220579991448
+   ]
+  },
+  "lung": {
+   "donors_shared_with_brain": 240,
+   "signature_genes_positive_negative": [
+    91,
+    99
+   ],
+   "spearman_brain_vs_tissue": 0.3948870640115279,
+   "random_abs_q50_q95_max": [
+    0.10575400614594002,
+    0.2618305005295229,
+    0.3800352436674247
+   ],
+   "p_abs": 0.001996007984031936,
+   "random_signed_q05_q50_q95": [
+    -0.06384316567995972,
+    0.09908939391308876,
+    0.2610745846282053
+   ],
+   "cross_gene_share_of_covariance": 0.9690079882597704,
+   "same_gene_correlation_signature_genes": 0.1807145319924567,
+   "same_gene_correlation_all_genes": 0.1327239672792607,
+   "pearson_all_pairs": 0.40743393894161556,
+   "pairs_without_shared_batch": [
+    142,
+    0.45624089755904945
+   ]
+  },
+  "adipose_subcutaneous": {
+   "donors_shared_with_brain": 267,
+   "signature_genes_positive_negative": [
+    89,
+    98
+   ],
+   "spearman_brain_vs_tissue": 0.297417407345296,
+   "random_abs_q50_q95_max": [
+    0.13617811088176587,
+    0.30365748557205524,
+    0.4119110454317918
+   ],
+   "p_abs": 0.05389221556886228,
+   "random_signed_q05_q50_q95": [
+    -0.021292771590219875,
+    0.1349834001404652,
+    0.30365748557205524
+   ],
+   "cross_gene_share_of_covariance": 0.9574171945110972,
+   "same_gene_correlation_signature_genes": 0.17469428373647275,
+   "same_gene_correlation_all_genes": 0.15147263627157595,
+   "pearson_all_pairs": 0.34932964498164093,
+   "pairs_without_shared_batch": [
+    167,
+    0.28662493151938906
+   ]
+  },
+  "whole_blood": {
+   "donors_shared_with_brain": 291,
+   "signature_genes_positive_negative": [
+    76,
+    92
+   ],
+   "spearman_brain_vs_tissue": 0.32904567346322605,
+   "random_abs_q50_q95_max": [
+    0.09752348440946876,
+    0.2723955558585627,
+    0.42023335881840185
+   ],
+   "p_abs": 0.011976047904191617,
+   "random_signed_q05_q50_q95": [
+    -0.10832156475074144,
+    0.08197264169779254,
+    0.2723955558585627
+   ],
+   "cross_gene_share_of_covariance": 0.9706787826462472,
+   "same_gene_correlation_signature_genes": 0.07932695878952144,
+   "same_gene_correlation_all_genes": 0.07332218052694843,
+   "pearson_all_pairs": 0.3612283591144796,
+   "pairs_without_shared_batch": [
+    242,
+    0.38564440058982136
+   ]
+  },
+  "nerve_tibial": {
+   "donors_shared_with_brain": 253,
+   "signature_genes_positive_negative": [
+    95,
+    100
+   ],
+   "spearman_brain_vs_tissue": 0.30236190831877247,
+   "random_abs_q50_q95_max": [
+    0.18398268398268403,
+    0.3458477275320822,
+    0.4964423913413986
+   ],
+   "p_abs": 0.12375249500998003,
+   "random_signed_q05_q50_q95": [
+    0.010228439824468593,
+    0.18398268398268403,
+    0.3458477275320822
+   ],
+   "cross_gene_share_of_covariance": 0.9542149283451129,
+   "same_gene_correlation_signature_genes": 0.21448582655655565,
+   "same_gene_correlation_all_genes": 0.17978375248095582,
+   "pearson_all_pairs": 0.39690803348555503,
+   "pairs_without_shared_batch": [
+    149,
+    0.26269678805374147
+   ]
+  },
+  "_between_non_brain_tissues": {
+   "pair_spearman_median_min_max": [
+    0.31416766598478874,
+    0.07974266611551811,
+    0.5877845244666688
+   ],
+   "matrix": {
+    "pituitary": {
+     "pituitary": 1.0,
+     "heart_left_ventricle": 0.491,
+     "muscle_skeletal": 0.261,
+     "thyroid": 0.588,
+     "lung": 0.407,
+     "adipose_subcutaneous": 0.346,
+     "whole_blood": 0.222,
+     "nerve_tibial": 0.38
+    },
+    "heart_left_ventricle": {
+     "pituitary": 0.491,
+     "heart_left_ventricle": 1.0,
+     "muscle_skeletal": 0.309,
+     "thyroid": 0.49,
+     "lung": 0.351,
+     "adipose_subcutaneous": 0.257,
+     "whole_blood": 0.149,
+     "nerve_tibial": 0.299
+    },
+    "muscle_skeletal": {
+     "pituitary": 0.261,
+     "heart_left_ventricle": 0.309,
+     "muscle_skeletal": 1.0,
+     "thyroid": 0.318,
+     "lung": 0.27,
+     "adipose_subcutaneous": 0.378,
+     "whole_blood": 0.135,
+     "nerve_tibial": 0.352
+    },
+    "thyroid": {
+     "pituitary": 0.588,
+     "heart_left_ventricle": 0.49,
+     "muscle_skeletal": 0.318,
+     "thyroid": 1.0,
+     "lung": 0.423,
+     "adipose_subcutaneous": 0.326,
+     "whole_blood": 0.154,
+     "nerve_tibial": 0.404
+    },
+    "lung": {
+     "pituitary": 0.407,
+     "heart_left_ventricle": 0.351,
+     "muscle_skeletal": 0.27,
+     "thyroid": 0.423,
+     "lung": 1.0,
+     "adipose_subcutaneous": 0.173,
+     "whole_blood": 0.081,
+     "nerve_tibial": 0.31
+    },
+    "adipose_subcutaneous": {
+     "pituitary": 0.346,
+     "heart_left_ventricle": 0.257,
+     "muscle_skeletal": 0.378,
+     "thyroid": 0.326,
+     "lung": 0.173,
+     "adipose_subcutaneous": 1.0,
+     "whole_blood": 0.186,
+     "nerve_tibial": 0.45
+    },
+    "whole_blood": {
+     "pituitary": 0.222,
+     "heart_left_ventricle": 0.149,
+     "muscle_skeletal": 0.135,
+     "thyroid": 0.154,
+     "lung": 0.081,
+     "adipose_subcutaneous": 0.186,
+     "whole_blood": 1.0,
+     "nerve_tibial": 0.08
+    },
+    "nerve_tibial": {
+     "pituitary": 0.38,
+     "heart_left_ventricle": 0.299,
+     "muscle_skeletal": 0.352,
+     "thyroid": 0.404,
+     "lung": 0.31,
+     "adipose_subcutaneous": 0.45,
+     "whole_blood": 0.08,
+     "nerve_tibial": 1.0
+    }
+   }
+  },
+  "_summary": {
+   "tissues": 8,
+   "median_spearman_brain_vs_tissue": 0.361966368737377,
+   "range": [
+    0.297417407345296,
+    0.603360749404475
+   ],
+   "tissues_above_random_q95": 5,
+   "cross_gene_share_of_covariance_range": [
+    0.9454633511946778,
+    0.9773533569647664
+   ],
+   "median_pearson_pairs_without_shared_batch": 0.4209426490744354,
+   "median_pearson_all_pairs": 0.40217098621358527
+  }
+ },
+ "death_class_removed": {
+  "pituitary": {
+   "donors_shared_with_brain": 268,
+   "signature_genes_positive_negative": [
+    99,
+    100
+   ],
+   "spearman_brain_vs_tissue": 0.6196975525031373,
+   "random_abs_q50_q95_max": [
+    0.19347406902665568,
+    0.3452200278420768,
+    0.47100427855293503
+   ],
+   "p_abs": 0.001996007984031936,
+   "random_signed_q05_q50_q95": [
+    0.03418733989714765,
+    0.19347406902665568,
+    0.3452200278420768
+   ]
+  },
+  "heart_left_ventricle": {
+   "donors_shared_with_brain": 161,
+   "signature_genes_positive_negative": [
+    86,
+    95
+   ],
+   "spearman_brain_vs_tissue": 0.4441971474580171,
+   "random_abs_q50_q95_max": [
+    0.14623015873015877,
+    0.3090476190476189,
+    0.4291120312859444
+   ],
+   "p_abs": 0.001996007984031936,
+   "random_signed_q05_q50_q95": [
+    -0.007136243386243384,
+    0.14508281573498966,
+    0.3090476190476189
+   ]
+  },
+  "muscle_skeletal": {
+   "donors_shared_with_brain": 328,
+   "signature_genes_positive_negative": [
+    82,
+    96
+   ],
+   "spearman_brain_vs_tissue": 0.30594551727843494,
+   "random_abs_q50_q95_max": [
+    0.12871684097337896,
+    0.27498253758924196,
+    0.4062222633324742
+   ],
+   "p_abs": 0.031936127744510975,
+   "random_signed_q05_q50_q95": [
+    -0.02792147662281397,
+    0.12643737574823116,
+    0.27498253758924196
+   ]
+  },
+  "thyroid": {
+   "donors_shared_with_brain": 265,
+   "signature_genes_positive_negative": [
+    92,
+    99
+   ],
+   "spearman_brain_vs_tissue": 0.5882916983711423,
+   "random_abs_q50_q95_max": [
+    0.16660293529707632,
+    0.3320571905750654,
+    0.4534621287352172
+   ],
+   "p_abs": 0.001996007984031936,
+   "random_signed_q05_q50_q95": [
+    0.0010315776576948405,
+    0.16660293529707632,
+    0.3320571905750654
+   ]
+  },
+  "lung": {
+   "donors_shared_with_brain": 240,
+   "signature_genes_positive_negative": [
+    91,
+    99
+   ],
+   "spearman_brain_vs_tissue": 0.38653622458723236,
+   "random_abs_q50_q95_max": [
+    0.10247920970850187,
+    0.24621621035087402,
+    0.38985833087379984
+   ],
+   "p_abs": 0.003992015968063872,
+   "random_signed_q05_q50_q95": [
+    -0.03670693067587978,
+    0.10144924391048454,
+    0.24621621035087402
+   ]
+  },
+  "adipose_subcutaneous": {
+   "donors_shared_with_brain": 267,
+   "signature_genes_positive_negative": [
+    89,
+    98
+   ],
+   "spearman_brain_vs_tissue": 0.2717989002356638,
+   "random_abs_q50_q95_max": [
+    0.12753363788475044,
+    0.27120611565808694,
+    0.37779023275108786
+   ],
+   "p_abs": 0.05189620758483034,
+   "random_signed_q05_q50_q95": [
+    -0.01476898896579029,
+    0.12690822730144158,
+    0.27120611565808694
+   ]
+  },
+  "whole_blood": {
+   "donors_shared_with_brain": 291,
+   "signature_genes_positive_negative": [
+    76,
+    92
+   ],
+   "spearman_brain_vs_tissue": 0.3339310150037254,
+   "random_abs_q50_q95_max": [
+    0.0889512488495196,
+    0.21857695922551354,
+    0.3270929003793542
+   ],
+   "p_abs": 0.001996007984031936,
+   "random_signed_q05_q50_q95": [
+    -0.08142396602856601,
+    0.07747517640699493,
+    0.21857695922551354
+   ]
+  },
+  "nerve_tibial": {
+   "donors_shared_with_brain": 253,
+   "signature_genes_positive_negative": [
+    95,
+    100
+   ],
+   "spearman_brain_vs_tissue": 0.2814223320899117,
+   "random_abs_q50_q95_max": [
+    0.18153622595594526,
+    0.33268594637132815,
+    0.5065831691987118
+   ],
+   "p_abs": 0.1277445109780439,
+   "random_signed_q05_q50_q95": [
+    0.018586708282018114,
+    0.18153622595594526,
+    0.33268594637132815
+   ]
+  },
+  "_between_non_brain_tissues": {
+   "pair_spearman_median_min_max": [
+    0.3068625989840539,
+    0.1000515530110239,
+    0.6102988927492937
+   ],
+   "matrix": {
+    "pituitary": {
+     "pituitary": 1.0,
+     "heart_left_ventricle": 0.479,
+     "muscle_skeletal": 0.264,
+     "thyroid": 0.61,
+     "lung": 0.429,
+     "adipose_subcutaneous": 0.307,
+     "whole_blood": 0.214,
+     "nerve_tibial": 0.333
+    },
+    "heart_left_ventricle": {
+     "pituitary": 0.479,
+     "heart_left_ventricle": 1.0,
+     "muscle_skeletal": 0.307,
+     "thyroid": 0.502,
+     "lung": 0.328,
+     "adipose_subcutaneous": 0.265,
+     "whole_blood": 0.185,
+     "nerve_tibial": 0.292
+    },
+    "muscle_skeletal": {
+     "pituitary": 0.264,
+     "heart_left_ventricle": 0.307,
+     "muscle_skeletal": 1.0,
+     "thyroid": 0.328,
+     "lung": 0.276,
+     "adipose_subcutaneous": 0.368,
+     "whole_blood": 0.127,
+     "nerve_tibial": 0.351
+    },
+    "thyroid": {
+     "pituitary": 0.61,
+     "heart_left_ventricle": 0.502,
+     "muscle_skeletal": 0.328,
+     "thyroid": 1.0,
+     "lung": 0.447,
+     "adipose_subcutaneous": 0.318,
+     "whole_blood": 0.141,
+     "nerve_tibial": 0.397
+    },
+    "lung": {
+     "pituitary": 0.429,
+     "heart_left_ventricle": 0.328,
+     "muscle_skeletal": 0.276,
+     "thyroid": 0.447,
+     "lung": 1.0,
+     "adipose_subcutaneous": 0.187,
+     "whole_blood": 0.128,
+     "nerve_tibial": 0.299
+    },
+    "adipose_subcutaneous": {
+     "pituitary": 0.307,
+     "heart_left_ventricle": 0.265,
+     "muscle_skeletal": 0.368,
+     "thyroid": 0.318,
+     "lung": 0.187,
+     "adipose_subcutaneous": 1.0,
+     "whole_blood": 0.181,
+     "nerve_tibial": 0.455
+    },
+    "whole_blood": {
+     "pituitary": 0.214,
+     "heart_left_ventricle": 0.185,
+     "muscle_skeletal": 0.127,
+     "thyroid": 0.141,
+     "lung": 0.128,
+     "adipose_subcutaneous": 0.181,
+     "whole_blood": 1.0,
+     "nerve_tibial": 0.1
+    },
+    "nerve_tibial": {
+     "pituitary": 0.333,
+     "heart_left_ventricle": 0.292,
+     "muscle_skeletal": 0.351,
+     "thyroid": 0.397,
+     "lung": 0.299,
+     "adipose_subcutaneous": 0.455,
+     "whole_blood": 0.1,
+     "nerve_tibial": 1.0
+    }
+   }
+  },
+  "_summary": {
+   "tissues": 8,
+   "median_spearman_brain_vs_tissue": 0.36023361979547885,
+   "range": [
+    0.2717989002356638,
+    0.6196975525031373
+   ],
+   "tissues_above_random_q95": 7
+  }
+ }
+}

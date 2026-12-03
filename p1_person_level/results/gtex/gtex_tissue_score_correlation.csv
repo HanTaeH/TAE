@@ -1,0 +1,14 @@
+tissue,brain_amygdala,brain_anterior_cingulate_cortex_ba24,brain_caudate_basal_ganglia,brain_cerebellar_hemisphere,brain_cerebellum,brain_cortex,brain_frontal_cortex_ba9,brain_hippocampus,brain_hypothalamus,brain_nucleus_accumbens_basal_ganglia,brain_putamen_basal_ganglia,brain_spinal_cord_cervical_c-1,brain_substantia_nigra
+brain_amygdala,1.0,0.755,0.763,0.649,0.634,0.649,0.798,0.681,0.6,0.628,0.601,0.707,0.688
+brain_anterior_cingulate_cortex_ba24,0.755,1.0,0.846,0.735,0.699,0.799,0.806,0.733,0.744,0.762,0.703,0.672,0.782
+brain_caudate_basal_ganglia,0.763,0.846,1.0,0.734,0.698,0.709,0.773,0.689,0.635,0.739,0.765,0.758,0.753
+brain_cerebellar_hemisphere,0.649,0.735,0.734,1.0,0.82,0.656,0.784,0.699,0.63,0.676,0.625,0.716,0.712
+brain_cerebellum,0.634,0.699,0.698,0.82,1.0,0.78,0.767,0.693,0.602,0.607,0.632,0.639,0.749
+brain_cortex,0.649,0.799,0.709,0.656,0.78,1.0,0.744,0.608,0.628,0.684,0.55,0.564,0.634
+brain_frontal_cortex_ba9,0.798,0.806,0.773,0.784,0.767,0.744,1.0,0.806,0.78,0.765,0.682,0.74,0.752
+brain_hippocampus,0.681,0.733,0.689,0.699,0.693,0.608,0.806,1.0,0.804,0.674,0.649,0.545,0.827
+brain_hypothalamus,0.6,0.744,0.635,0.63,0.602,0.628,0.78,0.804,1.0,0.733,0.642,0.544,0.736
+brain_nucleus_accumbens_basal_ganglia,0.628,0.762,0.739,0.676,0.607,0.684,0.765,0.674,0.733,1.0,0.774,0.567,0.747
+brain_putamen_basal_ganglia,0.601,0.703,0.765,0.625,0.632,0.55,0.682,0.649,0.642,0.774,1.0,0.635,0.736
+brain_spinal_cord_cervical_c-1,0.707,0.672,0.758,0.716,0.639,0.564,0.74,0.545,0.544,0.567,0.635,1.0,0.737
+brain_substantia_nigra,0.688,0.782,0.753,0.712,0.749,0.634,0.752,0.827,0.736,0.747,0.736,0.737,1.0

@@ -4,6 +4,7 @@ Independent replication and decomposition of the pathology-adjusted, person-leve
 reported by Dong et al. (2026 preprint, doi 10.21203/rs.3.rs-11296978/v1), in open data only.
 
 - `ANALYSIS_PLAN.md`: plan fixed before the full run. `CHANGELOG.md`: every later change, with date and reason.
+- `GTEX_CHECK_PLAN.md`: plan of the exploratory external check in GTEx, fixed before GTEx expression was read.
 - `src/`: one script per analysis; each file starts with the question, the method and the inputs.
 - `results/`: summary tables of the run of 2026-12-03 (the larger files are not in the repository).
 
@@ -13,6 +14,10 @@ reported by Dong et al. (2026 preprint, doi 10.21203/rs.3.rs-11296978/v1), in op
 - Quantitative neuropathology, nine region files:
   `https://sea-ad-quantitative-neuropathology.s3.amazonaws.com/full-tabular-data/<region>_all-values_aibs-ids_20250922.csv`
 - Hallmark gene sets (MSigDB, symbols) for `programs.py`.
+- GTEx v8 open-access files for the external check (`https://storage.googleapis.com/adult-gtex/`):
+  `bulk-gex/v8/rna-seq/tpms-by-tissue/gene_tpm_2017-06-05_v8_<tissue>.gct.gz` (13 brain tissues, 8 other
+  tissues), `annotations/v8/metadata-files/GTEx_Analysis_v8_Annotations_SubjectPhenotypesDS.txt` (saved as
+  `subj.txt`) and `..._SampleAttributesDS.txt` (saved as `samp.txt`).
 
 ## Run order
 
@@ -31,6 +36,12 @@ directory with `PYTHONPATH=src`.
 | 7 | `programs.py main` | 5.7 | `programs/` |
 | 8 | `robustness.py` | 5.8 | `robustness/` |
 | 9 | `systemic_state.py main`, then `axis_decomposition.py main` | exploratory | `systemic_state/` |
+| 10 | `gtex_prepare.py <downloads> <P1_GTEX>`, `gtex_prepare.py <downloads> <P1_GTEX_BODY> body` | GTEx plan, data | `P1_GTEX`, `P1_GTEX_BODY` |
+| 11 | `gtex_axis.py` | GTEx plan G1, G2 | `gtex/` |
+| 12 | `gtex_reverse.py main` | GTEx plan G3 | `gtex/` |
+| 13 | `gtex_body.py`, `gtex_markers.py` | exploratory | `gtex/` |
 
-Steps 4 to 9 read the outputs of step 3; step 9 also reads those of steps 2 and 7. All random draws use
-the seed in `common.py`.
+Steps 4 to 9 read the outputs of step 3; step 9 also reads those of steps 2 and 7. Steps 11 to 13 read the
+gene table of step 7 and the arrays of step 10 (`P1_GTEX`, `P1_GTEX_BODY`); step 12 also needs steps 3 and 9,
+step 13 needs step 11. `GTEX_CHECK_PLAN.md` holds the plan of the external check. All random draws use the
+seed in `common.py`.

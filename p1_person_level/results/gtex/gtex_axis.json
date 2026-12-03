@@ -1,0 +1,1174 @@
+{
+ "sea_ad_genes_with_15_subclasses": 5679,
+ "matched_by_symbol": 5338,
+ "universe_all_tissues": 5105,
+ "universe_cortical": 5251,
+ "of_unrestricted_top_100_in_universe": {
+  "positive": 80,
+  "negative": 84
+ },
+ "non_mitochondrial_share_of_tpm_min_median_max": [
+  0.072757953125,
+  0.41640873437500003,
+  0.8905996875
+ ],
+ "primary_all_tissues": {
+  "tissues": 13,
+  "samples": 2642,
+  "donors": 382,
+  "genes_in_universe": 5105,
+  "genes_per_side": 100,
+  "normalization": "nonmt",
+  "adjustment": [
+   "rin",
+   "isch",
+   "isch2",
+   "age",
+   "female"
+  ],
+  "coherence_planned": 0.5828603531374906,
+  "score_variance": 0.19241087730489068,
+  "icc": 0.7182203278296714,
+  "n_donors_icc": 351,
+  "slow_vs_fast": {
+   "d": 0.45082788228254894,
+   "n": [
+    100,
+    229
+   ],
+   "p_perm": 0.00039996000399960006
+  },
+  "ventilator_vs_fast": {
+   "d": -0.2509315395304156,
+   "n": [
+    20,
+    229
+   ],
+   "p_perm": 0.28977102289771023
+  },
+  "intermediate_vs_fast": {
+   "d": 0.8083818449599028,
+   "n": [
+    33,
+    229
+   ],
+   "p_perm": 9.999000099990002e-05
+  },
+  "spread": {
+   "sd_fast": 0.603354264500057,
+   "sd_intermediate": 1.2575299880082802,
+   "sd_slow": 1.4500851460162565,
+   "sd_ventilator": 0.7234738888907492,
+   "log_sd_ratio_slow_fast": 0.876873027549588,
+   "log_sd_ratio_intermediate_fast": 0.734400221480719,
+   "log_sd_ratio_ventilator_fast": 0.18155992789670491,
+   "log_mad_ratio_slow_fast": 0.7797592504391134,
+   "excess_kurtosis": 4.1378732091949555,
+   "skewness": 1.382792604854669
+  },
+  "trend_fast_intermediate_slow": {
+   "rho": 0.15035322947476018,
+   "n": 362,
+   "p_perm": 0.003999600039996
+  },
+  "weighted_all_genes": {
+   "icc": 0.6980397745602775,
+   "n_donors_icc": 351,
+   "slow_vs_fast": {
+    "d": 0.4213895576523362,
+    "n": [
+     100,
+     229
+    ]
+   },
+   "ventilator_vs_fast": {
+    "d": -0.25951624963260067,
+    "n": [
+     20,
+     229
+    ]
+   },
+   "intermediate_vs_fast": {
+    "d": 0.7939626391611316,
+    "n": [
+     33,
+     229
+    ]
+   },
+   "spread": {
+    "sd_fast": 0.6044241984344945,
+    "sd_intermediate": 1.341299451933833,
+    "sd_slow": 1.4327575099589356,
+    "sd_ventilator": 0.7994790107663194,
+    "log_sd_ratio_slow_fast": 0.8630799283418277,
+    "log_sd_ratio_intermediate_fast": 0.7971178965840285,
+    "log_sd_ratio_ventilator_fast": 0.27968401226345824,
+    "log_mad_ratio_slow_fast": 0.7743722834338473,
+    "excess_kurtosis": 5.0589596760481435,
+    "skewness": 1.4613609140461652
+   },
+   "trend_fast_intermediate_slow": {
+    "rho": 0.14547326316965156,
+    "n": 362
+   }
+  },
+  "random_signatures": {
+   "n": 1000,
+   "icc_q05_q50_q95_max": [
+    0.2327249753247314,
+    0.32582249617837056,
+    0.4465272717727356,
+    0.5563687153655208
+   ],
+   "icc_p_higher": 0.000999000999000999,
+   "abs_d_slow_fast_q50_q95_max": [
+    0.3060116635008203,
+    0.7906682816810933,
+    1.3052950152003557
+   ],
+   "d_slow_fast_p_abs": 0.3066933066933067,
+   "abs_trend_q50_q95": [
+    0.13263676224918672,
+    0.3300522251545814
+   ],
+   "trend_p_abs": 0.4325674325674326,
+   "abs_d_ventilator_fast_q50_q95": [
+    0.2792090439120703,
+    0.771852737799209
+   ],
+   "d_ventilator_fast_p_abs": 0.5404595404595405,
+   "coherence_planned_q05_q50_q95": [
+    0.9275058103662067,
+    0.9593507781413828,
+    0.975011260937977
+   ],
+   "coherence_planned_p_lower": 0.000999000999000999,
+   "score_variance_q50_q95_max": [
+    0.015858260314010247,
+    0.028632211830822325,
+    0.07134141366141443
+   ],
+   "score_variance_p_higher": 0.000999000999000999,
+   "spread": {
+    "log_sd_ratio_slow_fast_q05_q50_q95_max": [
+     0.01635403692055226,
+     0.239188949415003,
+     0.4748298611289651,
+     0.6957771035777586
+    ],
+    "p_slow_fast_higher": 0.000999000999000999,
+    "log_sd_ratio_intermediate_fast_q05_q50_q95_max": [
+     0.030588443682285735,
+     0.30188571575534,
+     0.5328987930314347,
+     0.7814838510150589
+    ],
+    "p_intermediate_fast_higher": 0.001998001998001998,
+    "log_sd_ratio_ventilator_fast_q05_q50_q95_max": [
+     -0.13005126990873603,
+     0.20502293091796406,
+     0.5087470853294477,
+     0.8498340664040769
+    ],
+    "p_ventilator_fast_higher": 0.5454545454545454,
+    "log_mad_ratio_slow_fast_q05_q50_q95_max": [
+     -0.055148066033296264,
+     0.23455594853768907,
+     0.5264517699919238,
+     0.809843468057312
+    ],
+    "p_mad_slow_fast_higher": 0.003996003996003996,
+    "excess_kurtosis_q05_q50_q95_max": [
+     0.25742845325991853,
+     1.2656792783372701,
+     3.3015268882625977,
+     9.591661205027492
+    ],
+    "p_kurtosis_higher": 0.01998001998001998
+   }
+  }
+ },
+ "between_tissues": {
+  "pair_correlation_median_min_max": [
+   0.7079210634551687,
+   0.5444395051214415,
+   0.8464053707309283
+  ],
+  "cortex_vs_frontal_cortex": 0.7444219239900605,
+  "cerebellum_vs_cerebellar_hemisphere": 0.8199157693167672,
+  "same_donor_pairs_all": [
+   10246,
+   0.700954415297963
+  ],
+  "same_donor_pairs_no_shared_batch": [
+   6421,
+   0.6527425678913132
+  ],
+  "same_donor_pairs_shared_batch": [
+   3825,
+   0.7677972072736595
+  ]
+ },
+ "single_genes": {
+  "CIRBP": {
+   "sea_ad_mean_r": -0.7596942987206262,
+   "icc": 0.7721726142241491,
+   "slow_vs_fast": {
+    "d": -0.6487323469981807,
+    "n": [
+     100,
+     229
+    ],
+    "p_perm": 0.0001999600079984003
+   },
+   "ventilator_vs_fast": {
+    "d": -0.4807126451306095,
+    "n": [
+     20,
+     229
+    ],
+    "p_perm": 0.041391721655668866
+   },
+   "log_sd_ratio_slow_fast": 0.71711607913466,
+   "log_sd_ratio_intermediate_fast": 0.623322804348166
+  },
+  "RBM3": {
+   "sea_ad_mean_r": NaN,
+   "icc": 0.8718549675430484,
+   "slow_vs_fast": {
+    "d": -0.2846598151549303,
+    "n": [
+     100,
+     229
+    ],
+    "p_perm": 0.016596680663867228
+   },
+   "ventilator_vs_fast": {
+    "d": 0.6895211017095303,
+    "n": [
+     20,
+     229
+    ],
+    "p_perm": 0.002999400119976005
+   },
+   "log_sd_ratio_slow_fast": 0.6845083626472114,
+   "log_sd_ratio_intermediate_fast": 0.638960861510504
+  },
+  "SLC5A3": {
+   "sea_ad_mean_r": 0.7154602611344418,
+   "icc": 0.5536518742213314,
+   "slow_vs_fast": {
+    "d": 0.15682183295914687,
+    "n": [
+     100,
+     229
+    ],
+    "p_perm": 0.1939612077584483
+   },
+   "ventilator_vs_fast": {
+    "d": -0.24921602869103554,
+    "n": [
+     20,
+     229
+    ],
+    "p_perm": 0.2933413317336533
+   },
+   "log_sd_ratio_slow_fast": 0.7817790317146561,
+   "log_sd_ratio_intermediate_fast": 0.6143361963348954
+  },
+  "HSPH1": {
+   "sea_ad_mean_r": 0.3995271538839643,
+   "icc": 0.6467244372610182,
+   "slow_vs_fast": {
+    "d": -0.18924086424540015,
+    "n": [
+     100,
+     229
+    ],
+    "p_perm": 0.11377724455108978
+   },
+   "ventilator_vs_fast": {
+    "d": 0.38117824637295405,
+    "n": [
+     20,
+     229
+    ],
+    "p_perm": 0.10717856428714258
+   },
+   "log_sd_ratio_slow_fast": 0.32200450887133386,
+   "log_sd_ratio_intermediate_fast": 0.2987077858887664
+  },
+  "HSPA1A": {
+   "sea_ad_mean_r": NaN,
+   "icc": 0.7775088887613131,
+   "slow_vs_fast": {
+    "d": -0.1717527610921878,
+    "n": [
+     100,
+     229
+    ],
+    "p_perm": 0.15176964607078583
+   },
+   "ventilator_vs_fast": {
+    "d": 0.5481235759895026,
+    "n": [
+     20,
+     229
+    ],
+    "p_perm": 0.01919616076784643
+   },
+   "log_sd_ratio_slow_fast": 0.15655265263256768,
+   "log_sd_ratio_intermediate_fast": 0.30541788301052547
+  },
+  "FKBP5": {
+   "sea_ad_mean_r": NaN,
+   "icc": 0.8421662672471586,
+   "slow_vs_fast": {
+    "d": 1.3304999053927618,
+    "n": [
+     100,
+     229
+    ],
+    "p_perm": 0.0001999600079984003
+   },
+   "ventilator_vs_fast": {
+    "d": 0.7782843621233079,
+    "n": [
+     20,
+     229
+    ],
+    "p_perm": 0.0015996800639872025
+   },
+   "log_sd_ratio_slow_fast": -0.1018408735480071,
+   "log_sd_ratio_intermediate_fast": -0.020969982046407713
+  }
+ },
+ "all_tissues_50_per_side": {
+  "tissues": 13,
+  "samples": 2642,
+  "donors": 382,
+  "genes_in_universe": 5105,
+  "genes_per_side": 50,
+  "normalization": "nonmt",
+  "adjustment": [
+   "rin",
+   "isch",
+   "isch2",
+   "age",
+   "female"
+  ],
+  "coherence_planned": 0.4637497699409547,
+  "score_variance": 0.2750884680071826,
+  "icc": 0.7602564321024874,
+  "n_donors_icc": 351,
+  "slow_vs_fast": {
+   "d": 0.6193613204794947,
+   "n": [
+    100,
+    229
+   ],
+   "p_perm": 9.999000099990002e-05
+  },
+  "ventilator_vs_fast": {
+   "d": 0.0017006919357262476,
+   "n": [
+    20,
+    229
+   ],
+   "p_perm": 0.9937006299370063
+  },
+  "intermediate_vs_fast": {
+   "d": 0.9508283192150943,
+   "n": [
+    33,
+    229
+   ],
+   "p_perm": 9.999000099990002e-05
+  },
+  "spread": {
+   "sd_fast": 0.6023844979542452,
+   "sd_intermediate": 1.2116307180328714,
+   "sd_slow": 1.4083943779391046,
+   "sd_ventilator": 0.6995396293868854,
+   "log_sd_ratio_slow_fast": 0.8493096531191195,
+   "log_sd_ratio_intermediate_fast": 0.6988264897638522,
+   "log_sd_ratio_ventilator_fast": 0.14952650403078693,
+   "log_mad_ratio_slow_fast": 0.7852943039930685,
+   "excess_kurtosis": 3.628353876113079,
+   "skewness": 1.4597204575917313
+  },
+  "trend_fast_intermediate_slow": {
+   "rho": 0.23171521487282218,
+   "n": 362,
+   "p_perm": 9.999000099990002e-05
+  }
+ },
+ "all_tissues_200_per_side": {
+  "tissues": 13,
+  "samples": 2642,
+  "donors": 382,
+  "genes_in_universe": 5105,
+  "genes_per_side": 200,
+  "normalization": "nonmt",
+  "adjustment": [
+   "rin",
+   "isch",
+   "isch2",
+   "age",
+   "female"
+  ],
+  "coherence_planned": 0.6409393661846737,
+  "score_variance": 0.1554607352442274,
+  "icc": 0.6743545363170628,
+  "n_donors_icc": 351,
+  "slow_vs_fast": {
+   "d": 0.452451679591996,
+   "n": [
+    100,
+    229
+   ],
+   "p_perm": 0.00039996000399960006
+  },
+  "ventilator_vs_fast": {
+   "d": -0.313069635115963,
+   "n": [
+    20,
+    229
+   ],
+   "p_perm": 0.1852814718528147
+  },
+  "intermediate_vs_fast": {
+   "d": 0.7723006413995299,
+   "n": [
+    33,
+    229
+   ],
+   "p_perm": 9.999000099990002e-05
+  },
+  "spread": {
+   "sd_fast": 0.6099730577156631,
+   "sd_intermediate": 1.2550284967122964,
+   "sd_slow": 1.4019790886720938,
+   "sd_ventilator": 0.7816315022516892,
+   "log_sd_ratio_slow_fast": 0.8322253636154648,
+   "log_sd_ratio_intermediate_fast": 0.7214987693390617,
+   "log_sd_ratio_ventilator_fast": 0.2479686162292601,
+   "log_mad_ratio_slow_fast": 0.7356276572517789,
+   "excess_kurtosis": 3.634617648332887,
+   "skewness": 1.2279261207903909
+  },
+  "trend_fast_intermediate_slow": {
+   "rho": 0.15962682914686324,
+   "n": 362,
+   "p_perm": 0.0032996700329967
+  }
+ },
+ "all_tissues_plus_site": {
+  "tissues": 13,
+  "samples": 2642,
+  "donors": 382,
+  "genes_in_universe": 5105,
+  "genes_per_side": 100,
+  "normalization": "nonmt",
+  "adjustment": [
+   "rin",
+   "isch",
+   "isch2",
+   "age",
+   "female",
+   "center"
+  ],
+  "coherence_planned": 0.5711588012345922,
+  "score_variance": 0.19400143049543153,
+  "icc": 0.7100166724540914,
+  "n_donors_icc": 351,
+  "slow_vs_fast": {
+   "d": 0.33867170887955106,
+   "n": [
+    100,
+    229
+   ],
+   "p_perm": 0.005599440055994401
+  },
+  "ventilator_vs_fast": {
+   "d": -0.29102196275391445,
+   "n": [
+    20,
+    229
+   ],
+   "p_perm": 0.21007899210078992
+  },
+  "intermediate_vs_fast": {
+   "d": 0.771439383419862,
+   "n": [
+    33,
+    229
+   ],
+   "p_perm": 0.00019998000199980003
+  },
+  "spread": {
+   "sd_fast": 0.622446136528461,
+   "sd_intermediate": 1.258595434083363,
+   "sd_slow": 1.4282805658421327,
+   "sd_ventilator": 0.7588206059913907,
+   "log_sd_ratio_slow_fast": 0.8305695013502667,
+   "log_sd_ratio_intermediate_fast": 0.7040945463820243,
+   "log_sd_ratio_ventilator_fast": 0.19810829678663558,
+   "log_mad_ratio_slow_fast": 0.7810653168779321,
+   "excess_kurtosis": 3.7094934355612375,
+   "skewness": 1.2693770571285876
+  },
+  "trend_fast_intermediate_slow": {
+   "rho": 0.10478023840953712,
+   "n": 362,
+   "p_perm": 0.048795120487951205
+  }
+ },
+ "all_tissues_plus_cell_class_markers": {
+  "tissues": 13,
+  "samples": 2642,
+  "donors": 382,
+  "genes_in_universe": 5105,
+  "genes_per_side": 100,
+  "normalization": "nonmt",
+  "adjustment": [
+   "rin",
+   "isch",
+   "isch2",
+   "age",
+   "female",
+   "class"
+  ],
+  "coherence_planned": 0.5395612087027496,
+  "score_variance": 0.23532238746411346,
+  "icc": 0.6812417198949081,
+  "n_donors_icc": 351,
+  "slow_vs_fast": {
+   "d": 0.28710859075812856,
+   "n": [
+    100,
+    229
+   ],
+   "p_perm": 0.013398660133986601
+  },
+  "ventilator_vs_fast": {
+   "d": -0.3666387026860464,
+   "n": [
+    20,
+    229
+   ],
+   "p_perm": 0.11738826117388261
+  },
+  "intermediate_vs_fast": {
+   "d": 0.6874169410659762,
+   "n": [
+    33,
+    229
+   ],
+   "p_perm": 0.0004999500049995
+  },
+  "spread": {
+   "sd_fast": 0.5865296430098371,
+   "sd_intermediate": 1.2740722501879818,
+   "sd_slow": 1.4316223904009082,
+   "sd_ventilator": 0.6845710990595922,
+   "log_sd_ratio_slow_fast": 0.8923404098605626,
+   "log_sd_ratio_intermediate_fast": 0.7757503367850569,
+   "log_sd_ratio_ventilator_fast": 0.15456930036695113,
+   "log_mad_ratio_slow_fast": 0.8125365313466577,
+   "excess_kurtosis": 4.300665547657502,
+   "skewness": 1.1960308372956945
+  },
+  "trend_fast_intermediate_slow": {
+   "rho": 0.07082279115273583,
+   "n": 362,
+   "p_perm": 0.17668233176682333
+  }
+ },
+ "all_tissues_plus_site_and_markers": {
+  "tissues": 13,
+  "samples": 2642,
+  "donors": 382,
+  "genes_in_universe": 5105,
+  "genes_per_side": 100,
+  "normalization": "nonmt",
+  "adjustment": [
+   "rin",
+   "isch",
+   "isch2",
+   "age",
+   "female",
+   "center",
+   "class"
+  ],
+  "coherence_planned": 0.546251893994459,
+  "score_variance": 0.23300414047331353,
+  "icc": 0.6747857946660833,
+  "n_donors_icc": 351,
+  "slow_vs_fast": {
+   "d": 0.18861597417728287,
+   "n": [
+    100,
+    229
+   ],
+   "p_perm": 0.11528847115288471
+  },
+  "ventilator_vs_fast": {
+   "d": -0.3912270071545064,
+   "n": [
+    20,
+    229
+   ],
+   "p_perm": 0.09909009099090091
+  },
+  "intermediate_vs_fast": {
+   "d": 0.6686424047055541,
+   "n": [
+    33,
+    229
+   ],
+   "p_perm": 0.0005999400059994001
+  },
+  "spread": {
+   "sd_fast": 0.6029125998527074,
+   "sd_intermediate": 1.2655897672842633,
+   "sd_slow": 1.4056113787904598,
+   "sd_ventilator": 0.6939241482000333,
+   "log_sd_ratio_slow_fast": 0.8464553881453861,
+   "log_sd_ratio_intermediate_fast": 0.7415212676913634,
+   "log_sd_ratio_ventilator_fast": 0.14059041397086258,
+   "log_mad_ratio_slow_fast": 0.7786695734403091,
+   "excess_kurtosis": 3.9122869707738617,
+   "skewness": 1.0797173149712445
+  },
+  "trend_fast_intermediate_slow": {
+   "rho": 0.03415946704783221,
+   "n": 362,
+   "p_perm": 0.5198480151984801
+  }
+ },
+ "all_tissues_sample_centred": {
+  "tissues": 13,
+  "samples": 2642,
+  "donors": 382,
+  "genes_in_universe": 5105,
+  "genes_per_side": 100,
+  "normalization": "centre",
+  "adjustment": [
+   "rin",
+   "isch",
+   "isch2",
+   "age",
+   "female"
+  ],
+  "coherence_planned": -0.532564371220096,
+  "score_variance": 0.2494807832819679,
+  "icc": 0.6889297498396323,
+  "n_donors_icc": 351,
+  "slow_vs_fast": {
+   "d": 0.40888003141891627,
+   "n": [
+    100,
+    229
+   ],
+   "p_perm": 0.00039996000399960006
+  },
+  "ventilator_vs_fast": {
+   "d": -0.2380671198227262,
+   "n": [
+    20,
+    229
+   ],
+   "p_perm": 0.30826917308269175
+  },
+  "intermediate_vs_fast": {
+   "d": 0.7542714180462361,
+   "n": [
+    33,
+    229
+   ],
+   "p_perm": 9.999000099990002e-05
+  },
+  "spread": {
+   "sd_fast": 0.6079477037233026,
+   "sd_intermediate": 1.2599908579556038,
+   "sd_slow": 1.4201028268958422,
+   "sd_ventilator": 0.7725250139343717,
+   "log_sd_ratio_slow_fast": 0.8483956966267255,
+   "log_sd_ratio_intermediate_fast": 0.7287708796746163,
+   "log_sd_ratio_ventilator_fast": 0.23957552409143712,
+   "log_mad_ratio_slow_fast": 0.8324096926721187,
+   "excess_kurtosis": 3.5351927534806022,
+   "skewness": 1.144210700595355
+  },
+  "trend_fast_intermediate_slow": {
+   "rho": 0.14165791145448312,
+   "n": 362,
+   "p_perm": 0.008399160083991601
+  }
+ },
+ "as_planned_tpm": {
+  "tissues": 13,
+  "samples": 2642,
+  "donors": 382,
+  "genes_in_universe": 5105,
+  "genes_per_side": 100,
+  "normalization": "tpm",
+  "adjustment": [
+   "rin",
+   "isch",
+   "isch2",
+   "age",
+   "female"
+  ],
+  "coherence_planned": 0.9530303464421722,
+  "score_variance": 0.06955083981637651,
+  "icc": 0.7016277410909135,
+  "n_donors_icc": 351,
+  "slow_vs_fast": {
+   "d": 0.44900719200450445,
+   "n": [
+    100,
+    229
+   ],
+   "p_perm": 0.0006999300069993001
+  },
+  "ventilator_vs_fast": {
+   "d": -0.280867577051872,
+   "n": [
+    20,
+    229
+   ],
+   "p_perm": 0.22827717228277172
+  },
+  "intermediate_vs_fast": {
+   "d": 0.7896557822215442,
+   "n": [
+    33,
+    229
+   ],
+   "p_perm": 9.999000099990002e-05
+  },
+  "spread": {
+   "sd_fast": 0.5972125999908108,
+   "sd_intermediate": 1.250585525082057,
+   "sd_slow": 1.4195597500016253,
+   "sd_ventilator": 0.769623925475602,
+   "log_sd_ratio_slow_fast": 0.8658289034277749,
+   "log_sd_ratio_intermediate_fast": 0.7390939768010045,
+   "log_sd_ratio_ventilator_fast": 0.2536288231776607,
+   "log_mad_ratio_slow_fast": 0.8956247607630108,
+   "excess_kurtosis": 3.701979185972714,
+   "skewness": 1.2612874827578164
+  },
+  "trend_fast_intermediate_slow": {
+   "rho": 0.14838992390266045,
+   "n": 362,
+   "p_perm": 0.005499450054994501
+  },
+  "weighted_all_genes": {
+   "icc": 0.6372409750533269,
+   "n_donors_icc": 351,
+   "slow_vs_fast": {
+    "d": 0.43517253951939505,
+    "n": [
+     100,
+     229
+    ]
+   },
+   "ventilator_vs_fast": {
+    "d": -0.25731954020407993,
+    "n": [
+     20,
+     229
+    ]
+   },
+   "intermediate_vs_fast": {
+    "d": 0.7333891708314471,
+    "n": [
+     33,
+     229
+    ]
+   },
+   "spread": {
+    "sd_fast": 0.6045352480627122,
+    "sd_intermediate": 1.3057216797336215,
+    "sd_slow": 1.3621275096083456,
+    "sd_ventilator": 0.8597623919187086,
+    "log_sd_ratio_slow_fast": 0.8123431239115964,
+    "log_sd_ratio_intermediate_fast": 0.7700512003873053,
+    "log_sd_ratio_ventilator_fast": 0.35219608480101844,
+    "log_mad_ratio_slow_fast": 0.6623145305467465,
+    "excess_kurtosis": 4.103289614745114,
+    "skewness": 1.2160722263950192
+   },
+   "trend_fast_intermediate_slow": {
+    "rho": 0.16150264232417091,
+    "n": 362
+   }
+  },
+  "random_signatures": {
+   "n": 1000,
+   "icc_q05_q50_q95_max": [
+    0.22346983005556856,
+    0.3151883780555191,
+    0.4294294127217468,
+    0.5405823870987185
+   ],
+   "icc_p_higher": 0.000999000999000999,
+   "abs_d_slow_fast_q50_q95_max": [
+    0.33932733626938805,
+    0.8144660419758248,
+    1.3120274417796296
+   ],
+   "d_slow_fast_p_abs": 0.34965034965034963,
+   "abs_trend_q50_q95": [
+    0.14535784450962877,
+    0.3335468407426954
+   ],
+   "trend_p_abs": 0.48951048951048953,
+   "abs_d_ventilator_fast_q50_q95": [
+    0.28539828060532924,
+    0.7786566152415321
+   ],
+   "d_ventilator_fast_p_abs": 0.5074925074925075,
+   "coherence_planned_q05_q50_q95": [
+    0.9904540471412946,
+    0.9949867401512164,
+    0.9969705189233387
+   ],
+   "coherence_planned_p_lower": 0.000999000999000999,
+   "score_variance_q50_q95_max": [
+    0.006931480962252517,
+    0.01328802594613893,
+    0.02584531481586792
+   ],
+   "score_variance_p_higher": 0.000999000999000999,
+   "spread": {
+    "log_sd_ratio_slow_fast_q05_q50_q95_max": [
+     -0.0002773236510680435,
+     0.2312873175770111,
+     0.4434369704471772,
+     0.6688833485606636
+    ],
+    "p_slow_fast_higher": 0.000999000999000999,
+    "log_sd_ratio_intermediate_fast_q05_q50_q95_max": [
+     0.04239516965063931,
+     0.301841494081197,
+     0.5307406592838718,
+     0.6789101582993813
+    ],
+    "p_intermediate_fast_higher": 0.000999000999000999,
+    "log_sd_ratio_ventilator_fast_q05_q50_q95_max": [
+     -0.15377221700661736,
+     0.1896326721034104,
+     0.5032422076427445,
+     0.7726602532032398
+    ],
+    "p_ventilator_fast_higher": 0.3676323676323676,
+    "log_mad_ratio_slow_fast_q05_q50_q95_max": [
+     -0.06245133839346901,
+     0.2229093024791769,
+     0.5225311677592592,
+     0.7164936131990085
+    ],
+    "p_mad_slow_fast_higher": 0.000999000999000999,
+    "excess_kurtosis_q05_q50_q95_max": [
+     0.3362195257507161,
+     1.383345358077793,
+     4.3210404094438974,
+     11.34818140236369
+    ],
+    "p_kurtosis_higher": 0.08491508491508491
+   }
+  }
+ },
+ "cortical_tissues": {
+  "tissues": 3,
+  "samples": 640,
+  "donors": 336,
+  "genes_in_universe": 5251,
+  "genes_per_side": 100,
+  "normalization": "nonmt",
+  "adjustment": [
+   "rin",
+   "isch",
+   "isch2",
+   "age",
+   "female"
+  ],
+  "coherence_planned": 0.35916695866092,
+  "score_variance": 0.27351942456011175,
+  "icc": 0.7963974270791431,
+  "n_donors_icc": 214,
+  "slow_vs_fast": {
+   "d": 0.3851058023854126,
+   "n": [
+    86,
+    205
+   ],
+   "p_perm": 0.0028997100289971
+  },
+  "ventilator_vs_fast": {
+   "d": -0.6420851478529885,
+   "n": [
+    17,
+    205
+   ],
+   "p_perm": 0.0124987501249875
+  },
+  "intermediate_vs_fast": {
+   "d": 0.7619371472711364,
+   "n": [
+    28,
+    205
+   ],
+   "p_perm": 0.00029997000299970003
+  },
+  "spread": {
+   "sd_fast": 0.6572268690250797,
+   "sd_intermediate": 1.3213397301885665,
+   "sd_slow": 1.4218590126668618,
+   "sd_ventilator": 0.7471698424594858,
+   "log_sd_ratio_slow_fast": 0.7716911888183089,
+   "log_sd_ratio_intermediate_fast": 0.698372178563283,
+   "log_sd_ratio_ventilator_fast": 0.12826325594692037,
+   "log_mad_ratio_slow_fast": 0.9094364200294531,
+   "excess_kurtosis": 3.929262597948551,
+   "skewness": 1.2454570351789604
+  },
+  "trend_fast_intermediate_slow": {
+   "rho": 0.12618702365051318,
+   "n": 319,
+   "p_perm": 0.023497650234976502
+  },
+  "weighted_all_genes": {
+   "icc": 0.7602153356610413,
+   "n_donors_icc": 214,
+   "slow_vs_fast": {
+    "d": 0.34339802845788514,
+    "n": [
+     86,
+     205
+    ]
+   },
+   "ventilator_vs_fast": {
+    "d": -0.6731024316355425,
+    "n": [
+     17,
+     205
+    ]
+   },
+   "intermediate_vs_fast": {
+    "d": 0.6945222383236276,
+    "n": [
+     28,
+     205
+    ]
+   },
+   "spread": {
+    "sd_fast": 0.6828832030686288,
+    "sd_intermediate": 1.4467641708087176,
+    "sd_slow": 1.3712372734563973,
+    "sd_ventilator": 0.8282734957284842,
+    "log_sd_ratio_slow_fast": 0.697144891374929,
+    "log_sd_ratio_intermediate_fast": 0.7507608961400465,
+    "log_sd_ratio_ventilator_fast": 0.19301956950452256,
+    "log_mad_ratio_slow_fast": 0.6958946678147067,
+    "excess_kurtosis": 4.613443588790778,
+    "skewness": 1.1968588808726395
+   },
+   "trend_fast_intermediate_slow": {
+    "rho": 0.11864941933004455,
+    "n": 319
+   }
+  },
+  "random_signatures": {
+   "n": 1000,
+   "icc_q05_q50_q95_max": [
+    0.2781457475068907,
+    0.45130809343126077,
+    0.6187513854878084,
+    0.7400264799081974
+   ],
+   "icc_p_higher": 0.000999000999000999,
+   "abs_d_slow_fast_q50_q95_max": [
+    0.3465937090464142,
+    0.8524572474812843,
+    1.2777746637460168
+   ],
+   "d_slow_fast_p_abs": 0.45054945054945056,
+   "abs_trend_q50_q95": [
+    0.14547716300403205,
+    0.3504509701181136
+   ],
+   "trend_p_abs": 0.5614385614385614,
+   "abs_d_ventilator_fast_q50_q95": [
+    0.26511866139243334,
+    0.727355000463197
+   ],
+   "d_ventilator_fast_p_abs": 0.08391608391608392,
+   "coherence_planned_q05_q50_q95": [
+    0.9066117329716176,
+    0.9557972060722126,
+    0.9742737592253324
+   ],
+   "coherence_planned_p_lower": 0.000999000999000999,
+   "score_variance_q50_q95_max": [
+    0.01556873679386419,
+    0.03226617845496589,
+    0.05738331355342347
+   ],
+   "score_variance_p_higher": 0.000999000999000999,
+   "spread": {
+    "log_sd_ratio_slow_fast_q05_q50_q95_max": [
+     -0.11830055216842575,
+     0.08028938408074723,
+     0.31892109533807966,
+     0.6326817023465722
+    ],
+    "p_slow_fast_higher": 0.000999000999000999,
+    "log_sd_ratio_intermediate_fast_q05_q50_q95_max": [
+     -0.11490082625787441,
+     0.1738980871349624,
+     0.452288820642396,
+     0.6759251464681922
+    ],
+    "p_intermediate_fast_higher": 0.000999000999000999,
+    "log_sd_ratio_ventilator_fast_q05_q50_q95_max": [
+     -0.313528561040879,
+     0.04060054154470559,
+     0.3951181026326367,
+     0.7306942515162633
+    ],
+    "p_ventilator_fast_higher": 0.3546453546453546,
+    "log_mad_ratio_slow_fast_q05_q50_q95_max": [
+     -0.10791863933712045,
+     0.14146459867862327,
+     0.4515221580597567,
+     0.7221408845123614
+    ],
+    "p_mad_slow_fast_higher": 0.000999000999000999,
+    "excess_kurtosis_q05_q50_q95_max": [
+     0.09534369325124088,
+     1.223109279315993,
+     5.31958685427613,
+     30.258438975314373
+    ],
+    "p_kurtosis_higher": 0.09090909090909091
+   }
+  }
+ },
+ "gene_wise_concordance_cortical": {
+  "n_genes": 5251,
+  "donors": {
+   "slow": 86,
+   "fast": 205,
+   "ventilator": 17,
+   "intermediate": 28
+  },
+  "spearman_slow_vs_fast": 0.07131644813042227,
+  "null_abs_q95_slow": 0.21860838785576406,
+  "p_perm_slow": 0.5074925074925075,
+  "share_of_genes_abs_d_above_0.3_slow": 0.5920776994858122,
+  "spearman_ventilator_vs_fast": -0.16779577414841232,
+  "null_abs_q95_ventilator": 0.17176841101355622,
+  "p_perm_ventilator": 0.06393606393606394,
+  "share_of_genes_abs_d_above_0.3_ventilator": 0.3580270424681013,
+  "spearman_between_slow_and_ventilator_effects": 0.3043466311477195
+ },
+ "donor_components": {
+  "n_donors": 299,
+  "table": [
+   {
+    "component": 1,
+    "variance_share": 0.235,
+    "loading_spearman_with_sea_ad_mean_r": -0.099,
+    "sample_icc": 0.386,
+    "d_slow_vs_fast": -0.366,
+    "d_ventilator_vs_fast": -0.331,
+    "r_age": 0.007,
+    "r_female": -0.022,
+    "r_with_signature_score": -0.259
+   },
+   {
+    "component": 2,
+    "variance_share": 0.165,
+    "loading_spearman_with_sea_ad_mean_r": 0.022,
+    "sample_icc": 0.331,
+    "d_slow_vs_fast": 0.733,
+    "d_ventilator_vs_fast": 0.227,
+    "r_age": -0.004,
+    "r_female": 0.009,
+    "r_with_signature_score": 0.055
+   },
+   {
+    "component": 3,
+    "variance_share": 0.076,
+    "loading_spearman_with_sea_ad_mean_r": 0.312,
+    "sample_icc": 0.676,
+    "d_slow_vs_fast": 0.549,
+    "d_ventilator_vs_fast": 0.122,
+    "r_age": 0.05,
+    "r_female": -0.004,
+    "r_with_signature_score": 0.709
+   },
+   {
+    "component": 4,
+    "variance_share": 0.069,
+    "loading_spearman_with_sea_ad_mean_r": -0.093,
+    "sample_icc": 0.3,
+    "d_slow_vs_fast": -0.199,
+    "d_ventilator_vs_fast": -0.067,
+    "r_age": -0.003,
+    "r_female": -0.001,
+    "r_with_signature_score": -0.239
+   },
+   {
+    "component": 5,
+    "variance_share": 0.059,
+    "loading_spearman_with_sea_ad_mean_r": 0.288,
+    "sample_icc": 0.608,
+    "d_slow_vs_fast": -0.477,
+    "d_ventilator_vs_fast": -0.863,
+    "r_age": 0.012,
+    "r_female": -0.014,
+    "r_with_signature_score": 0.55
+   },
+   {
+    "component": 6,
+    "variance_share": 0.038,
+    "loading_spearman_with_sea_ad_mean_r": 0.112,
+    "sample_icc": 0.234,
+    "d_slow_vs_fast": 0.55,
+    "d_ventilator_vs_fast": -0.181,
+    "r_age": -0.003,
+    "r_female": -0.021,
+    "r_with_signature_score": 0.092
+   },
+   {
+    "component": 7,
+    "variance_share": 0.027,
+    "loading_spearman_with_sea_ad_mean_r": -0.026,
+    "sample_icc": 0.529,
+    "d_slow_vs_fast": 1.23,
+    "d_ventilator_vs_fast": 0.626,
+    "r_age": 0.003,
+    "r_female": -0.007,
+    "r_with_signature_score": -0.013
+   },
+   {
+    "component": 8,
+    "variance_share": 0.022,
+    "loading_spearman_with_sea_ad_mean_r": 0.134,
+    "sample_icc": 0.361,
+    "d_slow_vs_fast": -0.022,
+    "d_ventilator_vs_fast": 0.69,
+    "r_age": -0.015,
+    "r_female": -0.013,
+    "r_with_signature_score": 0.098
+   }
+  ],
+  "share_of_signature_score_variance_in_first_8": 0.9504644312801614
+ }
+}

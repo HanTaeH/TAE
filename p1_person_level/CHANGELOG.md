@@ -45,3 +45,41 @@
   - `axis_decomposition.py`: agreement after the donor value of a marker is removed from every cell, with
     300 random single genes as reference; correlation of the response with the person-level components of
     section 5.1; dementia association given set A plus one covariate or one group of covariates.
+
+## 2026-12-03, external check in GTEx (exploratory; plan in `GTEX_CHECK_PLAN.md`, fixed before any GTEx expression value was read)
+
+Changes to that plan, made after the first run:
+
+- Normalization. Mitochondrial transcripts take 11 to 93% of TPM in the GTEx brain samples (median 58%),
+  so plain TPM carries one factor common to all nuclear genes (random gene pairs correlated at 0.65).
+  TPM is now rescaled to the sum over non-mitochondrial genes before the log. The first run is kept as
+  `as_planned_tpm` in `gtex_axis.json`; the planned statistics barely differ (person share 0.70 against
+  0.72, difference slow against fast 0.45 in both).
+- G2a, coherence. The planned measure (correlation of the positive-set mean with the negative-set mean)
+  is still ruled by a factor common to all genes of the universe (random pairs of sets: 0.96). It is
+  reported as planned, with the same random reference, and next to it the variance of the signed score,
+  which a common factor cannot produce.
+- G2f. RBM3, HSPA1A and FKBP5 are measured in fewer than 15 SEA-AD subclasses; in GTEx they are read
+  from the full gene list.
+
+Outcome under the reading rules of the plan:
+
+- "The axis is external and follows the manner of death": not met. The difference slow against fast is
+  positive (0.45, permutation p 0.0004), but random signatures give differences of the same size
+  (p 0.31), and the gene-wise concordance is 0.07 (p 0.51). By the rules this is "not supported".
+- "The manner of death carries the agreement": not met (donor share 0.71 to 0.66 after removal; random
+  signed sets 0.57 to 0.71).
+- "The manner of death carries the dementia association": not met (0.377 to 0.357).
+
+Analyses added after these results were seen (not in the plan, reported as such):
+
+- `gtex_axis.py`: leading donor-level components of GTEx brain expression; correlation of the score
+  between tissues for same-donor pairs that share no isolation or expression batch; spread of the donor
+  score by death class (log ratio of standard deviations, same random reference). The spread was looked
+  at because the Pearson and Spearman correlations of the score between organs differed, which pointed
+  to a heavy-tailed score.
+- `gtex_body.py`: the same signature in eight non-brain tissues of the same donors, with random
+  signatures, with the death class removed, and with the covariance split into same-gene and cross-gene
+  parts.
+- `gtex_markers.py`: the marker sets of `systemic_state.py` (unchanged) against the signature score in
+  GTEx; the signature is recomputed without the marker genes.
