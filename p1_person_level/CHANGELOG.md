@@ -90,9 +90,30 @@ Analyses added after these results were seen (not in the plan, reported as such)
   100 genes per side) was fixed before its result in SEA-AD was seen. After the first result the variants
   (50 or 200 genes per side, CIRBP or RBM3 alone, all 13 tissues) and a random reference for the dementia
   associations (300 random signed sets as covariate in place of the score) were added; all variants agree.
+  The anchor was chosen with knowledge of SEA-AD: CIRBP was the second strongest gene against the response
+  (exploratory result 6) and RBM3 is the other well-known cold-inducible gene. The 200 genes and their
+  signs come from GTEx alone, the choice of anchor does not. The overlap of this score with the response
+  in SEA-AD (0.81) is therefore not an independent confirmation; what GTEx adds is that the genes around
+  the anchor form a person-level axis, shared by brain and other organs, in donors recruited without
+  regard to dementia.
+- `axis_share.py`: the partial correlation of the response with dementia written as the sum of two
+  contributions, one from the part of the response predicted by the axis score and one from the rest
+  (exact split on rank residuals), with the share of the response variance in the axis part and a donor
+  bootstrap. Added because a partial correlation given a covariate that overlaps with the response cannot
+  be read as "what the covariate explains". The fall predicted from the overlap with the response alone
+  matches the random signed sets (median overlap 0.30: predicted 0.36, observed median 0.37; largest
+  overlap 0.77: predicted 0.25, lowest observed 0.23) and the GTEx-defined score (0.23 against 0.23).
 - Correction of an earlier statement. The first report said that the dementia association of the response
   is not carried by the person-level axis, because adding four marker values (1 to 11 genes each) to set A
-  lowered it only from 0.38 to 0.32. With the axis measured by the 200 GTEx-defined genes the association
-  falls to 0.23 under set A (p 0.052) and to 0.08 and 0.03 under sets B and C, lower than with 99% of the
-  random signed sets, and the axis score itself goes with dementia (0.31, p 0.011). The statement is
-  withdrawn: a large part of the dementia association is carried by the axis.
+  lowered the partial correlation only from 0.38 to 0.32. That reading was wrong. A partial correlation
+  given a covariate that takes most of the response variance stays high even when most of the association
+  runs through that covariate, because what remains is divided by a smaller variance. Written as
+  contributions (`axis_share.py`, set A), the 0.377 is 0.215 from the part predicted by the four markers
+  plus 0.162 from the rest. With the axis measured by the 200 GTEx-defined genes it is 0.249 (95%
+  bootstrap interval 0.07 to 0.42) plus 0.128 (-0.00 to 0.26): 66% of the association (61 to 71% over the
+  six variants of the score) in a part that holds 65% of the response variance. The association is spread
+  over the response in proportion, neither concentrated in the axis nor apart from it. Under sets B and C
+  the split is 0.197 plus 0.043 and 0.178 plus 0.020, with intervals that include 0 for both parts. The
+  axis score itself goes with dementia (0.31, p 0.011), and given the response nothing of that is left
+  (0.01). The statement is withdrawn: about two thirds of the dementia association runs through the axis,
+  and what lies outside it (0.13) is at the border of detection in this sample.

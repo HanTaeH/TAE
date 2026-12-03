@@ -1,0 +1,1163 @@
+{
+ "A": {
+  "slow_death": {
+   "n": 80,
+   "response_dementia": 0.3766413785762201,
+   "variance_share_of_axis_part": 0.22075247197421038,
+   "contribution_axis_part": 0.0646613493727286,
+   "contribution_rest": 0.3119800292034915,
+   "share_of_association_in_axis_part": 0.17167882513907914,
+   "contribution_axis_part_ci95": [
+    -0.04275401219564427,
+    0.20280844634805179
+   ],
+   "contribution_rest_ci95": [
+    0.11829191909271806,
+    0.48999472355229995
+   ],
+   "excess_of_axis_part_over_proportional": -0.018483165995746384,
+   "excess_ci95": [
+    -0.09896170655336115,
+    0.07173384012878717
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.1442,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0014,
+   "axis_part_dementia": 0.13762330261548825,
+   "response_dementia_given_axis": 0.35681354451882225,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.426668237788275,
+    "proportional": 0.33781163925338253,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.17696232618677382,
+    "axis_only": 0.8016323649931658
+   }
+  },
+  "ventilator": {
+   "n": 80,
+   "response_dementia": 0.37664137857622015,
+   "variance_share_of_axis_part": 0.3846117834449317,
+   "contribution_axis_part": 0.11565919269984977,
+   "contribution_rest": 0.2609821858763704,
+   "share_of_association_in_axis_part": 0.3070804199396909,
+   "contribution_axis_part_ci95": [
+    -0.021849468195534485,
+    0.25299070178044186
+   ],
+   "contribution_rest_ci95": [
+    0.07378732328875384,
+    0.4344046765475241
+   ],
+   "excess_of_axis_part_over_proportional": -0.029201519633507936,
+   "excess_ci95": [
+    -0.13810196974209257,
+    0.08556485176863331
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0538,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0022,
+   "axis_part_dementia": 0.18649571758703545,
+   "response_dementia_given_axis": 0.33862831294153434,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.4801240299293315,
+    "proportional": 0.30386855187171374,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.23358197360834398,
+    "axis_only": 0.6073188177340074
+   }
+  },
+  "response_signature": {
+   "n": 80,
+   "response_dementia": 0.37664137857622015,
+   "variance_share_of_axis_part": 0.7719231203650649,
+   "contribution_axis_part": 0.2775620057691708,
+   "contribution_rest": 0.09907937280704938,
+   "share_of_association_in_axis_part": 0.7369397563762398,
+   "contribution_axis_part_ci95": [
+    0.08209414652402802,
+    0.44510208461866757
+   ],
+   "contribution_rest_ci95": [
+    -0.015460335655279583,
+    0.21516888397598524
+   ],
+   "excess_of_axis_part_over_proportional": -0.013176182439984807,
+   "excess_ci95": [
+    -0.10464575383143972,
+    0.084176973453102
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.002,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0438,
+   "axis_part_dementia": 0.31591699717230237,
+   "response_dementia_given_axis": 0.21866232885512069,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.7886556144737886,
+    "proportional": 0.19061307319427154,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.33091393444799044,
+    "axis_only": 0.4286876836795504
+   }
+  },
+  "gtex_cold_shock_axis": {
+   "n": 80,
+   "response_dementia": 0.37664137857622015,
+   "variance_share_of_axis_part": 0.6525085541029008,
+   "contribution_axis_part": 0.24912665379798635,
+   "contribution_rest": 0.12751472477823378,
+   "share_of_association_in_axis_part": 0.6614426028805837,
+   "contribution_axis_part_ci95": [
+    0.07085696664818435,
+    0.41675444646510784
+   ],
+   "contribution_rest_ci95": [
+    -0.003885847908947128,
+    0.260345883869487
+   ],
+   "excess_of_axis_part_over_proportional": 0.0033649324478936815,
+   "excess_ci95": [
+    -0.10051317859394249,
+    0.11696557876143766
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0028,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0278,
+   "axis_part_dementia": 0.3084090332656471,
+   "response_dementia_given_axis": 0.2274007306932854,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.6389339596225169,
+    "proportional": 0.23307306938368302,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.30424337877850977,
+    "axis_only": 0.4662672647974674
+   }
+  },
+  "gtex_cold_shock_axis_50_per_side": {
+   "n": 80,
+   "response_dementia": 0.37664137857622015,
+   "variance_share_of_axis_part": 0.6046286147134541,
+   "contribution_axis_part": 0.22864033863776292,
+   "contribution_rest": 0.14800103993845723,
+   "share_of_association_in_axis_part": 0.6070505038561328,
+   "contribution_axis_part_ci95": [
+    0.05704357248343416,
+    0.3949949902605157
+   ],
+   "contribution_rest_ci95": [
+    0.01097128445506593,
+    0.2881430677511334
+   ],
+   "excess_of_axis_part_over_proportional": 0.0009121836654573112,
+   "excess_ci95": [
+    -0.10130721787531657,
+    0.11017036394072807
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.005,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0172,
+   "axis_part_dementia": 0.29404141653510635,
+   "response_dementia_given_axis": 0.2462625941852538,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.598998056902067,
+    "proportional": 0.2476870794535119,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.29286830868051994,
+    "axis_only": 0.48437718882907355
+   }
+  },
+  "gtex_cold_shock_axis_200_per_side": {
+   "n": 80,
+   "response_dementia": 0.37664137857622015,
+   "variance_share_of_axis_part": 0.685574618000304,
+   "contribution_axis_part": 0.2667804588106404,
+   "contribution_rest": 0.10986091976557974,
+   "share_of_association_in_axis_part": 0.7083142585637403,
+   "contribution_axis_part_ci95": [
+    0.08037311677562924,
+    0.44274956131796983
+   ],
+   "contribution_rest_ci95": [
+    -0.01979101331763486,
+    0.24162272572149604
+   ],
+   "excess_of_axis_part_over_proportional": 0.008564689570140394,
+   "excess_ci95": [
+    -0.09613992340616773,
+    0.12350021281267212
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.002,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0474,
+   "axis_part_dementia": 0.32220082636760594,
+   "response_dementia_given_axis": 0.2069594218113374,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.6716905405528847,
+    "proportional": 0.22228196214956902,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.31185692760761474,
+    "axis_only": 0.45488400448261124
+   }
+  },
+  "gtex_cold_shock_axis_cirbp_only": {
+   "n": 80,
+   "response_dementia": 0.37664137857622015,
+   "variance_share_of_axis_part": 0.5735551116241403,
+   "contribution_axis_part": 0.23464517254779582,
+   "contribution_rest": 0.14199620602842433,
+   "share_of_association_in_axis_part": 0.6229936111502182,
+   "contribution_axis_part_ci95": [
+    0.0629686594889329,
+    0.4026163138792254
+   ],
+   "contribution_rest_ci95": [
+    0.00043182375134407047,
+    0.28932263848027906
+   ],
+   "excess_of_axis_part_over_proportional": 0.018620584616241775,
+   "excess_ci95": [
+    -0.0976295441850463,
+    0.12918139431037284
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0036,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0246,
+   "axis_part_dementia": 0.3098304133428334,
+   "response_dementia_given_axis": 0.22869666962765112,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.5767619138054201,
+    "proportional": 0.2566183506312723,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.2852434023862785,
+    "axis_only": 0.49732518568015666
+   }
+  },
+  "gtex_cold_shock_axis_rbm3_only": {
+   "n": 80,
+   "response_dementia": 0.37664137857622015,
+   "variance_share_of_axis_part": 0.676798194807366,
+   "contribution_axis_part": 0.24844860702706634,
+   "contribution_rest": 0.1281927715491538,
+   "share_of_association_in_axis_part": 0.6596423578478069,
+   "contribution_axis_part_ci95": [
+    0.06385372314193496,
+    0.4224146062670205
+   ],
+   "contribution_rest_ci95": [
+    0.005904731519172787,
+    0.2620669890880854
+   ],
+   "excess_of_axis_part_over_proportional": -0.006461598083077225,
+   "excess_ci95": [
+    -0.10391475134208057,
+    0.09199622704937403
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0038,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0198,
+   "axis_part_dementia": 0.30200001901845047,
+   "response_dementia_given_axis": 0.23653392997123968,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.6625080228504416,
+    "proportional": 0.22520759974038504,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.30985437073862865,
+    "axis_only": 0.457823872929834
+   }
+  },
+  "gtex_cold_shock_axis_all_tissues": {
+   "n": 80,
+   "response_dementia": 0.37664137857622015,
+   "variance_share_of_axis_part": 0.6161601173467288,
+   "contribution_axis_part": 0.2432028870691698,
+   "contribution_rest": 0.13343849150705034,
+   "share_of_association_in_axis_part": 0.6457147326417649,
+   "contribution_axis_part_ci95": [
+    0.06656001384173414,
+    0.40923269670507545
+   ],
+   "contribution_rest_ci95": [
+    0.0013893231730573515,
+    0.27366694735420205
+   ],
+   "excess_of_axis_part_over_proportional": 0.011131491048012254,
+   "excess_ci95": [
+    -0.0965415415373812,
+    0.12162472247875171
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.003,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0238,
+   "axis_part_dementia": 0.30982890644592936,
+   "response_dementia_given_axis": 0.2265272259268424,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.6079291691465579,
+    "proportional": 0.24426693183100065,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.29564791649108013,
+    "axis_only": 0.47982319557484704
+   }
+  },
+  "sea_ad_cirbp": {
+   "n": 80,
+   "response_dementia": 0.37664137857622015,
+   "variance_share_of_axis_part": 0.6599526734769129,
+   "contribution_axis_part": 0.19695129951063509,
+   "contribution_rest": 0.17969007906558507,
+   "share_of_association_in_axis_part": 0.5229146628953792,
+   "contribution_axis_part_ci95": [
+    0.015455287910568436,
+    0.3751787591520623
+   ],
+   "contribution_rest_ci95": [
+    0.047661167899248416,
+    0.310912613962605
+   ],
+   "excess_of_axis_part_over_proportional": -0.051614185222771475,
+   "excess_ci95": [
+    -0.15019232850084696,
+    0.059829128750812935
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0156,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0036,
+   "axis_part_dementia": 0.24243898349493648,
+   "response_dementia_given_axis": 0.3176201697688059,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.6458896843644438,
+    "proportional": 0.2306973295775623,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.3059739316289162,
+    "axis_only": 0.4636301115607497
+   }
+  },
+  "sea_ad_four_markers": {
+   "n": 80,
+   "response_dementia": 0.37664137857622015,
+   "variance_share_of_axis_part": 0.7218689015953766,
+   "contribution_axis_part": 0.21459965033817807,
+   "contribution_rest": 0.16204172823804205,
+   "share_of_association_in_axis_part": 0.5697718374688616,
+   "contribution_axis_part_ci95": [
+    0.03524969302412849,
+    0.39952614005231196
+   ],
+   "contribution_rest_ci95": [
+    0.03742237244477524,
+    0.2756552292468799
+   ],
+   "excess_of_axis_part_over_proportional": -0.05728604791000641,
+   "excess_ci95": [
+    -0.14680828368516108,
+    0.04047154594622225
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.011,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0054,
+   "axis_part_dementia": 0.25258051457388975,
+   "response_dementia_given_axis": 0.3192955389785768,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.7141727172439569,
+    "proportional": 0.2096583713467098,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.320005319023535,
+    "axis_only": 0.4433011566453447
+   }
+  }
+ },
+ "B": {
+  "slow_death": {
+   "n": 79,
+   "response_dementia": 0.24030676153088154,
+   "variance_share_of_axis_part": 0.2329083684846573,
+   "contribution_axis_part": 0.022979388412339204,
+   "contribution_rest": 0.21732737311854233,
+   "share_of_association_in_axis_part": 0.09562522613158411,
+   "contribution_axis_part_ci95": [
+    -0.09780261499452927,
+    0.18712226998251524
+   ],
+   "contribution_rest_ci95": [
+    -0.0070521953650383,
+    0.41822313822108825
+   ],
+   "excess_of_axis_part_over_proportional": -0.032990067351650026,
+   "excess_ci95": [
+    -0.12916942302175793,
+    0.07990446823286997
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.3544,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.03,
+   "axis_part_dementia": 0.047615233601976996,
+   "response_dementia_given_axis": 0.2484183572958244,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.27437362951474537,
+    "proportional": 0.21189954649124698,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.11597343945615385,
+    "axis_only": 0.4979359059131168
+   }
+  },
+  "ventilator": {
+   "n": 79,
+   "response_dementia": 0.24030676153088154,
+   "variance_share_of_axis_part": 0.36514570065029067,
+   "contribution_axis_part": 0.06759135918000093,
+   "contribution_rest": 0.1727154023508806,
+   "share_of_association_in_axis_part": 0.28127115004758135,
+   "contribution_axis_part_ci95": [
+    -0.12500753645134385,
+    0.23089445284136695
+   ],
+   "contribution_rest_ci95": [
+    -0.015608153394403843,
+    0.38043153663818063
+   ],
+   "excess_of_axis_part_over_proportional": -0.020155621630195117,
+   "excess_ci95": [
+    -0.1662140614194143,
+    0.09782216470454921
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.2534,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.035,
+   "axis_part_dementia": 0.11185569070982596,
+   "response_dementia_given_axis": 0.21813635694524577,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.30159834790480744,
+    "proportional": 0.19352220164802106,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.145210856318013,
+    "axis_only": 0.39767921697943026
+   }
+  },
+  "response_signature": {
+   "n": 79,
+   "response_dementia": 0.24030676153088146,
+   "variance_share_of_axis_part": 0.7645562250836859,
+   "contribution_axis_part": 0.20131632673328673,
+   "contribution_rest": 0.038990434797594724,
+   "share_of_association_in_axis_part": 0.8377472421116868,
+   "contribution_axis_part_ci95": [
+    -0.05555316573703204,
+    0.39738576346275123
+   ],
+   "contribution_rest_ci95": [
+    -0.09069943060886675,
+    0.19919319421275233
+   ],
+   "excess_of_axis_part_over_proportional": 0.01758829627515049,
+   "excess_ci95": [
+    -0.11329007073958326,
+    0.12404838731493001
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0636,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.242,
+   "axis_part_dementia": 0.2302365575683724,
+   "response_dementia_given_axis": 0.08257365663590038,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.49524760572304455,
+    "proportional": 0.11926553806095211,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.21012160289185372,
+    "axis_only": 0.2748281892137553
+   }
+  },
+  "gtex_cold_shock_axis": {
+   "n": 79,
+   "response_dementia": 0.24030676153088146,
+   "variance_share_of_axis_part": 0.6570928555385213,
+   "contribution_axis_part": 0.1973407230938251,
+   "contribution_rest": 0.042966038437056354,
+   "share_of_association_in_axis_part": 0.8212033728749873,
+   "contribution_axis_part_ci95": [
+    -0.024492121562386348,
+    0.3822584454921248
+   ],
+   "contribution_rest_ci95": [
+    -0.10950668596623736,
+    0.2216703866783548
+   ],
+   "excess_of_axis_part_over_proportional": 0.03943686695428375,
+   "excess_ci95": [
+    -0.10005282511791272,
+    0.15252133277289096
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0376,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.2584,
+   "axis_part_dementia": 0.24344639207903288,
+   "response_dementia_given_axis": 0.07564908145970532,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.4103720028612829,
+    "proportional": 0.1434677836897495,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.19479569887995826,
+    "axis_only": 0.296450794188461
+   }
+  },
+  "gtex_cold_shock_axis_50_per_side": {
+   "n": 79,
+   "response_dementia": 0.24030676153088154,
+   "variance_share_of_axis_part": 0.607712272038779,
+   "contribution_axis_part": 0.17526269057496982,
+   "contribution_rest": 0.06504407095591172,
+   "share_of_association_in_axis_part": 0.7293290020574266,
+   "contribution_axis_part_ci95": [
+    -0.03873555116650594,
+    0.3540936930470562
+   ],
+   "contribution_rest_ci95": [
+    -0.09247885354416305,
+    0.25505602196544647
+   ],
+   "excess_of_axis_part_over_proportional": 0.02922532253875676,
+   "excess_ci95": [
+    -0.10690182018903988,
+    0.14277812304694448
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0582,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.2036,
+   "axis_part_dementia": 0.22482286159121398,
+   "response_dementia_given_axis": 0.10657816384525837,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.3836751129642164,
+    "proportional": 0.15322364728763674,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.18733330450103056,
+    "axis_only": 0.30825986757278545
+   }
+  },
+  "gtex_cold_shock_axis_200_per_side": {
+   "n": 79,
+   "response_dementia": 0.2403067615308815,
+   "variance_share_of_axis_part": 0.6872332886350302,
+   "contribution_axis_part": 0.20963042428674522,
+   "contribution_rest": 0.0306763372441363,
+   "share_of_association_in_axis_part": 0.8723450932103959,
+   "contribution_axis_part_ci95": [
+    -0.017551127611303268,
+    0.3911209930005858
+   ],
+   "contribution_rest_ci95": [
+    -0.11023548122181472,
+    0.2062251401867405
+   ],
+   "excess_of_axis_part_over_proportional": 0.044483618278643555,
+   "excess_ci95": [
+    -0.0884193538239963,
+    0.1512636954537811
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0362,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.2908,
+   "axis_part_dementia": 0.2528728593519618,
+   "response_dementia_given_axis": 0.05669470299432101,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.42969047716262804,
+    "proportional": 0.13714172205761913,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.19921318763820742,
+    "axis_only": 0.2898770925865377
+   }
+  },
+  "gtex_cold_shock_axis_cirbp_only": {
+   "n": 79,
+   "response_dementia": 0.24030676153088143,
+   "variance_share_of_axis_part": 0.5833772548380137,
+   "contribution_axis_part": 0.19095879712963054,
+   "contribution_rest": 0.049347964401250895,
+   "share_of_association_in_axis_part": 0.7946459596605681,
+   "contribution_axis_part_ci95": [
+    -0.014908918479916699,
+    0.3632587737047673
+   ],
+   "contribution_rest_ci95": [
+    -0.12019431112150439,
+    0.2438457710813762
+   ],
+   "excess_of_axis_part_over_proportional": 0.05076929826873172,
+   "excess_ci95": [
+    -0.09234426794144673,
+    0.16506218483813784
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0364,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.2646,
+   "axis_part_dementia": 0.2500143428759815,
+   "response_dementia_given_axis": 0.0789612068672358,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.3723012571108799,
+    "proportional": 0.157789791144162,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.18354423028768782,
+    "axis_only": 0.3146235626526998
+   }
+  },
+  "gtex_cold_shock_axis_rbm3_only": {
+   "n": 79,
+   "response_dementia": 0.24030676153088146,
+   "variance_share_of_axis_part": 0.6689367525795933,
+   "contribution_axis_part": 0.1734281728774278,
+   "contribution_rest": 0.06687858865345367,
+   "share_of_association_in_axis_part": 0.7216949359751611,
+   "contribution_axis_part_ci95": [
+    -0.04366308643489778,
+    0.3631051449147379
+   ],
+   "contribution_rest_ci95": [
+    -0.07992152683734073,
+    0.24299932470504929
+   ],
+   "excess_of_axis_part_over_proportional": 0.012678148196041211,
+   "excess_ci95": [
+    -0.10508502016552401,
+    0.12130338674774704
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0602,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.18,
+   "axis_part_dementia": 0.212044552580005,
+   "response_dementia_given_axis": 0.11893823543433617,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.4176480955357587,
+    "proportional": 0.14101848325051172,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.19654342483836307,
+    "axis_only": 0.2938146604749115
+   }
+  },
+  "gtex_cold_shock_axis_all_tissues": {
+   "n": 79,
+   "response_dementia": 0.2403067615308815,
+   "variance_share_of_axis_part": 0.6110428022541353,
+   "contribution_axis_part": 0.19098540023888205,
+   "contribution_rest": 0.04932136129199947,
+   "share_of_association_in_axis_part": 0.7947566644492389,
+   "contribution_axis_part_ci95": [
+    -0.02098698963298071,
+    0.3702403287309541
+   ],
+   "contribution_rest_ci95": [
+    -0.11118881996869652,
+    0.2366036649179124
+   ],
+   "excess_of_axis_part_over_proportional": 0.044147683272435956,
+   "excess_ci95": [
+    -0.09213768881540135,
+    0.16055568349094432
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0416,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.2406,
+   "axis_part_dementia": 0.2443230002319509,
+   "response_dementia_given_axis": 0.081554791571414,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.3853142621615894,
+    "proportional": 0.15258703292351966,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.18784593749877807,
+    "axis_only": 0.3074186240404353
+   }
+  },
+  "sea_ad_cirbp": {
+   "n": 79,
+   "response_dementia": 0.24030676153088149,
+   "variance_share_of_axis_part": 0.6538304390486447,
+   "contribution_axis_part": 0.10654898829978687,
+   "contribution_rest": 0.1337577732310946,
+   "share_of_association_in_axis_part": 0.4433873921025498,
+   "contribution_axis_part_ci95": [
+    -0.10993532050600328,
+    0.3138070097424418
+   ],
+   "contribution_rest_ci95": [
+    -0.023170132209052865,
+    0.30632734983383625
+   ],
+   "excess_of_axis_part_over_proportional": -0.050570887098307316,
+   "excess_ci95": [
+    -0.17697582023864156,
+    0.06975812404042567
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.1764,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0462,
+   "axis_part_dementia": 0.13177006577865094,
+   "response_dementia_given_axis": 0.22933910451820766,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.4084336844383705,
+    "proportional": 0.14413453191401635,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.1943115241797347,
+    "axis_only": 0.2971894738679764
+   }
+  },
+  "sea_ad_four_markers": {
+   "n": 79,
+   "response_dementia": 0.24030676153088149,
+   "variance_share_of_axis_part": 0.718539585997899,
+   "contribution_axis_part": 0.13832641638390902,
+   "contribution_rest": 0.10198034514697245,
+   "share_of_association_in_axis_part": 0.5756243207752308,
+   "contribution_axis_part_ci95": [
+    -0.09511360737772345,
+    0.3520406938346164
+   ],
+   "contribution_rest_ci95": [
+    -0.04128590768719989,
+    0.24728916322219296
+   ],
+   "excess_of_axis_part_over_proportional": -0.03434350455898641,
+   "excess_ci95": [
+    -0.14652751404688963,
+    0.0764810007417226
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.1124,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.0818,
+   "axis_part_dementia": 0.16318482727698375,
+   "response_dementia_given_axis": 0.19811126947341332,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.45295736926522906,
+    "proportional": 0.13021984593181357,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.2037001460863014,
+    "axis_only": 0.2834918911299857
+   }
+  }
+ },
+ "C": {
+  "slow_death": {
+   "n": 79,
+   "response_dementia": 0.19771335040059898,
+   "variance_share_of_axis_part": 0.22599383920291022,
+   "contribution_axis_part": 0.02110510393290396,
+   "contribution_rest": 0.17660824646769502,
+   "share_of_association_in_axis_part": 0.10674597284473522,
+   "contribution_axis_part_ci95": [
+    -0.11319220186498197,
+    0.18693815399719635
+   ],
+   "contribution_rest_ci95": [
+    -0.06709369374684772,
+    0.4074512359643133
+   ],
+   "excess_of_axis_part_over_proportional": -0.023576895185797652,
+   "excess_ci95": [
+    -0.13392321280106287,
+    0.10132301011521168
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.3868,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.079,
+   "axis_part_dementia": 0.04439552490400707,
+   "response_dementia_given_axis": 0.20094036237987628,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.22473141529092946,
+    "proportional": 0.17471695666581005,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.09399057265681014,
+    "axis_only": 0.41589882710218495
+   }
+  },
+  "ventilator": {
+   "n": 79,
+   "response_dementia": 0.19771335040059895,
+   "variance_share_of_axis_part": 0.38793294756630076,
+   "contribution_axis_part": 0.06052234555760432,
+   "contribution_rest": 0.13719100484299462,
+   "share_of_association_in_axis_part": 0.3061115773668108,
+   "contribution_axis_part_ci95": [
+    -0.13456559931070514,
+    0.23966917543445912
+   ],
+   "contribution_rest_ci95": [
+    -0.09375829786317871,
+    0.37278229610750974
+   ],
+   "excess_of_axis_part_over_proportional": -0.016177177236508876,
+   "excess_ci95": [
+    -0.1725275596981983,
+    0.12907790933269697
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.2966,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.1122,
+   "axis_part_dementia": 0.09717116682191701,
+   "response_dementia_given_axis": 0.17619201923657885,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.25271818543144525,
+    "proportional": 0.15586681226076124,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.12314430407351869,
+    "axis_only": 0.31743708505829443
+   }
+  },
+  "response_signature": {
+   "n": 79,
+   "response_dementia": 0.1977133504005989,
+   "variance_share_of_axis_part": 0.7547380934199681,
+   "contribution_axis_part": 0.17090091979450858,
+   "contribution_rest": 0.026812430606090322,
+   "share_of_association_in_axis_part": 0.8643873539557949,
+   "contribution_axis_part_ci95": [
+    -0.08847987624316855,
+    0.38903974501182825
+   ],
+   "contribution_rest_ci95": [
+    -0.11349265996497922,
+    0.196857425340508
+   ],
+   "excess_of_axis_part_over_proportional": 0.02167912266948649,
+   "excess_ci95": [
+    -0.11788037848738116,
+    0.13726030640625717
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0932,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.3272,
+   "axis_part_dementia": 0.19671898045910025,
+   "response_dementia_given_axis": 0.05521935039990153,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.39922795636619934,
+    "proportional": 0.09939258334658639,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.17176478528029712,
+    "axis_only": 0.2275819741679846
+   }
+  },
+  "gtex_cold_shock_axis": {
+   "n": 79,
+   "response_dementia": 0.19771335040059893,
+   "variance_share_of_axis_part": 0.6493672485072287,
+   "contribution_axis_part": 0.1781089935940019,
+   "contribution_rest": 0.019604356806597018,
+   "share_of_association_in_axis_part": 0.9008445470835659,
+   "contribution_axis_part_ci95": [
+    -0.05734677496349112,
+    0.383422789857246
+   ],
+   "contribution_rest_ci95": [
+    -0.14438146136677557,
+    0.21580283008761014
+   ],
+   "excess_of_axis_part_over_proportional": 0.049720419251219394,
+   "excess_ci95": [
+    -0.10674229820735882,
+    0.17084911498818592
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0692,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.3788,
+   "axis_part_dementia": 0.22102462341660173,
+   "response_dementia_given_axis": 0.03394706894398678,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.3338948770721476,
+    "proportional": 0.11858929771928885,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.15932399438398442,
+    "axis_only": 0.24535267947411865
+   }
+  },
+  "gtex_cold_shock_axis_50_per_side": {
+   "n": 79,
+   "response_dementia": 0.19771335040059895,
+   "variance_share_of_axis_part": 0.6063813186185297,
+   "contribution_axis_part": 0.15991118211034286,
+   "contribution_rest": 0.0378021682902561,
+   "share_of_association_in_axis_part": 0.8088031576337014,
+   "contribution_axis_part_ci95": [
+    -0.06365790025343936,
+    0.3601555749486684
+   ],
+   "contribution_rest_ci95": [
+    -0.1369516509107921,
+    0.24124757861472976
+   ],
+   "excess_of_axis_part_over_proportional": 0.04002149998594025,
+   "excess_ci95": [
+    -0.11223745942159435,
+    0.1694885435671063
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0822,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.3238,
+   "axis_part_dementia": 0.20535530527906637,
+   "response_dementia_given_axis": 0.06156513329973127,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.3151360916516129,
+    "proportional": 0.12554026618384015,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.15396035441398034,
+    "axis_only": 0.2539002269475187
+   }
+  },
+  "gtex_cold_shock_axis_200_per_side": {
+   "n": 79,
+   "response_dementia": 0.19771335040059898,
+   "variance_share_of_axis_part": 0.6804875800550999,
+   "contribution_axis_part": 0.19031018095739557,
+   "contribution_rest": 0.0074031694432034,
+   "share_of_association_in_axis_part": 0.9625560467808401,
+   "contribution_axis_part_ci95": [
+    -0.047836054242492945,
+    0.39291186122629324
+   ],
+   "contribution_rest_ci95": [
+    -0.15507496817267333,
+    0.19035112205769458
+   ],
+   "excess_of_axis_part_over_proportional": 0.05576870159870595,
+   "excess_ci95": [
+    -0.08600241611536909,
+    0.17690207482784118
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0604,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.4518,
+   "axis_part_dementia": 0.23070229809159998,
+   "response_dementia_given_axis": 0.01346015602244876,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.34977770457061935,
+    "proportional": 0.11327507050821269,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.1630970467294229,
+    "axis_only": 0.2396767428381525
+   }
+  },
+  "gtex_cold_shock_axis_cirbp_only": {
+   "n": 79,
+   "response_dementia": 0.19771335040059895,
+   "variance_share_of_axis_part": 0.5750998489011061,
+   "contribution_axis_part": 0.17979067320507813,
+   "contribution_rest": 0.017922677195520834,
+   "share_of_association_in_axis_part": 0.9093501922899663,
+   "contribution_axis_part_ci95": [
+    -0.03786476083547018,
+    0.3725666651043857
+   ],
+   "contribution_rest_ci95": [
+    -0.15842491433534675,
+    0.22337826825040386
+   ],
+   "excess_of_axis_part_over_proportional": 0.06608575526396222,
+   "excess_ci95": [
+    -0.08928149320389765,
+    0.18881928399910228
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0502,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.4012,
+   "axis_part_dementia": 0.23708033478255391,
+   "response_dementia_given_axis": 0.028302257872922017,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.30331406735269245,
+    "proportional": 0.13035173925521054,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.14993658754007708,
+    "axis_only": 0.26071400962211017
+   }
+  },
+  "gtex_cold_shock_axis_rbm3_only": {
+   "n": 79,
+   "response_dementia": 0.19771335040059893,
+   "variance_share_of_axis_part": 0.6743547432359146,
+   "contribution_axis_part": 0.15286538216811565,
+   "contribution_rest": 0.04484796823248327,
+   "share_of_association_in_axis_part": 0.7731667176666922,
+   "contribution_axis_part_ci95": [
+    -0.0794733760885005,
+    0.3608796946536423
+   ],
+   "contribution_rest_ci95": [
+    -0.1150290839931876,
+    0.2290604836580794
+   ],
+   "excess_of_axis_part_over_proportional": 0.019536446524407364,
+   "excess_ci95": [
+    -0.11602951484423281,
+    0.14155687598301356
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.0944,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.27,
+   "axis_part_dementia": 0.1861508133452836,
+   "response_dementia_given_axis": 0.07998866932470952,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.3464683894212072,
+    "proportional": 0.11434294489268308,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.16236043413179024,
+    "axis_only": 0.24076413157961654
+   }
+  },
+  "gtex_cold_shock_axis_all_tissues": {
+   "n": 79,
+   "response_dementia": 0.19771335040059895,
+   "variance_share_of_axis_part": 0.6057159717722896,
+   "contribution_axis_part": 0.17544302829071257,
+   "contribution_rest": 0.022270322109886376,
+   "share_of_association_in_axis_part": 0.8873605547386499,
+   "contribution_axis_part_ci95": [
+    -0.05265485692349378,
+    0.3680447605954618
+   ],
+   "contribution_rest_ci95": [
+    -0.1520472164169552,
+    0.2204213832589385
+   ],
+   "excess_of_axis_part_over_proportional": 0.05568489412045856,
+   "excess_ci95": [
+    -0.09520121838147626,
+    0.1805948555335877
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.067,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.3794,
+   "axis_part_dementia": 0.22542475289109007,
+   "response_dementia_given_axis": 0.036403804608101865,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.31487008628494906,
+    "proportional": 0.1256446502517314,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.15387586537376605,
+    "axis_only": 0.25403963663618484
+   }
+  },
+  "sea_ad_cirbp": {
+   "n": 79,
+   "response_dementia": 0.19771335040059895,
+   "variance_share_of_axis_part": 0.6575060858967303,
+   "contribution_axis_part": 0.08998129589300191,
+   "contribution_rest": 0.10773205450759704,
+   "share_of_association_in_axis_part": 0.45510986339913506,
+   "contribution_axis_part_ci95": [
+    -0.16157259242510333,
+    0.32359913019817976
+   ],
+   "contribution_rest_ci95": [
+    -0.06030613374653641,
+    0.2936532510763483
+   ],
+   "excess_of_axis_part_over_proportional": -0.04001643525842463,
+   "excess_ci95": [
+    -0.1885343463737764,
+    0.09841442668083135
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.2382,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.1074,
+   "axis_part_dementia": 0.11096917441252686,
+   "response_dementia_given_axis": 0.1852290496427373,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.33783883144462795,
+    "proportional": 0.11722401263999548,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.16031932812491717,
+    "axis_only": 0.24382942084295378
+   }
+  },
+  "sea_ad_four_markers": {
+   "n": 79,
+   "response_dementia": 0.19771335040059895,
+   "variance_share_of_axis_part": 0.7168625760540469,
+   "contribution_axis_part": 0.11123200064146213,
+   "contribution_rest": 0.08648134975913681,
+   "share_of_association_in_axis_part": 0.5625922600375153,
+   "contribution_axis_part_ci95": [
+    -0.13677774643796634,
+    0.34551836072923287
+   ],
+   "contribution_rest_ci95": [
+    -0.06664971615455514,
+    0.24420816598407155
+   ],
+   "excess_of_axis_part_over_proportional": -0.030501301046987672,
+   "excess_ci95": [
+    -0.1538330371197998,
+    0.0942469263623834
+   ],
+   "bootstrap_share_with_axis_contribution_at_or_below_0": 0.1888,
+   "bootstrap_share_with_rest_contribution_at_or_below_0": 0.136,
+   "axis_part_dementia": 0.13137471724809982,
+   "response_dementia_given_axis": 0.16738044450656264,
+   "expected_response_dementia_given_axis": {
+    "separate": 0.3715671894097727,
+    "proportional": 0.10671034959629193,
+    "axis_only": 0.0
+   },
+   "expected_axis_part_dementia": {
+    "separate": 0.0,
+    "proportional": 0.1673994203698516,
+    "axis_only": 0.23351675197120447
+   }
+  }
+ }
+}

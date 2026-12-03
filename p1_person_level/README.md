@@ -40,8 +40,9 @@ directory with `PYTHONPATH=src`.
 | 11 | `gtex_axis.py` | GTEx plan G1, G2 | `gtex/` |
 | 12 | `gtex_reverse.py main` | GTEx plan G3 | `gtex/` |
 | 13 | `gtex_body.py`, `gtex_markers.py` | exploratory | `gtex/` |
+| 14 | `axis_share.py` | exploratory | `gtex/` |
 
 Steps 4 to 9 read the outputs of step 3; step 9 also reads those of steps 2 and 7. Steps 11 to 13 read the
 gene table of step 7 and the arrays of step 10 (`P1_GTEX`, `P1_GTEX_BODY`); step 12 also needs steps 3 and 9,
-step 13 needs step 11. `GTEX_CHECK_PLAN.md` holds the plan of the external check. All random draws use the
+step 13 needs step 11, step 14 needs steps 9 and 12. `GTEX_CHECK_PLAN.md` holds the plan of the external check. All random draws use the
 seed in `common.py`.
