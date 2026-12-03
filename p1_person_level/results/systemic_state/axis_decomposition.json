@@ -1,0 +1,208 @@
+{
+ "agreement_observed": {
+  "same_subclass_other_region": 0.8066401743550239,
+  "other_subclass_same_region": 0.7861778730664446,
+  "other_subclass_other_region": 0.7072916187724275
+ },
+ "agreement_without": {
+  "CIRBP": {
+   "same_subclass_other_region": 0.619501810016687,
+   "other_subclass_same_region": 0.5763798707887452,
+   "other_subclass_other_region": 0.42302365371370293,
+   "median_share_of_cell_variance_removed": 0.49905757509621407
+  },
+  "heat_shock": {
+   "same_subclass_other_region": 0.767170659922299,
+   "other_subclass_same_region": 0.7464004001222317,
+   "other_subclass_other_region": 0.6499362096422948,
+   "median_share_of_cell_variance_removed": 0.16596460375063682
+  },
+  "osmotic": {
+   "same_subclass_other_region": 0.6885250418217925,
+   "other_subclass_same_region": 0.6559065567785833,
+   "other_subclass_other_region": 0.5317715421665116,
+   "median_share_of_cell_variance_removed": 0.3776821392780818
+  },
+  "glucocorticoid": {
+   "same_subclass_other_region": 0.7848223685638348,
+   "other_subclass_same_region": 0.7611786395374617,
+   "other_subclass_other_region": 0.675159065819797,
+   "median_share_of_cell_variance_removed": 0.11875822174149497
+  },
+  "oxidative_phosphorylation": {
+   "same_subclass_other_region": 0.7717130592015772,
+   "other_subclass_same_region": 0.7571637867264321,
+   "other_subclass_other_region": 0.6646140917165236,
+   "median_share_of_cell_variance_removed": 0.1496548778458025
+  },
+  "four_markers": {
+   "same_subclass_other_region": 0.5844489991745666,
+   "other_subclass_same_region": 0.5530546819111718,
+   "other_subclass_other_region": 0.3852173513353028,
+   "median_share_of_cell_variance_removed": 0.5727120660718029
+  }
+ },
+ "random_single_gene_reference": {
+  "n_genes": 300,
+  "cirbp_abs_spearman_with_response": 0.8130098452883263,
+  "share_of_random_genes_at_least_as_correlated": 0.0033333333333333335,
+  "donor_share_after_removal_q05_q50_q95_min": [
+   0.5462503412616394,
+   0.6854671651856927,
+   0.7121292692149231,
+   0.432872200840267
+  ],
+  "p_cirbp_lower": 0.0033222591362126247,
+  "abs_spearman_with_response_q50_q95_max": [
+   0.3435536802625411,
+   0.7260794655414909,
+   0.8436708860759494
+  ]
+ },
+ "person_components": {
+  "median_abs_rho_PC1": 0.5331995710117818,
+  "median_abs_rho_PC2": 0.2247711245878331,
+  "abs_rho_with_PC1_or_PC2_min_median_max": [
+   0.34860762750016083,
+   0.5540635854461224,
+   0.7043280322372266
+  ],
+  "median_r2_five_components": 0.4733696228320725,
+  "subclasses_with_cirbp_in_top_5_percent_of_PC1_or_PC2": 16,
+  "n_subclasses": 20
+ },
+ "dementia_given_A_plus": {
+  "nothing": {
+   "r": 0.37664137857622004,
+   "n": 80
+  },
+  "cps_global_ab": {
+   "r": 0.3353302529497462,
+   "n": 80
+  },
+  "cps_global_tau": {
+   "r": 0.3741556661883906,
+   "n": 80
+  },
+  "braak": {
+   "r": 0.3708597501427943,
+   "n": 80
+  },
+  "thal": {
+   "r": 0.3774119262538584,
+   "n": 80
+  },
+  "cerad": {
+   "r": 0.3356871744772924,
+   "n": 80
+  },
+  "adnc": {
+   "r": 0.3780994094876552,
+   "n": 80
+  },
+  "late": {
+   "r": 0.3777757651828198,
+   "n": 79
+  },
+  "lewy": {
+   "r": 0.38087085757825045,
+   "n": 80
+  },
+  "caa": {
+   "r": 0.3606880050163683,
+   "n": 80
+  },
+  "arterio": {
+   "r": 0.36781335626575845,
+   "n": 80
+  },
+  "q_at8": {
+   "r": 0.3756365781283089,
+   "n": 80
+  },
+  "q_a6e10": {
+   "r": 0.33493491408258846,
+   "n": 80
+  },
+  "q_tdp": {
+   "r": 0.3756645896806165,
+   "n": 80
+  },
+  "q_asyn": {
+   "r": 0.37744855643113845,
+   "n": 80
+  },
+  "q_neun": {
+   "r": 0.3609326779861858,
+   "n": 80
+  },
+  "q_gfap": {
+   "r": 0.35337543978168995,
+   "n": 80
+  },
+  "q_iba1": {
+   "r": 0.379579820031713,
+   "n": 80
+  },
+  "severe": {
+   "r": 0.3741959120262511,
+   "n": 80
+  },
+  "brain_wt": {
+   "r": 0.36279046025726197,
+   "n": 80
+  },
+  "apoe4": {
+   "r": 0.36845346484144587,
+   "n": 80
+  },
+  "RIN": {
+   "r": 0.3609654455852776,
+   "n": 80
+  },
+  "ph": {
+   "r": 0.38167691453559427,
+   "n": 80
+  },
+  "educ": {
+   "r": 0.384200343479412,
+   "n": 80
+  },
+  "AD staging (braak, thal, cerad)": {
+   "r": 0.3384997137142426,
+   "n": 80
+  },
+  "AD staging and CPS amyloid, tau": {
+   "r": 0.2953565469650734,
+   "n": 80
+  },
+  "other proteinopathies (late, lewy)": {
+   "r": 0.3787514521456328,
+   "n": 79
+  },
+  "vascular (caa, arterio)": {
+   "r": 0.35628188781265235,
+   "n": 80
+  },
+  "late, lewy, caa, arterio": {
+   "r": 0.34599477700087694,
+   "n": 79
+  },
+  "set B": {
+   "r": 0.24030676153088135,
+   "n": 79
+  },
+  "set B and neuron density": {
+   "r": 0.18933336433950962,
+   "n": 79
+  },
+  "set B and quantitative pathology without neuron density": {
+   "r": 0.23978593547765656,
+   "n": 79
+  },
+  "set C": {
+   "r": 0.19771335040059895,
+   "n": 79
+  }
+ }
+}

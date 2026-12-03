@@ -1,0 +1,15 @@
+{
+ "cells_with_both": 886,
+ "cell_level_r": 0.7592566996040384,
+ "donor_level_n": 28,
+ "donor_level_r_same_cells": 0.9454058971350295,
+ "donor_level_r_with_R": 0.9179424616955723,
+ "dementia_partial_A_rep": [
+  0.6904181984893416,
+  28
+ ],
+ "dementia_partial_A_main_same_donors": [
+  0.598211300809716,
+  28
+ ]
+}

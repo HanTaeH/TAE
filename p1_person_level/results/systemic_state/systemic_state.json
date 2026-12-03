@@ -1,0 +1,1198 @@
+{
+ "CIRBP": {
+  "n_subclasses": 20,
+  "genes_used_median": 1.0,
+  "genes_used_union": [
+   "CIRBP"
+  ],
+  "icc_core_median": 0.8229306753108487,
+  "spearman_with_response_other_subclasses_mean": -0.7621842673288988,
+  "spearman_with_response_other_subclasses_range": [
+   -0.8324713261422122,
+   -0.6613344132833856
+  ],
+  "spearman_consensus_with_R": -0.8130098452883263,
+  "n": 80,
+  "marker_dementia_A": {
+   "r": -0.24243898349493653,
+   "p": 0.03419316136772645,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_marker": {
+   "r": 0.31762016976880597,
+   "p": 0.005198960207958408,
+   "n": 80
+  },
+  "marker_dementia_A_plus_response": {
+   "r": 0.11761524092103112,
+   "p": 0.3075384923015397,
+   "n": 80
+  },
+  "marker_dementia_B": {
+   "r": -0.13177006577865077,
+   "p": 0.28894221155768846,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_marker": {
+   "r": 0.2293391045182075,
+   "p": 0.07198560287942411,
+   "n": 79
+  },
+  "marker_dementia_B_plus_response": {
+   "r": 0.10950649523025521,
+   "p": 0.386122775444911,
+   "n": 79
+  },
+  "marker_dementia_C": {
+   "r": -0.1109691744125269,
+   "p": 0.38852229554089185,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_marker": {
+   "r": 0.18522904964273768,
+   "p": 0.15836832633473305,
+   "n": 79
+  },
+  "marker_dementia_C_plus_response": {
+   "r": 0.08602424157485745,
+   "p": 0.5128974205158968,
+   "n": 79
+  },
+  "unadjusted_marker_spearman_with": {
+   "ph": -0.02276133313609641,
+   "RIN": 0.22209733568130377,
+   "PMI": -0.11975229619549875,
+   "age": 0.13863754390249403,
+   "female": -0.08595401557046038,
+   "brain_wt": 0.19114591024277844,
+   "severe": -0.25105763925391317,
+   "dementia": -0.38001766803901516,
+   "cps_global": -0.2981877088184672,
+   "braak": -0.3306661614419602,
+   "q_neun": 0.3593803786574871,
+   "mmse": 0.24288520277837428
+  }
+ },
+ "RBM3": {
+  "n_subclasses": 3,
+  "genes_used_median": 1.0,
+  "genes_used_union": [
+   "RBM3"
+  ],
+  "icc_core_median": 0.7523223933103702,
+  "spearman_with_response_other_subclasses_mean": -0.6204043063008337,
+  "spearman_with_response_other_subclasses_range": [
+   -0.7227700718841753,
+   -0.5362559481623975
+  ],
+  "spearman_consensus_with_R": -0.7123534927332396,
+  "n": 80,
+  "marker_dementia_A": {
+   "r": -0.16380240991720155,
+   "p": 0.15756848630273945,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_marker": {
+   "r": 0.3753882265003554,
+   "p": 0.0003999200159968006,
+   "n": 80
+  },
+  "marker_dementia_A_plus_response": {
+   "r": 0.1605070069350988,
+   "p": 0.16396720655868827,
+   "n": 80
+  },
+  "marker_dementia_B": {
+   "r": -0.0596521091963139,
+   "p": 0.627874425114977,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_marker": {
+   "r": 0.281984034139037,
+   "p": 0.028194361127774445,
+   "n": 79
+  },
+  "marker_dementia_B_plus_response": {
+   "r": 0.1630272622580235,
+   "p": 0.1947610477904419,
+   "n": 79
+  },
+  "marker_dementia_C": {
+   "r": -0.033010004839488336,
+   "p": 0.7930413917216557,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_marker": {
+   "r": 0.25090546086102195,
+   "p": 0.05318936212757448,
+   "n": 79
+  },
+  "marker_dementia_C_plus_response": {
+   "r": 0.1609234187961056,
+   "p": 0.21275744851029793,
+   "n": 79
+  },
+  "unadjusted_marker_spearman_with": {
+   "ph": 0.003127747818701684,
+   "RIN": 0.1569050388173894,
+   "PMI": -0.18123358077925125,
+   "age": 0.18782006660593054,
+   "female": -0.07590091433414922,
+   "brain_wt": 0.13588656379932204,
+   "severe": -0.2728887383194708,
+   "dementia": -0.3034249597520819,
+   "cps_global": -0.255522932064392,
+   "braak": -0.2552654322222655,
+   "q_neun": 0.33475751746481724,
+   "mmse": 0.28895795673337865
+  }
+ },
+ "heat_shock": {
+  "n_subclasses": 20,
+  "genes_used_median": 11.0,
+  "genes_used_union": [
+   "BAG3",
+   "CHORDC1",
+   "CRYAB",
+   "DNAJA1",
+   "DNAJB1",
+   "DNAJB6",
+   "FKBP4",
+   "HSP90AA1",
+   "HSP90AB1",
+   "HSPA1A",
+   "HSPA1B",
+   "HSPA4",
+   "HSPA4L",
+   "HSPA6",
+   "HSPA8",
+   "HSPB1",
+   "HSPD1",
+   "HSPE1",
+   "HSPH1",
+   "STIP1"
+  ],
+  "icc_core_median": 0.6614920876280015,
+  "spearman_with_response_other_subclasses_mean": 0.3361494368573212,
+  "spearman_with_response_other_subclasses_range": [
+   0.13125442948263644,
+   0.492317702867218
+  ],
+  "spearman_consensus_with_R": 0.4059306141584623,
+  "n": 80,
+  "marker_dementia_A": {
+   "r": 0.1938916848902914,
+   "p": 0.09338132373525294,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_marker": {
+   "r": 0.3325294659457817,
+   "p": 0.002999400119976005,
+   "n": 80
+  },
+  "marker_dementia_A_plus_response": {
+   "r": 0.050102014533024014,
+   "p": 0.6720655868826235,
+   "n": 80
+  },
+  "marker_dementia_B": {
+   "r": 0.15562966883106436,
+   "p": 0.21795640871825636,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_marker": {
+   "r": 0.1931491771497461,
+   "p": 0.1247750449910018,
+   "n": 79
+  },
+  "marker_dementia_B_plus_response": {
+   "r": 0.05524986133560509,
+   "p": 0.6664667066586683,
+   "n": 79
+  },
+  "marker_dementia_C": {
+   "r": 0.1863469969093554,
+   "p": 0.15816836632673464,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_marker": {
+   "r": 0.1259695242329755,
+   "p": 0.33453309338132375,
+   "n": 79
+  },
+  "marker_dementia_C_plus_response": {
+   "r": 0.10675887692598579,
+   "p": 0.4107178564287143,
+   "n": 79
+  },
+  "unadjusted_marker_spearman_with": {
+   "ph": 0.33756966721842396,
+   "RIN": 0.015918342757078808,
+   "PMI": 0.0035849736028081658,
+   "age": -0.2564748947737738,
+   "female": -0.13420890150475395,
+   "brain_wt": 0.02851655162143801,
+   "severe": -0.15354539676108891,
+   "dementia": 0.20326526429993833,
+   "cps_global": 0.12756909992912827,
+   "braak": 0.13202834582103598,
+   "q_neun": 0.04195605953224663,
+   "mmse": -0.07159811878984589
+  }
+ },
+ "osmotic": {
+  "n_subclasses": 20,
+  "genes_used_median": 4.0,
+  "genes_used_union": [
+   "AKR1B1",
+   "NFAT5",
+   "SLC38A2",
+   "SLC5A3",
+   "SLC6A6"
+  ],
+  "icc_core_median": 0.7887954409479138,
+  "spearman_with_response_other_subclasses_mean": 0.5652045779545205,
+  "spearman_with_response_other_subclasses_range": [
+   0.28745644599303133,
+   0.7394148020654044
+  ],
+  "spearman_consensus_with_R": 0.6875293014533521,
+  "n": 80,
+  "marker_dementia_A": {
+   "r": 0.2496782846814133,
+   "p": 0.03419316136772645,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_marker": {
+   "r": 0.29144711969745657,
+   "p": 0.009198160367926415,
+   "n": 80
+  },
+  "marker_dementia_A_plus_response": {
+   "r": -0.012153649747711808,
+   "p": 0.9166166766646671,
+   "n": 80
+  },
+  "marker_dementia_B": {
+   "r": 0.09867198382651265,
+   "p": 0.4309138172365527,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_marker": {
+   "r": 0.23460317141554476,
+   "p": 0.0631873625274945,
+   "n": 79
+  },
+  "marker_dementia_B_plus_response": {
+   "r": -0.08300271781246527,
+   "p": 0.5038992201559688,
+   "n": 79
+  },
+  "marker_dementia_C": {
+   "r": 0.08528334378609952,
+   "p": 0.5082983403319337,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_marker": {
+   "r": 0.1905328839218093,
+   "p": 0.14757048590281943,
+   "n": 79
+  },
+  "marker_dementia_C_plus_response": {
+   "r": -0.06628085162611047,
+   "p": 0.6102779444111178,
+   "n": 79
+  },
+  "unadjusted_marker_spearman_with": {
+   "ph": 0.12685443215849831,
+   "RIN": -0.11756485967537211,
+   "PMI": 0.10358953385063482,
+   "age": -0.10945442707166268,
+   "female": 0.11510800915576275,
+   "brain_wt": -0.2217405911321755,
+   "severe": 0.17537649582664658,
+   "dementia": 0.363324385463658,
+   "cps_global": 0.28543079882555433,
+   "braak": 0.29940244444842823,
+   "q_neun": -0.1771590563936418,
+   "mmse": -0.25289999552823605
+  }
+ },
+ "glucocorticoid": {
+  "n_subclasses": 20,
+  "genes_used_median": 6.0,
+  "genes_used_union": [
+   "CDKN1A",
+   "CEBPD",
+   "DDIT4",
+   "DUSP1",
+   "ERRFI1",
+   "FKBP5",
+   "IRS2",
+   "KLF15",
+   "KLF9",
+   "MT1X",
+   "MT2A",
+   "NFKBIA",
+   "PDK4",
+   "PER1",
+   "SGK1",
+   "SULT1A1",
+   "TSC22D3",
+   "ZBTB16"
+  ],
+  "icc_core_median": 0.5545307520670826,
+  "spearman_with_response_other_subclasses_mean": 0.2353457633091955,
+  "spearman_with_response_other_subclasses_range": [
+   -0.270665317094938,
+   0.6254775198354393
+  ],
+  "spearman_consensus_with_R": 0.4387248007501172,
+  "n": 80,
+  "marker_dementia_A": {
+   "r": 0.13867981808085675,
+   "p": 0.22515496900619877,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_marker": {
+   "r": 0.354883836981199,
+   "p": 0.0015996800639872025,
+   "n": 80
+  },
+  "marker_dementia_A_plus_response": {
+   "r": -0.03227244228948727,
+   "p": 0.7756448710257948,
+   "n": 80
+  },
+  "marker_dementia_B": {
+   "r": 0.19345094135851648,
+   "p": 0.1261747650469906,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_marker": {
+   "r": 0.1741171737228789,
+   "p": 0.16796640671865626,
+   "n": 79
+  },
+  "marker_dementia_B_plus_response": {
+   "r": 0.09695900956488226,
+   "p": 0.4411117776444711,
+   "n": 79
+  },
+  "marker_dementia_C": {
+   "r": 0.15715295109732302,
+   "p": 0.22195560887822435,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_marker": {
+   "r": 0.1446740269724238,
+   "p": 0.2695460907818436,
+   "n": 79
+  },
+  "marker_dementia_C_plus_response": {
+   "r": 0.07915197762170155,
+   "p": 0.5360927814437113,
+   "n": 79
+  },
+  "unadjusted_marker_spearman_with": {
+   "ph": -0.24695788387663062,
+   "RIN": -0.35869939916285154,
+   "PMI": 0.184646394632772,
+   "age": 0.022695727191466265,
+   "female": 0.26188328720590565,
+   "brain_wt": -0.387571108474362,
+   "severe": 0.46645781670074876,
+   "dementia": 0.3230641157230904,
+   "cps_global": 0.2987344335324491,
+   "braak": 0.23859711931989958,
+   "q_neun": -0.4580540649994938,
+   "mmse": -0.22951645475975743
+  }
+ },
+ "clock_day": {
+  "n_subclasses": 20,
+  "genes_used_median": 4.0,
+  "genes_used_union": [
+   "BHLHE40",
+   "BHLHE41",
+   "HLF",
+   "NR1D1",
+   "NR1D2",
+   "PER1",
+   "PER2",
+   "PER3",
+   "TEF"
+  ],
+  "icc_core_median": 0.6728344243579762,
+  "spearman_with_response_other_subclasses_mean": 0.23665385690822216,
+  "spearman_with_response_other_subclasses_range": [
+   -0.33716715601903413,
+   0.6588075880758807
+  ],
+  "spearman_consensus_with_R": 0.3979371776840132,
+  "n": 80,
+  "marker_dementia_A": {
+   "r": 0.027104611759846818,
+   "p": 0.8072385522895421,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_marker": {
+   "r": 0.39784707808682984,
+   "p": 0.0001999600079984003,
+   "n": 80
+  },
+  "marker_dementia_A_plus_response": {
+   "r": -0.14092245324421626,
+   "p": 0.24055188962207558,
+   "n": 80
+  },
+  "marker_dementia_B": {
+   "r": -0.02677956650495507,
+   "p": 0.8398320335932813,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_marker": {
+   "r": 0.27468962288105253,
+   "p": 0.03159368126374725,
+   "n": 79
+  },
+  "marker_dementia_B_plus_response": {
+   "r": -0.13962779178726822,
+   "p": 0.26354729054189163,
+   "n": 79
+  },
+  "marker_dementia_C": {
+   "r": -0.015521050173640557,
+   "p": 0.9072185562887423,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_marker": {
+   "r": 0.22582798982824293,
+   "p": 0.08278344331133773,
+   "n": 79
+  },
+  "marker_dementia_C_plus_response": {
+   "r": -0.11238347329694753,
+   "p": 0.38652269546090784,
+   "n": 79
+  },
+  "unadjusted_marker_spearman_with": {
+   "ph": 0.014141962084558767,
+   "RIN": -0.01998906399648446,
+   "PMI": -0.10177679296107928,
+   "age": -0.10643373627083332,
+   "female": -0.10807083829034493,
+   "brain_wt": -0.13255945785011486,
+   "severe": 0.14335755053049534,
+   "dementia": 0.16398695235792127,
+   "cps_global": 0.3128277817150957,
+   "braak": 0.25813561365315757,
+   "q_neun": -0.025696061557152983,
+   "mmse": -0.19352910313922017
+  }
+ },
+ "clock_night": {
+  "n_subclasses": 20,
+  "genes_used_median": 5.0,
+  "genes_used_union": [
+   "ARNTL",
+   "CLOCK",
+   "CRY1",
+   "NFIL3",
+   "NPAS2",
+   "RORA"
+  ],
+  "icc_core_median": 0.6330993475078232,
+  "spearman_with_response_other_subclasses_mean": 0.3527466350977635,
+  "spearman_with_response_other_subclasses_range": [
+   0.02166155912850006,
+   0.6517841011743452
+  ],
+  "spearman_consensus_with_R": 0.4990389123300516,
+  "n": 80,
+  "marker_dementia_A": {
+   "r": -0.009232548180045104,
+   "p": 0.9384123175364927,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_marker": {
+   "r": 0.43987953013317815,
+   "p": 0.0001999600079984003,
+   "n": 80
+  },
+  "marker_dementia_A_plus_response": {
+   "r": -0.2454611465738101,
+   "p": 0.03579284143171366,
+   "n": 80
+  },
+  "marker_dementia_B": {
+   "r": -0.19640432156418006,
+   "p": 0.11177764447110577,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_marker": {
+   "r": 0.3751556660643632,
+   "p": 0.001999600079984003,
+   "n": 79
+  },
+  "marker_dementia_B_plus_response": {
+   "r": -0.35108095675120954,
+   "p": 0.0057988402319536095,
+   "n": 79
+  },
+  "marker_dementia_C": {
+   "r": -0.21671087619156118,
+   "p": 0.09218156368726255,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_marker": {
+   "r": 0.33461528148204384,
+   "p": 0.009398120375924815,
+   "n": 79
+  },
+  "marker_dementia_C_plus_response": {
+   "r": -0.3453162589772928,
+   "p": 0.007598480303939212,
+   "n": 79
+  },
+  "unadjusted_marker_spearman_with": {
+   "ph": 0.2589217773481661,
+   "RIN": 0.12984790659925036,
+   "PMI": 0.01953506802208178,
+   "age": -0.1830761629321448,
+   "female": -0.007539825927233367,
+   "brain_wt": -0.03329205069679845,
+   "severe": 0.08077506654256336,
+   "dementia": 0.09034011746663927,
+   "cps_global": 0.24389996962640476,
+   "braak": 0.21951572795526517,
+   "q_neun": -0.052485572542269925,
+   "mmse": -0.10717358116685183
+  }
+ },
+ "oxidative_phosphorylation": {
+  "n_subclasses": 20,
+  "genes_used_median": 95.5,
+  "genes_used_union": [
+   "ABCB7",
+   "ACAA1",
+   "ACADM",
+   "ACADSB",
+   "ACADVL",
+   "ACAT1",
+   "ACO2",
+   "AFG3L2",
+   "AIFM1",
+   "ALDH6A1",
+   "ATP1B1",
+   "ATP5F1A",
+   "ATP5F1B",
+   "ATP5F1C",
+   "ATP5F1D",
+   "ATP5F1E",
+   "ATP5MC2",
+   "ATP5ME",
+   "ATP5MG",
+   "ATP5PB",
+   "ATP5PF",
+   "ATP5PO",
+   "ATP6AP1",
+   "ATP6V0B",
+   "ATP6V0C",
+   "ATP6V0E1",
+   "ATP6V1C1",
+   "ATP6V1D",
+   "ATP6V1E1",
+   "ATP6V1G1",
+   "ATP6V1H",
+   "BAX",
+   "BDH2",
+   "CASP7",
+   "COX10",
+   "COX11",
+   "COX15",
+   "COX17",
+   "COX4I1",
+   "COX5A",
+   "COX5B",
+   "COX6A1",
+   "COX6B1",
+   "COX6C",
+   "COX7A2",
+   "COX7A2L",
+   "COX7B",
+   "COX7C",
+   "CPT1A",
+   "CS",
+   "CYB5A",
+   "CYB5R3",
+   "CYCS",
+   "DECR1",
+   "DLAT",
+   "DLD",
+   "DLST",
+   "ETFA",
+   "ETFB",
+   "ETFDH",
+   "FDX1",
+   "FXN",
+   "GLUD1",
+   "GOT2",
+   "GPI",
+   "GPX4",
+   "HADHA",
+   "HADHB",
+   "HSPA9",
+   "IDH1",
+   "IDH2",
+   "IDH3A",
+   "IMMT",
+   "ISCA1",
+   "ISCU",
+   "LDHA",
+   "LDHB",
+   "LRPPRC",
+   "MAOB",
+   "MDH1",
+   "MFN2",
+   "MGST3",
+   "MPC1",
+   "MRPS11",
+   "MRPS22",
+   "MRPS30",
+   "MTRF1",
+   "MTRR",
+   "MTX2",
+   "NDUFA5",
+   "NDUFA8",
+   "NDUFA9",
+   "NDUFB1",
+   "NDUFB2",
+   "NDUFB4",
+   "NDUFB5",
+   "NDUFB6",
+   "NDUFB8",
+   "NDUFC1",
+   "NDUFC2",
+   "NDUFS1",
+   "NDUFS2",
+   "NDUFS4",
+   "NDUFS6",
+   "NDUFS7",
+   "NDUFV1",
+   "NDUFV2",
+   "NNT",
+   "NQO2",
+   "OAT",
+   "OGDH",
+   "OPA1",
+   "OXA1L",
+   "PDHA1",
+   "PDHX",
+   "PDK4",
+   "PDP1",
+   "POLR2F",
+   "POR",
+   "RHOT1",
+   "RHOT2",
+   "SDHA",
+   "SDHB",
+   "SDHC",
+   "SDHD",
+   "SLC25A12",
+   "SLC25A3",
+   "SLC25A4",
+   "SLC25A6",
+   "SUCLA2",
+   "SUCLG1",
+   "SUPV3L1",
+   "TCIRG1",
+   "TIMM9",
+   "TOMM70",
+   "UQCR10",
+   "UQCR11",
+   "UQCRB",
+   "UQCRC1",
+   "UQCRC2",
+   "UQCRH",
+   "VDAC1",
+   "VDAC2",
+   "VDAC3"
+  ],
+  "icc_core_median": 0.4887763235850004,
+  "spearman_with_response_other_subclasses_mean": -0.4236515341542475,
+  "spearman_with_response_other_subclasses_range": [
+   -0.7253822010732005,
+   -0.09213323883770376
+  ],
+  "spearman_consensus_with_R": -0.5352086263478668,
+  "n": 80,
+  "marker_dementia_A": {
+   "r": -0.15102622355498402,
+   "p": 0.19976004799040192,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_marker": {
+   "r": 0.35425341517766,
+   "p": 0.002599480103979204,
+   "n": 80
+  },
+  "marker_dementia_A_plus_response": {
+   "r": 0.06461891133611691,
+   "p": 0.5854829034193162,
+   "n": 80
+  },
+  "marker_dementia_B": {
+   "r": -0.09168585458006197,
+   "p": 0.46690661867626476,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_marker": {
+   "r": 0.2274503879746676,
+   "p": 0.07158568286342731,
+   "n": 79
+  },
+  "marker_dementia_B_plus_response": {
+   "r": 0.04558212423951087,
+   "p": 0.7252549490101979,
+   "n": 79
+  },
+  "marker_dementia_C": {
+   "r": -0.025280463435593304,
+   "p": 0.8406318736252749,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_marker": {
+   "r": 0.21322132181574474,
+   "p": 0.11457708458308338,
+   "n": 79
+  },
+  "marker_dementia_C_plus_response": {
+   "r": 0.08524597107098829,
+   "p": 0.5242951409718056,
+   "n": 79
+  },
+  "unadjusted_marker_spearman_with": {
+   "ph": 0.3503180782946503,
+   "RIN": 0.40188752375505327,
+   "PMI": -0.17464087508595147,
+   "age": 0.0030409638934523805,
+   "female": -0.15632572422463847,
+   "brain_wt": 0.17881357746574875,
+   "severe": -0.4766456629313424,
+   "dementia": -0.30146104415498104,
+   "cps_global": -0.22741723195302216,
+   "braak": -0.253054329490319,
+   "q_neun": 0.5189632479497823,
+   "mmse": 0.24834567732118962
+  }
+ },
+ "hypoxia": {
+  "n_subclasses": 20,
+  "genes_used_median": 58.5,
+  "genes_used_union": [
+   "ACKR3",
+   "ADORA2B",
+   "AK4",
+   "AKAP12",
+   "ALDOC",
+   "AMPD3",
+   "ANGPTL4",
+   "ANKZF1",
+   "BCAN",
+   "BCL2",
+   "BHLHE40",
+   "BNIP3L",
+   "BTG1",
+   "CA12",
+   "CCN2",
+   "CCNG2",
+   "CDKN1A",
+   "CDKN1B",
+   "CDKN1C",
+   "CHST3",
+   "COL5A1",
+   "CP",
+   "CSRP2",
+   "CXCR4",
+   "DCN",
+   "DDIT4",
+   "DTNA",
+   "DUSP1",
+   "EFNA1",
+   "EGFR",
+   "ENO1",
+   "ENO2",
+   "ERO1A",
+   "ERRFI1",
+   "ETS1",
+   "EXT1",
+   "F3",
+   "FAM162A",
+   "FOS",
+   "FOSL2",
+   "FOXO3",
+   "GAA",
+   "GAPDH",
+   "GBE1",
+   "GCNT2",
+   "GLRX",
+   "GPC1",
+   "GPC3",
+   "GPC4",
+   "GPI",
+   "GRHPR",
+   "GYS1",
+   "HDLBP",
+   "HEXA",
+   "HK1",
+   "HK2",
+   "HMOX1",
+   "HS3ST1",
+   "HSPA5",
+   "IDS",
+   "IER3",
+   "IRS2",
+   "JUN",
+   "KDM3A",
+   "KIF5A",
+   "KLF6",
+   "KLF7",
+   "KLHL24",
+   "LARGE1",
+   "LDHA",
+   "MAP3K1",
+   "MIF",
+   "MT1E",
+   "MT2A",
+   "MXI1",
+   "MYH9",
+   "NAGK",
+   "NCAN",
+   "NDRG1",
+   "NDST1",
+   "NDST2",
+   "NEDD4L",
+   "NFIL3",
+   "NOCT",
+   "NR3C1",
+   "P4HA1",
+   "P4HA2",
+   "PAM",
+   "PDGFB",
+   "PDK1",
+   "PDK3",
+   "PFKFB3",
+   "PFKL",
+   "PFKP",
+   "PGK1",
+   "PGM1",
+   "PGM2",
+   "PHKG1",
+   "PIM1",
+   "PLAC8",
+   "PLAUR",
+   "PLIN2",
+   "PNRC1",
+   "PPARGC1A",
+   "PPFIA4",
+   "PPP1R3C",
+   "PRKCA",
+   "RBPJ",
+   "RORA",
+   "RRAGD",
+   "SAP30",
+   "SCARB1",
+   "SDC2",
+   "SDC3",
+   "SDC4",
+   "SELENBP1",
+   "SERPINE1",
+   "SLC2A3",
+   "SLC2A5",
+   "SLC6A6",
+   "TGFBI",
+   "TIPARP",
+   "TNFAIP3",
+   "TPD52",
+   "TPI1",
+   "TPST2",
+   "UGP2",
+   "VEGFA",
+   "VHL",
+   "VLDLR",
+   "WSB1",
+   "XPNPEP1",
+   "ZFP36",
+   "ZNF292"
+  ],
+  "icc_core_median": 0.5009636658087573,
+  "spearman_with_response_other_subclasses_mean": 0.0790683517522695,
+  "spearman_with_response_other_subclasses_range": [
+   -0.3005728448766423,
+   0.3772511649384996
+  ],
+  "spearman_consensus_with_R": 0.15107829348335677,
+  "n": 80,
+  "marker_dementia_A": {
+   "r": 0.15592406779088838,
+   "p": 0.17536492701459708,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_marker": {
+   "r": 0.3619281894418854,
+   "p": 0.0005998800239952009,
+   "n": 80
+  },
+  "marker_dementia_A_plus_response": {
+   "r": 0.10934853105307119,
+   "p": 0.34673065386922614,
+   "n": 80
+  },
+  "marker_dementia_B": {
+   "r": 0.14580348351896263,
+   "p": 0.24075184963007398,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_marker": {
+   "r": 0.22863514217969408,
+   "p": 0.07138572285542892,
+   "n": 79
+  },
+  "marker_dementia_B_plus_response": {
+   "r": 0.12479339212253895,
+   "p": 0.3235352929414117,
+   "n": 79
+  },
+  "marker_dementia_C": {
+   "r": 0.21265294747867333,
+   "p": 0.09918016396720655,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_marker": {
+   "r": 0.16715787909948496,
+   "p": 0.20555888822235552,
+   "n": 79
+  },
+  "marker_dementia_C_plus_response": {
+   "r": 0.18477985369276945,
+   "p": 0.15296940611877624,
+   "n": 79
+  },
+  "unadjusted_marker_spearman_with": {
+   "ph": 0.20975523325418552,
+   "RIN": 0.1296453831545038,
+   "PMI": -0.041146180079688066,
+   "age": -0.2166990870474166,
+   "female": -0.034683199265273496,
+   "brain_wt": 0.041814479815903215,
+   "severe": -0.13608051750864278,
+   "dementia": 0.023566987165210242,
+   "cps_global": -0.03361344537815126,
+   "braak": -0.054214538139072746,
+   "q_neun": 0.16946441227093245,
+   "mmse": -0.039670818284117434
+  }
+ },
+ "_together": {
+  "markers": [
+   "CIRBP",
+   "heat_shock",
+   "osmotic",
+   "glucocorticoid"
+  ],
+  "n": 79,
+  "r2_of_response_on_markers": 0.7298504089812361,
+  "marker_correlations": {
+   "CIRBP": {
+    "CIRBP": 1.0,
+    "heat_shock": -0.535,
+    "osmotic": -0.707,
+    "glucocorticoid": -0.247
+   },
+   "heat_shock": {
+    "CIRBP": -0.535,
+    "heat_shock": 1.0,
+    "osmotic": 0.545,
+    "glucocorticoid": 0.16
+   },
+   "osmotic": {
+    "CIRBP": -0.707,
+    "heat_shock": 0.545,
+    "osmotic": 1.0,
+    "glucocorticoid": 0.384
+   },
+   "glucocorticoid": {
+    "CIRBP": -0.247,
+    "heat_shock": 0.16,
+    "osmotic": 0.384,
+    "glucocorticoid": 1.0
+   }
+  },
+  "response_dementia_A_plus_markers": {
+   "r": 0.31905062700750314,
+   "p": 0.00639872025594881,
+   "n": 79
+  },
+  "response_dementia_A": {
+   "r": 0.37567433919825,
+   "p": 0.0009998000399920016,
+   "n": 79
+  },
+  "response_dementia_B_plus_markers": {
+   "r": 0.1981112694734133,
+   "p": 0.1231753649270146,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_C_plus_markers": {
+   "r": 0.1673804445065628,
+   "p": 0.21815636872625474,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  }
+ }
+}

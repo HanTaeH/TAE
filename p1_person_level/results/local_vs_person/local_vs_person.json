@@ -1,0 +1,849 @@
+{
+ "at8|consensus": {
+  "n_donors": 76,
+  "n_cells": 464,
+  "regions_per_donor": {
+   "3": 33,
+   "6": 3,
+   "7": 3,
+   "8": 7,
+   "9": 30
+  },
+  "between_slope": 0.14052043333193354,
+  "between_ci95": [
+   -0.08680628323769397,
+   0.32683359526752376
+  ],
+  "within_slope": -0.05841995529867221,
+  "within_ci95": [
+   -0.11680418234361202,
+   -0.0031978219258934496
+  ],
+  "within_minus_between_ci95": [
+   -0.4073851195528558,
+   0.049918637790058125
+  ],
+  "p_within_permutation": 0.05698860227954409,
+  "donors_not_permuted": 8,
+  "variance_shares": {
+   "between_explained_by_person_mean_pathology": 0.021083451268931394,
+   "between_remainder": 0.8368833069941315,
+   "within_explained_by_local_pathology": 0.0014877062046372192,
+   "within_remainder": 0.14054553553229984
+  },
+  "aux": {
+   "var_Lbar": 0.718026760574014,
+   "var_within_L": 0.2931383374895447,
+   "mean_inv_k": 0.16379310344827586,
+   "var_L_total": 1.011165098063559,
+   "r_between": 0.1567601323489432,
+   "r_within": -0.10234428291949026
+  },
+  "corrected": {
+   "0.95": {
+    "reliability_between": 0.9885942201292516,
+    "reliability_within": 0.8573699189752774,
+    "between_slope": 0.14214166992961128,
+    "within_slope": -0.06813856423665451
+   },
+   "0.9": {
+    "reliability_between": 0.9771884402585032,
+    "reliability_within": 0.7147398379505551,
+    "between_slope": 0.1438007527951933,
+    "within_slope": -0.08173597188339968
+   },
+   "0.8": {
+    "reliability_between": 0.9543768805170063,
+    "reliability_within": 0.42947967590111014,
+    "between_slope": 0.14723788494940346,
+    "within_slope": -0.13602495898344605
+   },
+   "0.7": {
+    "reliability_between": 0.9315653207755094,
+    "reliability_within": 0.14421951385166498,
+    "between_slope": 0.15084334957311754,
+    "within_slope": -0.4050766344890003
+   }
+  },
+  "specificity": {
+   "same_region_mean": 0.12547576372954666,
+   "other_region_mean": 0.13984226553289172
+  },
+  "wide_donors_only": {
+   "n_donors": 43,
+   "n_cells": 365,
+   "regions_per_donor": {
+    "6": 3,
+    "7": 3,
+    "8": 7,
+    "9": 30
+   },
+   "between_slope": 0.13054308368837317,
+   "between_ci95": [
+    -0.13884186404971285,
+    0.34827049131737
+   ],
+   "within_slope": -0.06717050293459871,
+   "within_ci95": [
+    -0.13385622744893264,
+    -0.011718502492353552
+   ],
+   "within_minus_between_ci95": [
+    -0.43610674830415636,
+    0.0813416664059326
+   ],
+   "p_within_permutation": 0.046476761619190406,
+   "donors_not_permuted": 8,
+   "variance_shares": {
+    "between_explained_by_person_mean_pathology": 0.01879033475270789,
+    "between_remainder": 0.8326134573673803,
+    "within_explained_by_local_pathology": 0.0019466443585220152,
+    "within_remainder": 0.14664956352138983
+   },
+   "aux": {
+    "var_Lbar": 0.7605473185484589,
+    "var_within_L": 0.29759722171213204,
+    "mean_inv_k": 0.1178082191780822,
+    "var_L_total": 1.058144540260591,
+    "r_between": 0.14855917142729896,
+    "r_within": -0.1144562320082066
+   },
+   "corrected": {
+    "0.95": {
+     "reliability_between": 0.9922550368461672,
+     "reliability_within": 0.8517809111680369,
+     "between_slope": 0.13156202673790177,
+     "within_slope": -0.07885889675842654
+    },
+    "0.9": {
+     "reliability_between": 0.9845100736923346,
+     "reliability_within": 0.703561822336074,
+     "between_slope": 0.13259700146975711,
+     "within_slope": -0.0954720691233201
+    },
+    "0.8": {
+     "reliability_between": 0.969020147384669,
+     "reliability_within": 0.4071236446721481,
+     "between_slope": 0.13471658359292282,
+     "within_slope": -0.1649879681851697
+    },
+    "0.7": {
+     "reliability_between": 0.9535302210770035,
+     "reliability_within": 0.1106854670082218,
+     "between_slope": 0.13690503017400538,
+     "within_slope": -0.6068592810798661
+    }
+   }
+  },
+  "score_vs_global_cps_by_region": {
+   "AnG": 0.209919028340081,
+   "DFC": 0.12864864864864864,
+   "FI": 0.18327526132404182,
+   "HIP": 0.24583651642475168,
+   "ITG": 0.1917849592268197,
+   "MEC": 0.10335069779407037,
+   "MTG": 0.194452347083926,
+   "STG": 0.18634853518574448,
+   "V1C": 0.048699457094238716
+  }
+ },
+ "at8|excitatory": {
+  "n_donors": 71,
+  "n_cells": 410,
+  "regions_per_donor": {
+   "3": 28,
+   "5": 1,
+   "6": 2,
+   "7": 11,
+   "8": 29
+  },
+  "between_slope": 0.1172253358659462,
+  "between_ci95": [
+   -0.13954537987703697,
+   0.32313921236297694
+  ],
+  "within_slope": -0.06002953937419562,
+  "within_ci95": [
+   -0.1321833011392756,
+   0.007467601264093945
+  ],
+  "within_minus_between_ci95": [
+   -0.41662414901066025,
+   0.08633697949216382
+  ],
+  "p_within_permutation": 0.0769615192403798,
+  "donors_not_permuted": 5,
+  "variance_shares": {
+   "between_explained_by_person_mean_pathology": 0.012547078748102795,
+   "between_remainder": 0.8372741853488995,
+   "within_explained_by_local_pathology": 0.001297237049548939,
+   "within_remainder": 0.14888149885344867
+  },
+  "aux": {
+   "var_Lbar": 0.7236206407427658,
+   "var_within_L": 0.2852992408308584,
+   "mean_inv_k": 0.17317073170731706,
+   "var_L_total": 1.0089198815736242,
+   "r_between": 0.12150873932149364,
+   "r_within": -0.09294059525656205
+  },
+  "corrected": {
+   "0.95": {
+    "reliability_between": 0.9880344256398239,
+    "reliability_within": 0.8550943798720314,
+    "between_slope": 0.11864499133219401,
+    "within_slope": -0.07020223824085862
+   },
+   "0.9": {
+    "reliability_between": 0.9760688512796478,
+    "reliability_within": 0.7101887597440631,
+    "between_slope": 0.12009945375498993,
+    "within_slope": -0.08452617497892952
+   },
+   "0.8": {
+    "reliability_between": 0.9521377025592955,
+    "reliability_within": 0.4203775194881263,
+    "between_slope": 0.12311804852475722,
+    "within_slope": -0.14279911886651486
+   },
+   "0.7": {
+    "reliability_between": 0.9282065538389432,
+    "reliability_within": 0.13056627923218922,
+    "between_slope": 0.1262922949435309,
+    "within_slope": -0.45976296274357037
+   }
+  }
+ },
+ "at8|inhibitory": {
+  "n_donors": 77,
+  "n_cells": 446,
+  "regions_per_donor": {
+   "3": 34,
+   "4": 2,
+   "5": 1,
+   "6": 2,
+   "7": 6,
+   "8": 11,
+   "9": 21
+  },
+  "between_slope": 0.13779124964489453,
+  "between_ci95": [
+   -0.08905973371891562,
+   0.3174385452087079
+  ],
+  "within_slope": -0.02113743776060416,
+  "within_ci95": [
+   -0.09446782328338908,
+   0.04530301865752531
+  ],
+  "within_minus_between_ci95": [
+   -0.34351720914846934,
+   0.0971358574346401
+  ],
+  "p_within_permutation": 0.5627186406796602,
+  "donors_not_permuted": 7,
+  "variance_shares": {
+   "between_explained_by_person_mean_pathology": 0.017766402756848022,
+   "between_remainder": 0.7995874815634979,
+   "within_explained_by_local_pathology": 0.00016961772584737,
+   "within_remainder": 0.18247649795380685
+  },
+  "aux": {
+   "var_Lbar": 0.7357742091417498,
+   "var_within_L": 0.2985072527432574,
+   "mean_inv_k": 0.1726457399103139,
+   "var_L_total": 1.0342814618850071,
+   "r_between": 0.1474329943634071,
+   "r_within": -0.030474065577777917
+  },
+  "corrected": {
+   "0.95": {
+    "reliability_between": 0.9882677499588021,
+    "reliability_within": 0.8614180639689039,
+    "between_slope": 0.13942704257084038,
+    "within_slope": -0.024537955082129782
+   },
+   "0.9": {
+    "reliability_between": 0.976535499917604,
+    "reliability_within": 0.722836127937808,
+    "between_slope": 0.14110214084026723,
+    "within_slope": -0.02924236482327956
+   },
+   "0.8": {
+    "reliability_between": 0.9530709998352082,
+    "reliability_within": 0.4456722558756161,
+    "between_slope": 0.14457605956819533,
+    "within_slope": -0.047428210937374274
+   },
+   "0.7": {
+    "reliability_between": 0.9296064997528122,
+    "reliability_within": 0.1685083838134237,
+    "between_slope": 0.14822535092163625,
+    "within_slope": -0.12543849322065787
+   }
+  }
+ },
+ "at8|astrocyte": {
+  "n_donors": 80,
+  "n_cells": 488,
+  "regions_per_donor": {
+   "3": 37,
+   "6": 1,
+   "8": 7,
+   "9": 35
+  },
+  "between_slope": 0.20079965349442677,
+  "between_ci95": [
+   0.006437616007560773,
+   0.412577668147463
+  ],
+  "within_slope": 0.011231552519451312,
+  "within_ci95": [
+   -0.10388466738107315,
+   0.09976484022215365
+  ],
+  "within_minus_between_ci95": [
+   -0.45371883792120765,
+   0.03443281795930149
+  ],
+  "p_within_permutation": 0.8255872063968016,
+  "donors_not_permuted": 4,
+  "variance_shares": {
+   "between_explained_by_person_mean_pathology": 0.031075037309643942,
+   "between_remainder": 0.6592112236895288,
+   "within_explained_by_local_pathology": 3.841572449903381e-05,
+   "within_remainder": 0.3096753232763283
+  },
+  "aux": {
+   "var_Lbar": 0.7524658899941044,
+   "var_within_L": 0.2973243791813376,
+   "mean_inv_k": 0.16393442622950818,
+   "var_L_total": 1.049790269175442,
+   "r_between": 0.21217353617912663,
+   "r_within": 0.011137155372330985
+  },
+  "corrected": {
+   "0.95": {
+    "reliability_between": 0.9891068533199031,
+    "reliability_within": 0.8594017792835317,
+    "between_slope": 0.20301108299922263,
+    "within_slope": 0.01306903568295479
+   },
+   "0.9": {
+    "reliability_between": 0.9782137066398062,
+    "reliability_within": 0.7188035585670636,
+    "between_slope": 0.2052717643715908,
+    "within_slope": 0.01562534351087721
+   },
+   "0.8": {
+    "reliability_between": 0.9564274132796126,
+    "reliability_within": 0.43760711713412725,
+    "between_slope": 0.20994761411729088,
+    "within_slope": 0.025665836042627305
+   },
+   "0.7": {
+    "reliability_between": 0.9346411199194188,
+    "reliability_within": 0.1564106757011905,
+    "between_slope": 0.21484145006560268,
+    "within_slope": 0.07180809410291311
+   }
+  }
+ },
+ "at8|microglia-PVM": {
+  "n_donors": 79,
+  "n_cells": 479,
+  "regions_per_donor": {
+   "3": 36,
+   "6": 2,
+   "7": 2,
+   "8": 6,
+   "9": 33
+  },
+  "between_slope": 0.3008774655313939,
+  "between_ci95": [
+   0.08932969076981817,
+   0.5294604944732159
+  ],
+  "within_slope": -0.024474324563956918,
+  "within_ci95": [
+   -0.10358525612616264,
+   0.04643407310220876
+  ],
+  "within_minus_between_ci95": [
+   -0.5734896707510521,
+   -0.08917409404259889
+  ],
+  "p_within_permutation": 0.5757121439280359,
+  "donors_not_permuted": 8,
+  "variance_shares": {
+   "between_explained_by_person_mean_pathology": 0.06684281143844892,
+   "between_remainder": 0.6949509367564458,
+   "within_explained_by_local_pathology": 0.00017536400211995806,
+   "within_remainder": 0.23803088780298548
+  },
+  "aux": {
+   "var_Lbar": 0.7242220314127911,
+   "var_within_L": 0.2871543280003019,
+   "mean_inv_k": 0.1649269311064718,
+   "var_L_total": 1.0113763594130931,
+   "r_between": 0.2962160947554579,
+   "r_within": -0.027132739574296853
+  },
+  "corrected": {
+   "0.95": {
+    "reliability_between": 0.9886135105014178,
+    "reliability_within": 0.8545950752842821,
+    "between_slope": 0.3043428623373668,
+    "within_slope": -0.028638504096007694
+   },
+   "0.9": {
+    "reliability_between": 0.9772270210028356,
+    "reliability_within": 0.7091901505685646,
+    "between_slope": 0.30788901561750903,
+    "within_slope": -0.034510243189835074
+   },
+   "0.8": {
+    "reliability_between": 0.9544540420056713,
+    "reliability_within": 0.4183803011371292,
+    "between_slope": 0.31523515254766565,
+    "within_slope": -0.058497793747548266
+   },
+   "0.7": {
+    "reliability_between": 0.931681063008507,
+    "reliability_within": 0.12757045170569348,
+    "between_slope": 0.32294041113149324,
+    "within_slope": -0.19184947796860882
+   }
+  }
+ },
+ "at8|oligodendrocyte": {
+  "n_donors": 75,
+  "n_cells": 473,
+  "regions_per_donor": {
+   "3": 32,
+   "6": 1,
+   "8": 7,
+   "9": 35
+  },
+  "between_slope": 0.30768016085594874,
+  "between_ci95": [
+   0.09668079684261127,
+   0.4987717114727297
+  ],
+  "within_slope": -0.04734383261131598,
+  "within_ci95": [
+   -0.1551832207424734,
+   0.03568577618089753
+  ],
+  "within_minus_between_ci95": [
+   -0.5832552399264378,
+   -0.12725317443505071
+  ],
+  "p_within_permutation": 0.2518740629685157,
+  "donors_not_permuted": 4,
+  "variance_shares": {
+   "between_explained_by_person_mean_pathology": 0.07478116333685969,
+   "between_remainder": 0.7064492745868947,
+   "within_explained_by_local_pathology": 0.0007158718564114581,
+   "within_remainder": 0.21805369021983417
+  },
+  "aux": {
+   "var_Lbar": 0.750997911314504,
+   "var_within_L": 0.3036364914012259,
+   "mean_inv_k": 0.15856236786469344,
+   "var_L_total": 1.0546344027157297,
+   "r_between": 0.30939018391878426,
+   "r_within": -0.057203709934640815
+  },
+  "corrected": {
+   "0.95": {
+    "reliability_between": 0.9894432217802607,
+    "reliability_within": 0.8614399691795559,
+    "between_slope": 0.31096292751629917,
+    "within_slope": -0.054958945840888625
+   },
+   "0.9": {
+    "reliability_between": 0.9788864435605213,
+    "reliability_within": 0.7228799383591121,
+    "between_slope": 0.3143165000189584,
+    "within_slope": -0.06549335525728274
+   },
+   "0.8": {
+    "reliability_between": 0.9577728871210428,
+    "reliability_within": 0.44575987671822426,
+    "between_slope": 0.3212454277973984,
+    "within_slope": -0.10620927338698807
+   },
+   "0.7": {
+    "reliability_between": 0.9366593306815642,
+    "reliability_within": 0.16863981507733616,
+    "between_slope": 0.3284867302096526,
+    "within_slope": -0.28073935321622995
+   }
+  }
+ },
+ "at8|OPC": {
+  "n_donors": 78,
+  "n_cells": 473,
+  "regions_per_donor": {
+   "3": 35,
+   "5": 1,
+   "6": 2,
+   "7": 1,
+   "8": 7,
+   "9": 32
+  },
+  "between_slope": 0.04001609478188996,
+  "between_ci95": [
+   -0.2504848508302463,
+   0.29476463627372973
+  ],
+  "within_slope": -0.10815260809928448,
+  "within_ci95": [
+   -0.19837977163671205,
+   -0.026593071498153348
+  ],
+  "within_minus_between_ci95": [
+   -0.4154856909485399,
+   0.1626863771318706
+  ],
+  "p_within_permutation": 0.030984507746126936,
+  "donors_not_permuted": 8,
+  "variance_shares": {
+   "between_explained_by_person_mean_pathology": 0.0011417505471987162,
+   "between_remainder": 0.7739450090304025,
+   "within_explained_by_local_pathology": 0.003326262343563825,
+   "within_remainder": 0.22158697807883515
+  },
+  "aux": {
+   "var_Lbar": 0.7069624681986607,
+   "var_within_L": 0.28195320867910956,
+   "mean_inv_k": 0.1649048625792812,
+   "var_L_total": 0.9889156768777702,
+   "r_between": 0.038380484708330616,
+   "r_within": -0.12161040596626857
+  },
+  "corrected": {
+   "0.95": {
+    "reliability_between": 0.9883370850648225,
+    "reliability_within": 0.8519089140121935,
+    "between_slope": 0.04048830645595516,
+    "within_slope": -0.1269532532415038
+   },
+   "0.9": {
+    "reliability_between": 0.9766741701296452,
+    "reliability_within": 0.7038178280243872,
+    "between_slope": 0.04097179592307449,
+    "within_slope": -0.1536656273724527
+   },
+   "0.8": {
+    "reliability_between": 0.9533483402592903,
+    "reliability_within": 0.4076356560487744,
+    "between_slope": 0.04197426385722394,
+    "within_slope": -0.2653168497270607
+   },
+   "0.7": {
+    "reliability_between": 0.9300225103889355,
+    "reliability_within": 0.11145348407316125,
+    "between_slope": 0.043027017448378994,
+    "within_slope": -0.9703833756178499
+   }
+  }
+ },
+ "a6e10|consensus": {
+  "n_donors": 76,
+  "n_cells": 464,
+  "regions_per_donor": {
+   "3": 33,
+   "6": 3,
+   "7": 3,
+   "8": 7,
+   "9": 30
+  },
+  "between_slope": 0.01578276454109521,
+  "between_ci95": [
+   -0.22194913775646868,
+   0.20054792500107965
+  ],
+  "within_slope": -0.10265730124431423,
+  "within_ci95": [
+   -0.21377674666073526,
+   -0.006118023105943017
+  ],
+  "within_minus_between_ci95": [
+   -0.337538201926618,
+   0.13793629244409206
+  ],
+  "p_within_permutation": 0.015796840631873626,
+  "donors_not_permuted": 8,
+  "variance_shares": {
+   "between_explained_by_person_mean_pathology": 0.00033350496711525283,
+   "between_remainder": 0.8576332532959475,
+   "within_explained_by_local_pathology": 0.0017758458977217629,
+   "within_remainder": 0.1402573958392153
+  },
+  "aux": {
+   "var_Lbar": 0.9003555344122419,
+   "var_within_L": 0.11331919413001643,
+   "mean_inv_k": 0.16379310344827586,
+   "var_L_total": 1.0136747285422585,
+   "r_between": 0.01971586893817943,
+   "r_within": -0.11181694910716299
+  },
+  "corrected": {
+   "0.95": {
+    "reliability_between": 0.990903976418871,
+    "reliability_within": 0.6310391620009645,
+    "between_slope": 0.015927642755188202,
+    "within_slope": -0.1626797628831748
+   },
+   "0.9": {
+    "reliability_between": 0.9818079528377419,
+    "reliability_within": 0.26207832400192976,
+    "between_slope": 0.01607520543653973,
+    "within_slope": -0.3917046617085293
+   },
+   "0.8": {
+    "reliability_between": 0.9636159056754838,
+    "reliability_within": -0.4758433519961405,
+    "between_slope": 0.016378688280401177,
+    "within_slope": null
+   },
+   "0.7": {
+    "reliability_between": 0.9454238585132257,
+    "reliability_within": -1.2137650279942114,
+    "between_slope": 0.016693850487246215,
+    "within_slope": null
+   }
+  },
+  "specificity": {
+   "same_region_mean": -0.0031253154909315598,
+   "other_region_mean": -0.02243512114045765
+  },
+  "wide_donors_only": {
+   "n_donors": 43,
+   "n_cells": 365,
+   "regions_per_donor": {
+    "6": 3,
+    "7": 3,
+    "8": 7,
+    "9": 30
+   },
+   "between_slope": -0.028108816575416338,
+   "between_ci95": [
+    -0.3971527771575838,
+    0.20589501408769859
+   ],
+   "within_slope": -0.1417831734483317,
+   "within_ci95": [
+    -0.26393124222054837,
+    -0.049024165198043285
+   ],
+   "within_minus_between_ci95": [
+    -0.3779316563955841,
+    0.2489841598147331
+   ],
+   "p_within_permutation": 0.0009995002498750624,
+   "donors_not_permuted": 8,
+   "variance_shares": {
+    "between_explained_by_person_mean_pathology": 0.0009888739717567269,
+    "between_remainder": 0.8504149181483316,
+    "within_explained_by_local_pathology": 0.0034675527329247166,
+    "within_remainder": 0.14512865514698714
+   },
+   "aux": {
+    "var_Lbar": 0.8632871568602294,
+    "var_within_L": 0.1189797757513136,
+    "mean_inv_k": 0.1178082191780822,
+    "var_L_total": 0.9822669326115427,
+    "r_between": -0.034080243012120655,
+    "r_within": -0.15275930502953916
+   },
+   "corrected": {
+    "0.95": {
+     "reliability_between": 0.9931767652141061,
+     "reliability_within": 0.6292681780364766,
+     "between_slope": -0.02830192727007334,
+     "within_slope": -0.22531438645243712
+    },
+    "0.9": {
+     "reliability_between": 0.9863535304282123,
+     "reliability_within": 0.2585363560729541,
+     "between_slope": -0.02849770970375426,
+     "within_slope": -0.5484071006567569
+    },
+    "0.8": {
+     "reliability_between": 0.9727070608564247,
+     "reliability_within": -0.4829272878540918,
+     "between_slope": -0.028897514685117833,
+     "within_slope": null
+    },
+    "0.7": {
+     "reliability_between": 0.9590605912846369,
+     "reliability_within": -1.2243909317811386,
+     "between_slope": -0.02930869731365492,
+     "within_slope": null
+    }
+   }
+  },
+  "score_vs_global_cps_by_region": {
+   "AnG": 0.209919028340081,
+   "DFC": 0.12864864864864864,
+   "FI": 0.18327526132404182,
+   "HIP": 0.24583651642475168,
+   "ITG": 0.1917849592268197,
+   "MEC": 0.10335069779407037,
+   "MTG": 0.194452347083926,
+   "STG": 0.18634853518574448,
+   "V1C": 0.048699457094238716
+  }
+ },
+ "cps_local_z|consensus": {
+  "n_donors": 76,
+  "n_cells": 464,
+  "regions_per_donor": {
+   "3": 33,
+   "6": 3,
+   "7": 3,
+   "8": 7,
+   "9": 30
+  },
+  "between_slope": 0.07157514394116285,
+  "between_ci95": [
+   -0.14842761814145722,
+   0.2528365724245562
+  ],
+  "within_slope": -0.12045248829189394,
+  "within_ci95": [
+   -0.20531668148803056,
+   -0.04051931641050893
+  ],
+  "within_minus_between_ci95": [
+   -0.4022110351620678,
+   0.06278213826701327
+  ],
+  "p_within_permutation": 0.01839632073585283,
+  "donors_not_permuted": 8,
+  "variance_shares": {
+   "between_explained_by_person_mean_pathology": 0.0069480452735625935,
+   "between_remainder": 0.8510187129895003,
+   "within_explained_by_local_pathology": 0.002415592587702578,
+   "within_remainder": 0.13961764914923447
+  },
+  "aux": {
+   "var_Lbar": 0.9120445789594481,
+   "var_within_L": 0.11196183895510442,
+   "mean_inv_k": 0.16379310344827586,
+   "var_L_total": 1.0240064179145523,
+   "r_between": 0.08999038069597272,
+   "r_within": -0.1304117865391065
+  },
+  "corrected": {
+   "0.95": {
+    "reliability_between": 0.9910205538617889,
+    "reliability_within": 0.6265661120093626,
+    "between_slope": 0.07222367251844604,
+    "within_slope": -0.1922422645961645
+   },
+   "0.9": {
+    "reliability_between": 0.9820411077235778,
+    "reliability_within": 0.25313222401872604,
+    "between_slope": 0.07288406094025712,
+    "within_slope": -0.47584810175326864
+   },
+   "0.8": {
+    "reliability_between": 0.9640822154471556,
+    "reliability_within": -0.4937355519625479,
+    "between_slope": 0.07424174286626088,
+    "within_slope": null
+   },
+   "0.7": {
+    "reliability_between": 0.9461233231707333,
+    "reliability_within": -1.2406033279438224,
+    "between_slope": 0.07565096662165964,
+    "within_slope": null
+   }
+  },
+  "specificity": {
+   "same_region_mean": 0.12181705350718766,
+   "other_region_mean": 0.10499246265077891
+  },
+  "wide_donors_only": {
+   "n_donors": 43,
+   "n_cells": 365,
+   "regions_per_donor": {
+    "6": 3,
+    "7": 3,
+    "8": 7,
+    "9": 30
+   },
+   "between_slope": 0.03919673627780631,
+   "between_ci95": [
+    -0.24812392246384676,
+    0.26207028252968395
+   ],
+   "within_slope": -0.1428370282910553,
+   "within_ci95": [
+    -0.21798358914624075,
+    -0.07037453896795623
+   ],
+   "within_minus_between_ci95": [
+    -0.42427565639509734,
+    0.12385256181386077
+   ],
+   "p_within_permutation": 0.010494752623688156,
+   "donors_not_permuted": 8,
+   "variance_shares": {
+    "between_explained_by_person_mean_pathology": 0.0020734436628995425,
+    "between_remainder": 0.8493303484571887,
+    "within_explained_by_local_pathology": 0.003577859656818804,
+    "within_remainder": 0.14501834822309304
+   },
+   "aux": {
+    "var_Lbar": 0.9308761061942805,
+    "var_within_L": 0.12095982390316493,
+    "mean_inv_k": 0.1178082191780822,
+    "var_L_total": 1.0518359300974456,
+    "r_between": 0.049348996949821186,
+    "r_within": -0.15517000971299702
+   },
+   "corrected": {
+    "0.95": {
+     "reliability_between": 0.9936721858905736,
+     "reliability_within": 0.6353368613002602,
+     "between_slope": 0.03944634541891342,
+     "within_slope": -0.22482093672123726
+    },
+    "0.9": {
+     "reliability_between": 0.9873443717811471,
+     "reliability_within": 0.27067372260052125,
+     "between_slope": 0.03969915401157985,
+     "within_slope": -0.5277092542221541
+    },
+    "0.8": {
+     "reliability_between": 0.9746887435622943,
+     "reliability_within": -0.4586525547989575,
+     "between_slope": 0.04021461880697422,
+     "within_slope": null
+    },
+    "0.7": {
+     "reliability_between": 0.9620331153434414,
+     "reliability_within": -1.187978832198437,
+     "between_slope": 0.0407436455696364,
+     "within_slope": null
+    }
+   }
+  },
+  "score_vs_global_cps_by_region": {
+   "AnG": 0.209919028340081,
+   "DFC": 0.12864864864864864,
+   "FI": 0.18327526132404182,
+   "HIP": 0.24583651642475168,
+   "ITG": 0.1917849592268197,
+   "MEC": 0.10335069779407037,
+   "MTG": 0.194452347083926,
+   "STG": 0.18634853518574448,
+   "V1C": 0.048699457094238716
+  }
+ }
+}

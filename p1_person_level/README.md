@@ -1,0 +1,36 @@
+# P1: person-level cellular response in the SEA-AD multiregion data
+
+Independent replication and decomposition of the pathology-adjusted, person-level cellular response
+reported by Dong et al. (2026 preprint, doi 10.21203/rs.3.rs-11296978/v1), in open data only.
+
+- `ANALYSIS_PLAN.md`: plan fixed before the full run. `CHANGELOG.md`: every later change, with date and reason.
+- `src/`: one script per analysis; each file starts with the question, the method and the inputs.
+- `results/`: summary tables of the run of 2026-12-03 (the larger files are not in the repository).
+
+## Data (open access)
+
+- Pseudobulk h5ad per subclass and `Global_and_Local_CPS.20260105.csv` of the SEA-AD multiregion release of 2026-06-22.
+- Quantitative neuropathology, nine region files:
+  `https://sea-ad-quantitative-neuropathology.s3.amazonaws.com/full-tabular-data/<region>_all-values_aibs-ids_20250922.csv`
+- Hallmark gene sets (MSigDB, symbols) for `programs.py`.
+
+## Run order
+
+Environment variables: `P1_RAW` (folder with the h5ad files), `P1_AGG` (aggregates), `P1_OUT` (results),
+`P1_QNP` (neuropathology csv files), `P1_CPS` (CPS file), `P1_GMT` (Hallmark gmt). Run from one working
+directory with `PYTHONPATH=src`.
+
+| Step | Script | Plan section | Output folder |
+|---|---|---|---|
+| 1 | `aggregate.py` | 3 | `P1_AGG` |
+| 2 | `person_share.py` | 4.1, 5.1 | `person_share/` |
+| 3 | `response.py main` | 4.2 to 4.4, 5.2, 5.3 | `main/` |
+| 4 | `local_vs_person.py main` | 5.4 | `local_vs_person/` |
+| 5 | `measurement_error.py main` | 5.5 | `measurement_error/` |
+| 6 | `histology.py main` | 5.6 | `histology/` |
+| 7 | `programs.py main` | 5.7 | `programs/` |
+| 8 | `robustness.py` | 5.8 | `robustness/` |
+| 9 | `systemic_state.py main`, then `axis_decomposition.py main` | exploratory | `systemic_state/` |
+
+Steps 4 to 9 read the outputs of step 3; step 9 also reads those of steps 2 and 7. All random draws use
+the seed in `common.py`.
