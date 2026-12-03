@@ -1,0 +1,223 @@
+contrast,class,species,study,run,group,block,unit,title,description
+C1,hypoxia,human,SRP136263,SRR6873833,high,2242-1/SI#36,5,Hypoxia_48hour_lane8_5,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873834,high,2242-1/SI#36,5,Hypoxia_48hour_lane6_5,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873845,high,8738-1/SI#36,11,Hypoxia_48hour_lane8_11,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873846,high,8738-1/SI#36,11,Hypoxia_48hour_lane6_11,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873857,high,8738-1/SI#37,17,Hypoxia_48hour_lane7_17,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873858,high,8738-1/SI#37,17,Hypoxia_48hour_lane8_17,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873869,high,NIH2788-4/SI#37,23,Hypoxia_48hour_lane7_23,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873870,high,NIH2788-4/SI#37,23,Hypoxia_48hour_lane8_23,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873827,low,2242-1/SI#36,2,Control_48hour_lane6_2,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873828,low,2242-1/SI#36,2,Control_48hour_lane8_2,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873839,low,8738-1/SI#36,8,Control_48hour_lane6_8,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873840,low,8738-1/SI#36,8,Control_48hour_lane8_8,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873851,low,8738-1/SI#37,14,Control_48hour_lane8_14,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873852,low,8738-1/SI#37,14,Control_48hour_lane6_14,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873863,low,NIH2788-4/SI#37,20,Control_48hour_lane7_20,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C1,hypoxia,human,SRP136263,SRR6873864,low,NIH2788-4/SI#37,20,Control_48hour_lane8_20,"cortical spheroids, 48 h hypoxia against control (lanes summed, paired)"
+C2,hypoxia,human,SRP068971,SRR3129724,high,,SRR3129724,HEB.hypoxia rep1,"HEB astroglial cells, hypoxia against normoxia"
+C2,hypoxia,human,SRP068971,SRR3129725,high,,SRR3129725,HEB.hypoxia rep2,"HEB astroglial cells, hypoxia against normoxia"
+C2,hypoxia,human,SRP068971,SRR3129726,high,,SRR3129726,HEB.hypoxia rep3,"HEB astroglial cells, hypoxia against normoxia"
+C2,hypoxia,human,SRP068971,SRR3129721,low,,SRR3129721,HEB rep1,"HEB astroglial cells, hypoxia against normoxia"
+C2,hypoxia,human,SRP068971,SRR3129722,low,,SRR3129722,HEB rep2,"HEB astroglial cells, hypoxia against normoxia"
+C2,hypoxia,human,SRP068971,SRR3129723,low,,SRR3129723,HEB rep3,"HEB astroglial cells, hypoxia against normoxia"
+C3,er_stress,mouse,SRP053191,SRR1787581,high,,SRR1787581,Tun 405min rep1,"NIH3T3, tunicamycin 405 min against control (same study and controls as H3)"
+C3,er_stress,mouse,SRP053191,SRR1787582,high,,SRR1787582,Tun 405min rep2,"NIH3T3, tunicamycin 405 min against control (same study and controls as H3)"
+C3,er_stress,mouse,SRP053191,SRR1787583,high,,SRR1787583,Tun 405min rep3,"NIH3T3, tunicamycin 405 min against control (same study and controls as H3)"
+C3,er_stress,mouse,SRP053191,SRR1787566,low,,SRR1787566,control 0min rep1,"NIH3T3, tunicamycin 405 min against control (same study and controls as H3)"
+C3,er_stress,mouse,SRP053191,SRR1787567,low,,SRR1787567,control 0min rep2,"NIH3T3, tunicamycin 405 min against control (same study and controls as H3)"
+C3,er_stress,mouse,SRP053191,SRR1787568,low,,SRR1787568,control 0min rep3,"NIH3T3, tunicamycin 405 min against control (same study and controls as H3)"
+C3b,er_stress,mouse,SRP053191,SRR1787578,high,,SRR1787578,Tun 135min rep1,"NIH3T3, tunicamycin 135 min against control"
+C3b,er_stress,mouse,SRP053191,SRR1787579,high,,SRR1787579,Tun 135min rep2,"NIH3T3, tunicamycin 135 min against control"
+C3b,er_stress,mouse,SRP053191,SRR1787580,high,,SRR1787580,Tun 135min rep3,"NIH3T3, tunicamycin 135 min against control"
+C3b,er_stress,mouse,SRP053191,SRR1787566,low,,SRR1787566,control 0min rep1,"NIH3T3, tunicamycin 135 min against control"
+C3b,er_stress,mouse,SRP053191,SRR1787567,low,,SRR1787567,control 0min rep2,"NIH3T3, tunicamycin 135 min against control"
+C3b,er_stress,mouse,SRP053191,SRR1787568,low,,SRR1787568,control 0min rep3,"NIH3T3, tunicamycin 135 min against control"
+C4,er_stress,human,SRP115217,SRR5925757,high,,SRR5925757,NHA_Tun_1,"normal human astrocytes, tunicamycin against vehicle"
+C4,er_stress,human,SRP115217,SRR5925758,high,,SRR5925758,NHA_Tun_2,"normal human astrocytes, tunicamycin against vehicle"
+C4,er_stress,human,SRP115217,SRR5925759,high,,SRR5925759,NHA_Tun_3,"normal human astrocytes, tunicamycin against vehicle"
+C4,er_stress,human,SRP115217,SRR5925751,low,,SRR5925751,NHA_DMSO_1,"normal human astrocytes, tunicamycin against vehicle"
+C4,er_stress,human,SRP115217,SRR5925752,low,,SRR5925752,NHA_DMSO_2,"normal human astrocytes, tunicamycin against vehicle"
+C4,er_stress,human,SRP115217,SRR5925753,low,,SRR5925753,NHA_DMSO_3,"normal human astrocytes, tunicamycin against vehicle"
+C5,glucocorticoid,human,SRP033351,SRR1039513,high,N052611,SRR1039513,N052611_Dex,"airway smooth muscle cells of four donors, dexamethasone against untreated, paired"
+C5,glucocorticoid,human,SRP033351,SRR1039521,high,N061011,SRR1039521,N061011_Dex,"airway smooth muscle cells of four donors, dexamethasone against untreated, paired"
+C5,glucocorticoid,human,SRP033351,SRR1039517,high,N080611,SRR1039517,N080611_Dex,"airway smooth muscle cells of four donors, dexamethasone against untreated, paired"
+C5,glucocorticoid,human,SRP033351,SRR1039509,high,N61311,SRR1039509,N61311_Dex,"airway smooth muscle cells of four donors, dexamethasone against untreated, paired"
+C5,glucocorticoid,human,SRP033351,SRR1039512,low,N052611,SRR1039512,N052611_untreated,"airway smooth muscle cells of four donors, dexamethasone against untreated, paired"
+C5,glucocorticoid,human,SRP033351,SRR1039520,low,N061011,SRR1039520,N061011_untreated,"airway smooth muscle cells of four donors, dexamethasone against untreated, paired"
+C5,glucocorticoid,human,SRP033351,SRR1039516,low,N080611,SRR1039516,N080611_untreated,"airway smooth muscle cells of four donors, dexamethasone against untreated, paired"
+C5,glucocorticoid,human,SRP033351,SRR1039508,low,N61311,SRR1039508,N61311_untreated,"airway smooth muscle cells of four donors, dexamethasone against untreated, paired"
+C6,glucocorticoid,mouse,SRP188147,SRR8711860,high,,SRR8711860,2 Day-Cort-1,"arcuate nucleus, corticosterone in drinking water for 2 days against vehicle"
+C6,glucocorticoid,mouse,SRP188147,SRR8711861,high,,SRR8711861,2 Day-Cort-2,"arcuate nucleus, corticosterone in drinking water for 2 days against vehicle"
+C6,glucocorticoid,mouse,SRP188147,SRR8711862,high,,SRR8711862,2 Day-Cort-3,"arcuate nucleus, corticosterone in drinking water for 2 days against vehicle"
+C6,glucocorticoid,mouse,SRP188147,SRR8711863,high,,SRR8711863,2 Day-Cort-4,"arcuate nucleus, corticosterone in drinking water for 2 days against vehicle"
+C6,glucocorticoid,mouse,SRP188147,SRR8711864,high,,SRR8711864,2 Day-Cort-5,"arcuate nucleus, corticosterone in drinking water for 2 days against vehicle"
+C6,glucocorticoid,mouse,SRP188147,SRR8711855,low,,SRR8711855,2 Day-Veh-1,"arcuate nucleus, corticosterone in drinking water for 2 days against vehicle"
+C6,glucocorticoid,mouse,SRP188147,SRR8711856,low,,SRR8711856,2 Day-Veh-2,"arcuate nucleus, corticosterone in drinking water for 2 days against vehicle"
+C6,glucocorticoid,mouse,SRP188147,SRR8711857,low,,SRR8711857,2 Day-Veh-3,"arcuate nucleus, corticosterone in drinking water for 2 days against vehicle"
+C6,glucocorticoid,mouse,SRP188147,SRR8711858,low,,SRR8711858,2 Day-Veh-4,"arcuate nucleus, corticosterone in drinking water for 2 days against vehicle"
+C6,glucocorticoid,mouse,SRP188147,SRR8711859,low,,SRR8711859,2 Day-Veh-5,"arcuate nucleus, corticosterone in drinking water for 2 days against vehicle"
+C6b,glucocorticoid,mouse,SRP188147,SRR8711870,high,,SRR8711870,4 Week-Cort-1,"arcuate nucleus, corticosterone for 4 weeks against vehicle"
+C6b,glucocorticoid,mouse,SRP188147,SRR8711871,high,,SRR8711871,4 Week-Cort-2,"arcuate nucleus, corticosterone for 4 weeks against vehicle"
+C6b,glucocorticoid,mouse,SRP188147,SRR8711872,high,,SRR8711872,4 Week-Cort-3,"arcuate nucleus, corticosterone for 4 weeks against vehicle"
+C6b,glucocorticoid,mouse,SRP188147,SRR8711873,high,,SRR8711873,4 Week-Cort-4,"arcuate nucleus, corticosterone for 4 weeks against vehicle"
+C6b,glucocorticoid,mouse,SRP188147,SRR8711874,high,,SRR8711874,4 Week-Cort-5,"arcuate nucleus, corticosterone for 4 weeks against vehicle"
+C6b,glucocorticoid,mouse,SRP188147,SRR8711865,low,,SRR8711865,4 Week-Veh-1,"arcuate nucleus, corticosterone for 4 weeks against vehicle"
+C6b,glucocorticoid,mouse,SRP188147,SRR8711866,low,,SRR8711866,4 Week-Veh-2,"arcuate nucleus, corticosterone for 4 weeks against vehicle"
+C6b,glucocorticoid,mouse,SRP188147,SRR8711867,low,,SRR8711867,4 Week-Veh-3,"arcuate nucleus, corticosterone for 4 weeks against vehicle"
+C6b,glucocorticoid,mouse,SRP188147,SRR8711868,low,,SRR8711868,4 Week-Veh-4,"arcuate nucleus, corticosterone for 4 weeks against vehicle"
+C6b,glucocorticoid,mouse,SRP188147,SRR8711869,low,,SRR8711869,4 Week-Veh-5,"arcuate nucleus, corticosterone for 4 weeks against vehicle"
+C7,inflammation,human,SRP112887,SRR5839821,high,,SRR5839821,HEK293_Tnf_Rep1,"HEK293, TNF for 3 h against vehicle"
+C7,inflammation,human,SRP112887,SRR5839822,high,,SRR5839822,HEK293_Tnf_Rep2,"HEK293, TNF for 3 h against vehicle"
+C7,inflammation,human,SRP112887,SRR5839823,high,,SRR5839823,HEK293_Tnf_Rep3,"HEK293, TNF for 3 h against vehicle"
+C7,inflammation,human,SRP112887,SRR5839815,low,,SRR5839815,HEK293_Ctrl_Rep1,"HEK293, TNF for 3 h against vehicle"
+C7,inflammation,human,SRP112887,SRR5839816,low,,SRR5839816,HEK293_Ctrl_Rep2,"HEK293, TNF for 3 h against vehicle"
+C7,inflammation,human,SRP112887,SRR5839817,low,,SRR5839817,HEK293_Ctrl_Rep3,"HEK293, TNF for 3 h against vehicle"
+C8,inflammation,mouse,SRP066489,SRR2938963,high,astrocyte,SRR2938963,sample 6 - astrocyte - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938973,high,astrocyte,SRR2938973,sample 16 - astrocyte - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938977,high,astrocyte,SRR2938977,sample 20 - astrocyte - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938985,high,astrocyte,SRR2938985,sample 28 - astrocyte - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938958,high,microglia,SRR2938958,sample 1 - microglia - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938964,high,microglia,SRR2938964,sample 7 - microglia - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938974,high,microglia,SRR2938974,sample 17 - microglia - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938976,high,microglia,SRR2938976,sample 19 - microglia - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938981,high,microglia,SRR2938981,sample 24 - microglia - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938959,high,neuron,SRR2938959,sample 2 - neuron - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938975,high,neuron,SRR2938975,sample 18 - neuron - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938979,high,neuron,SRR2938979,sample 22 - neuron - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938982,high,neuron,SRR2938982,sample 25 - neuron - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938983,high,neuron,SRR2938983,sample 26 - neuron - lps,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938962,low,astrocyte,SRR2938962,sample 5 - astrocyte - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938968,low,astrocyte,SRR2938968,sample 11 - astrocyte - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938969,low,astrocyte,SRR2938969,sample 12 - astrocyte - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938972,low,astrocyte,SRR2938972,sample 15 - astrocyte - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938960,low,microglia,SRR2938960,sample 3 - microglia - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938961,low,microglia,SRR2938961,sample 4 - microglia - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938967,low,microglia,SRR2938967,sample 10 - microglia - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938971,low,microglia,SRR2938971,sample 14 - microglia - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938980,low,microglia,SRR2938980,sample 23 - microglia - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938965,low,neuron,SRR2938965,sample 8 - neuron - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938966,low,neuron,SRR2938966,sample 9 - neuron - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938970,low,neuron,SRR2938970,sample 13 - neuron - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938978,low,neuron,SRR2938978,sample 21 - neuron - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+C8,inflammation,mouse,SRP066489,SRR2938984,low,neuron,SRR2938984,sample 27 - neuron - vehicle,brain cells sorted after injection of lipopolysaccharide against vehicle (block = cell type)
+H1,heat_shock,human,SRP072687,SRR3309259,high,,SRR3309259,HeatShock1,"HEK293, heat shock against control (temperature not given in the metadata)"
+H1,heat_shock,human,SRP072687,SRR3309260,high,,SRR3309260,HeatShock2,"HEK293, heat shock against control (temperature not given in the metadata)"
+H1,heat_shock,human,SRP072687,SRR3309261,high,,SRR3309261,HeatShock3,"HEK293, heat shock against control (temperature not given in the metadata)"
+H1,heat_shock,human,SRP072687,SRR3309256,low,,SRR3309256,Control1,"HEK293, heat shock against control (temperature not given in the metadata)"
+H1,heat_shock,human,SRP072687,SRR3309257,low,,SRR3309257,Control2,"HEK293, heat shock against control (temperature not given in the metadata)"
+H1,heat_shock,human,SRP072687,SRR3309258,low,,SRR3309258,Control3,"HEK293, heat shock against control (temperature not given in the metadata)"
+H2,heat_shock,human,ERP005426,ERR468932,high,,ERR468932,growing_U2OS_cells_5,"U2OS, 43 degrees for 4 h against untreated"
+H2,heat_shock,human,ERP005426,ERR468933,high,,ERR468933,growing_U2OS_cells_6,"U2OS, 43 degrees for 4 h against untreated"
+H2,heat_shock,human,ERP005426,ERR468937,high,,ERR468937,growing_U2OS_cells_4,"U2OS, 43 degrees for 4 h against untreated"
+H2,heat_shock,human,ERP005426,ERR468934,low,,ERR468934,growing_U2OS_cells_1,"U2OS, 43 degrees for 4 h against untreated"
+H2,heat_shock,human,ERP005426,ERR468935,low,,ERR468935,growing_U2OS_cells_2,"U2OS, 43 degrees for 4 h against untreated"
+H2,heat_shock,human,ERP005426,ERR468936,low,,ERR468936,growing_U2OS_cells_3,"U2OS, 43 degrees for 4 h against untreated"
+H3,heat_shock,mouse,SRP053191,SRR1787572,high,,SRR1787572,HS 135min rep1,"NIH3T3, heat stress 135 min against control"
+H3,heat_shock,mouse,SRP053191,SRR1787573,high,,SRR1787573,HS 135min rep2,"NIH3T3, heat stress 135 min against control"
+H3,heat_shock,mouse,SRP053191,SRR1787574,high,,SRR1787574,HS 135min rep3,"NIH3T3, heat stress 135 min against control"
+H3,heat_shock,mouse,SRP053191,SRR1787566,low,,SRR1787566,control 0min rep1,"NIH3T3, heat stress 135 min against control"
+H3,heat_shock,mouse,SRP053191,SRR1787567,low,,SRR1787567,control 0min rep2,"NIH3T3, heat stress 135 min against control"
+H3,heat_shock,mouse,SRP053191,SRR1787568,low,,SRR1787568,control 0min rep3,"NIH3T3, heat stress 135 min against control"
+H3b,heat_shock,mouse,SRP053191,SRR1787569,high,,SRR1787569,HS 45min rep1,"NIH3T3, heat stress 45 min against control"
+H3b,heat_shock,mouse,SRP053191,SRR1787570,high,,SRR1787570,HS 45min rep2,"NIH3T3, heat stress 45 min against control"
+H3b,heat_shock,mouse,SRP053191,SRR1787571,high,,SRR1787571,HS 45min rep3,"NIH3T3, heat stress 45 min against control"
+H3b,heat_shock,mouse,SRP053191,SRR1787566,low,,SRR1787566,control 0min rep1,"NIH3T3, heat stress 45 min against control"
+H3b,heat_shock,mouse,SRP053191,SRR1787567,low,,SRR1787567,control 0min rep2,"NIH3T3, heat stress 45 min against control"
+H3b,heat_shock,mouse,SRP053191,SRR1787568,low,,SRR1787568,control 0min rep3,"NIH3T3, heat stress 45 min against control"
+H4,heat_shock,mouse,SRP100979,SRR5306707,high,,SRR5306707,wild type heat shock rep1,quadriceps of wild-type mice after whole-body heat shock against sham
+H4,heat_shock,mouse,SRP100979,SRR5306708,high,,SRR5306708,wild type heat shock rep2,quadriceps of wild-type mice after whole-body heat shock against sham
+H4,heat_shock,mouse,SRP100979,SRR5306705,low,,SRR5306705,wild type control heat shock rep1,quadriceps of wild-type mice after whole-body heat shock against sham
+H4,heat_shock,mouse,SRP100979,SRR5306706,low,,SRR5306706,wild type control heat shock rep2,quadriceps of wild-type mice after whole-body heat shock against sham
+T1,mild,human,ERP020468,ERR1750870,high,Individual 22,ERR1750870,Treg 22A,"regulatory T cells, 37 against 33 degrees, paired by donor"
+T1,mild,human,ERP020468,ERR1750871,high,Individual 33,ERR1750871,Treg 33A,"regulatory T cells, 37 against 33 degrees, paired by donor"
+T1,mild,human,ERP020468,ERR1750872,high,Individual 55,ERR1750872,Treg 55A,"regulatory T cells, 37 against 33 degrees, paired by donor"
+T1,mild,human,ERP020468,ERR1750864,low,Individual 22,ERR1750864,Treg 22B,"regulatory T cells, 37 against 33 degrees, paired by donor"
+T1,mild,human,ERP020468,ERR1750865,low,Individual 33,ERR1750865,Treg 33B,"regulatory T cells, 37 against 33 degrees, paired by donor"
+T1,mild,human,ERP020468,ERR1750866,low,Individual 55,ERR1750866,Treg 55B,"regulatory T cells, 37 against 33 degrees, paired by donor"
+T2,mild,mouse,SRP081516,SRR4025906,high,,SRR4025906,38-33_T0_RNAseq,"NIH3T3 fibroblasts, 38 against 33 degrees (6 h or longer at the temperature)"
+T2,mild,mouse,SRP081516,SRR4025907,high,,SRR4025907,38-33_T0_RNAseq,"NIH3T3 fibroblasts, 38 against 33 degrees (6 h or longer at the temperature)"
+T2,mild,mouse,SRP081516,SRR4025924,high,,SRR4025924,33-38_T6_RNAseq,"NIH3T3 fibroblasts, 38 against 33 degrees (6 h or longer at the temperature)"
+T2,mild,mouse,SRP081516,SRR4025925,high,,SRR4025925,33-38_T6_RNAseq,"NIH3T3 fibroblasts, 38 against 33 degrees (6 h or longer at the temperature)"
+T2,mild,mouse,SRP081516,SRR4025926,high,,SRR4025926,33-38_T9_RNAseq,"NIH3T3 fibroblasts, 38 against 33 degrees (6 h or longer at the temperature)"
+T2,mild,mouse,SRP081516,SRR4025927,high,,SRR4025927,33-38_T9_RNAseq,"NIH3T3 fibroblasts, 38 against 33 degrees (6 h or longer at the temperature)"
+T2,mild,mouse,SRP081516,SRR4025914,low,,SRR4025914,38-33_T6_RNAseq,"NIH3T3 fibroblasts, 38 against 33 degrees (6 h or longer at the temperature)"
+T2,mild,mouse,SRP081516,SRR4025915,low,,SRR4025915,38-33_T6_RNAseq,"NIH3T3 fibroblasts, 38 against 33 degrees (6 h or longer at the temperature)"
+T2,mild,mouse,SRP081516,SRR4025916,low,,SRR4025916,38-33_T9_RNAseq,"NIH3T3 fibroblasts, 38 against 33 degrees (6 h or longer at the temperature)"
+T2,mild,mouse,SRP081516,SRR4025917,low,,SRR4025917,38-33_T9_RNAseq,"NIH3T3 fibroblasts, 38 against 33 degrees (6 h or longer at the temperature)"
+T2,mild,mouse,SRP081516,SRR4025918,low,,SRR4025918,33-88_T0_RNAseq,"NIH3T3 fibroblasts, 38 against 33 degrees (6 h or longer at the temperature)"
+T2,mild,mouse,SRP081516,SRR4025919,low,,SRR4025919,33-88_T0_RNAseq,"NIH3T3 fibroblasts, 38 against 33 degrees (6 h or longer at the temperature)"
+T3,mild,mouse,SRP015331,SRR548301,high,,SRR548301,Mock_37-1_RNA-seq,"embryonic fibroblasts, 37 against 32 degrees"
+T3,mild,mouse,SRP015331,SRR548302,high,,SRR548302,Mock_37-2_RNA-seq,"embryonic fibroblasts, 37 against 32 degrees"
+T3,mild,mouse,SRP015331,SRR548303,low,,SRR548303,Mock_32-1_RNA-seq,"embryonic fibroblasts, 37 against 32 degrees"
+T3,mild,mouse,SRP015331,SRR548304,low,,SRR548304,Mock_32-2_RNA-seq,"embryonic fibroblasts, 37 against 32 degrees"
+T4,mild,human,SRP034737,SRR1061343,high,,SRR1061343,HS_1 (HE007),"neural aggregates from stem cells, 39 (24 h) against 37 degrees"
+T4,mild,human,SRP034737,SRR1061344,high,,SRR1061344,HS_2 (HE009),"neural aggregates from stem cells, 39 (24 h) against 37 degrees"
+T4,mild,human,SRP034737,SRR1061341,low,,SRR1061341,Control_1 (HE006),"neural aggregates from stem cells, 39 (24 h) against 37 degrees"
+T4,mild,human,SRP034737,SRR1061342,low,,SRR1061342,Control_2 (HE008),"neural aggregates from stem cells, 39 (24 h) against 37 degrees"
+T5,mild_in_vivo,mouse,SRP189061,SRR8760528,high,,SRR8760528,heat stress Hypothalamus biological replicate 1,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760529,high,,SRR8760529,heat stress Hypothalamus biological replicate 2,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760530,high,,SRR8760530,heat stress Hypothalamus biological replicate 3,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760531,high,,SRR8760531,heat stress Hypothalamus biological replicate 4,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760532,high,,SRR8760532,heat stress Hypothalamus biological replicate 5,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760533,high,,SRR8760533,heat stress Hypothalamus biological replicate 6,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760534,high,,SRR8760534,heat stress Hypothalamus biological replicate 7,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760535,high,,SRR8760535,heat stress Hypothalamus biological replicate 8,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760520,low,,SRR8760520,control Hypothalamus biological replicate 1,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760521,low,,SRR8760521,control Hypothalamus biological replicate 2,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760522,low,,SRR8760522,control Hypothalamus biological replicate 3,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760523,low,,SRR8760523,control Hypothalamus biological replicate 4,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760524,low,,SRR8760524,control Hypothalamus biological replicate 5,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760525,low,,SRR8760525,control Hypothalamus biological replicate 6,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760526,low,,SRR8760526,control Hypothalamus biological replicate 7,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5,mild_in_vivo,mouse,SRP189061,SRR8760527,low,,SRR8760527,control Hypothalamus biological replicate 8,hypothalamus of mice at 36 against 25 degrees ambient temperature
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760513,high,,SRR8760513,heat stress Pituitary biological replicate 1,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760514,high,,SRR8760514,heat stress Pituitary biological replicate 2,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760515,high,,SRR8760515,heat stress Pituitary biological replicate 3,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760516,high,,SRR8760516,heat stress Pituitary biological replicate 4,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760517,high,,SRR8760517,heat stress Pituitary biological replicate 5,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760518,high,,SRR8760518,heat stress Pituitary biological replicate 7,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760519,high,,SRR8760519,heat stress Pituitary biological replicate 8,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8769760,high,,SRR8769760,heat stress Pituitary biological replicate 6,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760504,low,,SRR8760504,control Pituitary biological replicate 1,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760506,low,,SRR8760506,control Pituitary biological replicate 2,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760507,low,,SRR8760507,control Pituitary biological replicate 3,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760508,low,,SRR8760508,control Pituitary biological replicate 4,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760509,low,,SRR8760509,control Pituitary biological replicate 5,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760510,low,,SRR8760510,control Pituitary biological replicate 6,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760511,low,,SRR8760511,control Pituitary biological replicate 7,pituitary of the same mice
+T5b,mild_in_vivo,mouse,SRP189061,SRR8760512,low,,SRR8760512,control Pituitary biological replicate 8,pituitary of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760544,high,,SRR8760544,heat stress Mammary gland biological replicate 1,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760545,high,,SRR8760545,heat stress Mammary gland biological replicate 2,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760546,high,,SRR8760546,heat stress Mammary gland biological replicate 3,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760547,high,,SRR8760547,heat stress Mammary gland biological replicate 4,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760548,high,,SRR8760548,heat stress Mammary gland biological replicate 5,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760549,high,,SRR8760549,heat stress Mammary gland biological replicate 6,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760550,high,,SRR8760550,heat stress Mammary gland biological replicate 7,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760551,high,,SRR8760551,heat stress Mammary gland biological replicate 8,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760536,low,,SRR8760536,control Mammary gland biological replicate 1,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760537,low,,SRR8760537,control Mammary gland biological replicate 2,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760538,low,,SRR8760538,control Mammary gland biological replicate 3,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760539,low,,SRR8760539,control Mammary gland biological replicate 4,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760540,low,,SRR8760540,control Mammary gland biological replicate 5,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760541,low,,SRR8760541,control Mammary gland biological replicate 6,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760542,low,,SRR8760542,control Mammary gland biological replicate 7,mammary gland of the same mice
+T5c,mild_in_vivo,mouse,SRP189061,SRR8760543,low,,SRR8760543,control Mammary gland biological replicate 8,mammary gland of the same mice
+X1,deep_cold,human,SRP097613,SRR5195258,high,1h,SRR5195258,human 37c 1h rep 0,"neurons from stem cells, 37 against 4 degrees (1 h and 4 h; block = duration)"
+X1,deep_cold,human,SRP097613,SRR5195260,high,1h,SRR5195260,human 37c 1h rep 1,"neurons from stem cells, 37 against 4 degrees (1 h and 4 h; block = duration)"
+X1,deep_cold,human,SRP097613,SRR5195262,high,4h,SRR5195262,human 37c 4h rep 0,"neurons from stem cells, 37 against 4 degrees (1 h and 4 h; block = duration)"
+X1,deep_cold,human,SRP097613,SRR5195264,high,4h,SRR5195264,human 37c 4h rep 1,"neurons from stem cells, 37 against 4 degrees (1 h and 4 h; block = duration)"
+X1,deep_cold,human,SRP097613,SRR5195259,low,1h,SRR5195259,human 4c 1h rep 0,"neurons from stem cells, 37 against 4 degrees (1 h and 4 h; block = duration)"
+X1,deep_cold,human,SRP097613,SRR5195261,low,1h,SRR5195261,human 4c 1h rep 1,"neurons from stem cells, 37 against 4 degrees (1 h and 4 h; block = duration)"
+X1,deep_cold,human,SRP097613,SRR5195263,low,4h,SRR5195263,human 4c 4h rep 0,"neurons from stem cells, 37 against 4 degrees (1 h and 4 h; block = duration)"
+X1,deep_cold,human,SRP097613,SRR5195265,low,4h,SRR5195265,human 4c 4h rep 1,"neurons from stem cells, 37 against 4 degrees (1 h and 4 h; block = duration)"
+X2,sleep_deprivation,mouse,SRP143453,SRR7073168,high,,SRR7073168,"Wildtype harvested following 5 hours of sleep deprivation, replicate 1","wild-type mice, 5 h sleep deprivation against home cage at the same time of day"
+X2,sleep_deprivation,mouse,SRP143453,SRR7073169,high,,SRR7073169,"Wildtype harvested following 5 hours of sleep deprivation, replicate 2","wild-type mice, 5 h sleep deprivation against home cage at the same time of day"
+X2,sleep_deprivation,mouse,SRP143453,SRR7073170,high,,SRR7073170,"Wildtype harvested following 5 hours of sleep deprivation, replicate 3","wild-type mice, 5 h sleep deprivation against home cage at the same time of day"
+X2,sleep_deprivation,mouse,SRP143453,SRR7073171,high,,SRR7073171,"Wildtype harvested following 5 hours of sleep deprivation, replicate 4","wild-type mice, 5 h sleep deprivation against home cage at the same time of day"
+X2,sleep_deprivation,mouse,SRP143453,SRR7073172,high,,SRR7073172,"Wildtype harvested following 5 hours of sleep deprivation, replicate 5","wild-type mice, 5 h sleep deprivation against home cage at the same time of day"
+X2,sleep_deprivation,mouse,SRP143453,SRR7073158,low,,SRR7073158,"Wildtype homecage control harvested at ZT hour 5, replicate 1","wild-type mice, 5 h sleep deprivation against home cage at the same time of day"
+X2,sleep_deprivation,mouse,SRP143453,SRR7073159,low,,SRR7073159,"Wildtype homecage control harvested at ZT hour 5, replicate 2","wild-type mice, 5 h sleep deprivation against home cage at the same time of day"
+X2,sleep_deprivation,mouse,SRP143453,SRR7073160,low,,SRR7073160,"Wildtype homecage control harvested at ZT hour 5, replicate 3","wild-type mice, 5 h sleep deprivation against home cage at the same time of day"
+X2,sleep_deprivation,mouse,SRP143453,SRR7073161,low,,SRR7073161,"Wildtype homecage control harvested at ZT hour 5, replicate 4","wild-type mice, 5 h sleep deprivation against home cage at the same time of day"
+X2,sleep_deprivation,mouse,SRP143453,SRR7073162,low,,SRR7073162,"Wildtype homecage control harvested at ZT hour 5, replicate 5","wild-type mice, 5 h sleep deprivation against home cage at the same time of day"
