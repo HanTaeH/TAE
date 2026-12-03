@@ -4,7 +4,7 @@ Independent replication and decomposition of the pathology-adjusted, person-leve
 reported by Dong et al. (2026 preprint, doi 10.21203/rs.3.rs-11296978/v1), in open data only.
 
 - `ANALYSIS_PLAN.md`: plan fixed before the full run. `CHANGELOG.md`: every later change, with date and reason.
-- `GTEX_CHECK_PLAN.md`: plan of the exploratory external check in GTEx, fixed before GTEx expression was read.
+- `GTEX_CHECK_PLAN.md`: plan of the exploratory external check in GTEx, fixed before GTEx expression was read; its addendum on the time of day was written before any estimate of the time of day.
 - `src/`: one script per analysis; each file starts with the question, the method and the inputs.
 - `results/`: summary tables of the run of 2026-12-03 (the larger files are not in the repository).
 
@@ -42,8 +42,9 @@ directory with `PYTHONPATH=src`.
 | 13 | `gtex_body.py`, `gtex_markers.py` | exploratory | `gtex/` |
 | 14 | `axis_share.py` | exploratory | `gtex/` |
 | 15 | `fever_genes.py` | exploratory | `gtex/` |
+| 16 | `gtex_daytime.py` | GTEx plan, addendum T1 and T2 | `gtex/` |
 
 Steps 4 to 9 read the outputs of step 3; step 9 also reads those of steps 2 and 7. Steps 11 to 13 read the
 gene table of step 7 and the arrays of step 10 (`P1_GTEX`, `P1_GTEX_BODY`); step 12 also needs steps 3 and 9,
-step 13 needs step 11, step 14 needs steps 9 and 12, step 15 needs steps 7 and 10. `GTEX_CHECK_PLAN.md` holds the plan of the external check. All random draws use the
+step 13 needs step 11, step 14 needs steps 9 and 12, step 15 needs steps 7 and 10, step 16 needs steps 7, 10 and 13. `GTEX_CHECK_PLAN.md` holds the plan of the external check. All random draws use the
 seed in `common.py`.

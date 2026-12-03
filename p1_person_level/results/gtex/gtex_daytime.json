@@ -1,0 +1,843 @@
+{
+ "reference_genes": [
+  "ARNTL",
+  "NPAS2",
+  "NR1D1",
+  "NR1D2",
+  "DBP",
+  "TEF",
+  "CIART",
+  "PER2",
+  "PER3",
+  "CRY1",
+  "CRY2"
+ ],
+ "phase_tissues": [
+  "pituitary",
+  "heart_left_ventricle",
+  "muscle_skeletal",
+  "thyroid",
+  "lung",
+  "adipose_subcutaneous",
+  "nerve_tibial"
+ ],
+ "plane": {
+  "samples": 4031,
+  "samples_fast": 1297,
+  "donors": 925,
+  "variance_share_pc1_to_pc4": [
+   0.5094849653536611,
+   0.14600796044388614,
+   0.13083996708501733,
+   0.04505282876201342
+  ],
+  "gene_peak_hours_after_arntl": {
+   "ARNTL": 24.0,
+   "NPAS2": 1.6692557696265802,
+   "NR1D1": 7.606358830767579,
+   "NR1D2": 10.23441110968958,
+   "DBP": 10.362177684514982,
+   "TEF": 11.037044474378911,
+   "CIART": 11.08192061534061,
+   "PER2": 14.229007591922207,
+   "PER3": 12.01161125738022,
+   "CRY1": 19.02522077165923,
+   "CRY2": 13.688638401669587
+  },
+  "check_a_order": {
+   "morning_genes_between_nr1d1_minus_2h_and_per2_plus_2h": {
+    "NR1D2": true,
+    "DBP": true,
+    "CIART": true,
+    "PER3": true,
+    "TEF": true
+   },
+   "cry1_after_per2_and_before_arntl": true,
+   "npas2_within_4h_of_arntl": true
+  }
+ },
+ "check_b_agreement": {
+  "fast_deaths": {
+   "mean_cosine": 0.646372791345308,
+   "n_samples": 1293,
+   "null_mean": -0.0024334300952307585,
+   "null_q95": 0.03164665196157821,
+   "null_max": 0.05567195559600295,
+   "p": 0.000999000999000999,
+   "by_tissue": {
+    "adipose_subcutaneous": 0.6473191790379705,
+    "heart_left_ventricle": 0.7626179250679348,
+    "lung": 0.3883584116315163,
+    "muscle_skeletal": 0.663042769905516,
+    "nerve_tibial": 0.6579339707801716,
+    "pituitary": 0.6465503903499484,
+    "thyroid": 0.7791246637800561
+   }
+  },
+  "all_donors": {
+   "mean_cosine": 0.5600512704695568,
+   "n_samples": 3992,
+   "null_mean": 0.041346332573316893,
+   "null_q95": 0.05932317155384318,
+   "null_max": 0.07792523701593193,
+   "p": 0.000999000999000999,
+   "by_tissue": {
+    "adipose_subcutaneous": 0.5873785637729414,
+    "heart_left_ventricle": 0.6232867193332678,
+    "lung": 0.4220808637246931,
+    "muscle_skeletal": 0.5239865912334131,
+    "nerve_tibial": 0.6171473438719457,
+    "pituitary": 0.5661713637358458,
+    "thyroid": 0.599426411617981
+   }
+  }
+ },
+ "check_c_split_half": {
+  "fast_deaths": 0.7358916380355712,
+  "donors_fast": 209,
+  "all_donors": 0.6486034976281931,
+  "donors_all": 657
+ },
+ "check_d_ring": {
+  "donors_fast_with_3_tissues": 246,
+  "share_within_half_rms_length": 0.1991869918699187,
+  "expected_for_normal_cloud": 0.22119921692859512,
+  "samples_fast_share_within_half_rms": 0.20123361603700848
+ },
+ "phase_distribution_all_donors": {
+  "fast": {
+   "n": 259,
+   "mean_resultant_length": 0.060401955132177415,
+   "mean_direction_hours": 0.7580350611139122,
+   "rayleigh_p": 0.3887049868673697
+  },
+  "intermediate": {
+   "n": 52,
+   "mean_resultant_length": 0.36798585862418937,
+   "mean_direction_hours": 23.912394060861086,
+   "rayleigh_p": 0.0008748074161465134
+  },
+  "slow": {
+   "n": 101,
+   "mean_resultant_length": 0.4440819608462487,
+   "mean_direction_hours": 3.109785464866375,
+   "rayleigh_p": 2.2370952346615558e-09
+  },
+  "ventilator": {
+   "n": 462,
+   "mean_resultant_length": 0.3601080678808999,
+   "mean_direction_hours": 2.940096913518296,
+   "rayleigh_p": 9.570107279609717e-27
+  }
+ },
+ "mean_vector_by_class": {
+  "fast": [
+   0.011149139986240774,
+   0.029348792930983376
+  ],
+  "intermediate": [
+   0.39873517850638335,
+   -0.04321692605437318
+  ],
+  "slow": [
+   0.3179663513759509,
+   0.27883021223453436
+  ],
+  "ventilator": [
+   0.24652168206296515,
+   0.20374224073431976
+  ]
+ },
+ "heat_shock_genes_in_brain": [
+  "HSPA1A",
+  "HSPA1B",
+  "HSPB1",
+  "DNAJB1",
+  "HSPH1",
+  "HSP90AA1",
+  "HSPD1",
+  "HSPE1",
+  "BAG3",
+  "DNAJA1",
+  "HSPA8",
+  "CRYAB",
+  "HSPA4",
+  "CHORDC1",
+  "FKBP4",
+  "STIP1",
+  "HSP90AB1",
+  "DNAJB6",
+  "HSPA6",
+  "HSPA4L"
+ ],
+ "brain_donors_with_phase": 367,
+ "phase_distribution_brain_donors": {
+  "fast": {
+   "n": 224,
+   "mean_resultant_length": 0.054119954710952566,
+   "mean_direction_hours": 23.36515204592645,
+   "rayleigh_p": 0.5188766111487327
+  },
+  "intermediate": {
+   "n": 32,
+   "mean_resultant_length": 0.3993356145309368,
+   "mean_direction_hours": 23.890629361740583,
+   "rayleigh_p": 0.006078448131887197
+  },
+  "slow": {
+   "n": 92,
+   "mean_resultant_length": 0.4390492461054116,
+   "mean_direction_hours": 3.0720721265003896,
+   "rayleigh_p": 1.9864926919832113e-08
+  },
+  "ventilator": {
+   "n": 19,
+   "mean_resultant_length": 0.37710726838921443,
+   "mean_direction_hours": 22.80679380216546,
+   "rayleigh_p": 0.06707204454629204
+  }
+ },
+ "axis_against_time": {
+  "fast": {
+   "signature": {
+    "share": 0.12665291749503604,
+    "p_perm": 9.999000099990002e-05,
+    "null_q95": 0.02707294008036274,
+    "peak_hours_after_arntl": 23.517115321871117,
+    "amplitude_in_sd": 0.4962204067220675,
+    "n": 224
+   },
+   "CIRBP": {
+    "share": 0.13867435805911865,
+    "p_perm": 9.999000099990002e-05,
+    "null_q95": 0.0264230517670057,
+    "peak_hours_after_arntl": 11.60755656196239,
+    "amplitude_in_sd": 0.5195025179772496,
+    "n": 224
+   },
+   "RBM3": {
+    "share": 0.05563689976387998,
+    "p_perm": 0.001999800019998,
+    "null_q95": 0.027104393343520692,
+    "peak_hours_after_arntl": 12.468788331868382,
+    "amplitude_in_sd": 0.3310900606726399,
+    "n": 224
+   },
+   "heat_shock": {
+    "share": 0.12090701534380255,
+    "p_perm": 9.999000099990002e-05,
+    "null_q95": 0.026350501834360468,
+    "peak_hours_after_arntl": 22.623562317419275,
+    "amplitude_in_sd": 0.4832324299244947,
+    "n": 224
+   },
+   "random_signatures_share_q50_q95_max": [
+    0.02200947129473174,
+    0.07035917060921568,
+    0.13534705829264837
+   ],
+   "signature_p_random_higher": 0.001998001998001998,
+   "signature_donors_with_4_phase_tissues": {
+    "share": 0.12510927281609996,
+    "p_perm": 0.0004997501249375312,
+    "null_q95": 0.03251389424130079,
+    "peak_hours_after_arntl": 22.81112347754822,
+    "amplitude_in_sd": 0.5060296278807211,
+    "n": 183
+   },
+   "signature_longer_half_of_donor_vectors": {
+    "share": 0.20477387769208377,
+    "p_perm": 0.0004997501249375312,
+    "null_q95": 0.05397211683551786,
+    "peak_hours_after_arntl": 23.586939556751588,
+    "amplitude_in_sd": 0.6200639628326378,
+    "n": 112
+   }
+  },
+  "intermediate": {
+   "signature": {
+    "share": 0.06993714846432919,
+    "p_perm": 0.3558644135586441,
+    "null_q95": 0.18995218377345954,
+    "peak_hours_after_arntl": 10.492525212460366,
+    "amplitude_in_sd": 0.5035840174011673,
+    "n": 32
+   },
+   "CIRBP": {
+    "share": 0.04538528910477957,
+    "p_perm": 0.5193480651934806,
+    "null_q95": 0.18204472943404937,
+    "peak_hours_after_arntl": 21.789662491182455,
+    "amplitude_in_sd": 0.37884601689327385,
+    "n": 32
+   },
+   "RBM3": {
+    "share": 0.01606016456877435,
+    "p_perm": 0.7928207179282072,
+    "null_q95": 0.1758340196085114,
+    "peak_hours_after_arntl": 21.465645376803568,
+    "amplitude_in_sd": 0.21715190224917538,
+    "n": 32
+   },
+   "heat_shock": {
+    "share": 0.013798580230560686,
+    "p_perm": 0.8172182781721827,
+    "null_q95": 0.18128924096206264,
+    "peak_hours_after_arntl": 10.068153372653555,
+    "amplitude_in_sd": 0.21519962060917283,
+    "n": 32
+   },
+   "random_signatures_share_q50_q95_max": [
+    0.04381442252508233,
+    0.17131011665399046,
+    0.3297591010135612
+   ],
+   "signature_p_random_higher": 0.3196803196803197,
+   "signature_donors_with_4_phase_tissues": {
+    "share": 0.1463529886709113,
+    "p_perm": 0.2888555722138931,
+    "null_q95": 0.3158581918781669,
+    "peak_hours_after_arntl": 12.520903256603901,
+    "amplitude_in_sd": 0.7490281927933777,
+    "n": 19
+   },
+   "signature_longer_half_of_donor_vectors": {
+    "share": 0.019292182759705345,
+    "p_perm": 0.8860569715142429,
+    "null_q95": 0.3564358360967966,
+    "peak_hours_after_arntl": 13.042703525646303,
+    "amplitude_in_sd": 0.259845096735332,
+    "n": 16
+   }
+  },
+  "slow": {
+   "signature": {
+    "share": 0.13490007001203064,
+    "p_perm": 0.001999800019998,
+    "null_q95": 0.06543709778958715,
+    "peak_hours_after_arntl": 3.2401600076926433,
+    "amplitude_in_sd": 0.5658131844362279,
+    "n": 92
+   },
+   "CIRBP": {
+    "share": 0.15995504729987764,
+    "p_perm": 0.00039996000399960006,
+    "null_q95": 0.06626561822067895,
+    "peak_hours_after_arntl": 14.515468756452378,
+    "amplitude_in_sd": 0.612285227376386,
+    "n": 92
+   },
+   "RBM3": {
+    "share": 0.1620016887464314,
+    "p_perm": 0.0006999300069993001,
+    "null_q95": 0.06473600071615465,
+    "peak_hours_after_arntl": 15.337465666584286,
+    "amplitude_in_sd": 0.6206953349578045,
+    "n": 92
+   },
+   "heat_shock": {
+    "share": 0.08095175831737211,
+    "p_perm": 0.022797720227977204,
+    "null_q95": 0.06431613254066684,
+    "peak_hours_after_arntl": 2.399117579559709,
+    "amplitude_in_sd": 0.43526474669464305,
+    "n": 92
+   },
+   "random_signatures_share_q50_q95_max": [
+    0.03741004576605311,
+    0.13376348880714084,
+    0.2826068244074471
+   ],
+   "signature_p_random_higher": 0.04795204795204795,
+   "signature_donors_with_4_phase_tissues": {
+    "share": 0.13394701097782669,
+    "p_perm": 0.010994502748625687,
+    "null_q95": 0.09291541657761858,
+    "peak_hours_after_arntl": 2.2746479704554767,
+    "amplitude_in_sd": 0.5967791467640843,
+    "n": 65
+   },
+   "signature_longer_half_of_donor_vectors": {
+    "share": 0.16605419767705587,
+    "p_perm": 0.02448775612193903,
+    "null_q95": 0.13202289417640803,
+    "peak_hours_after_arntl": 2.777906126096748,
+    "amplitude_in_sd": 0.8278396007530973,
+    "n": 46
+   }
+  },
+  "ventilator": {
+   "signature": {
+    "share": 0.22612439092501924,
+    "p_perm": 0.12658734126587343,
+    "null_q95": 0.31241059474210015,
+    "peak_hours_after_arntl": 17.678528976062925,
+    "amplitude_in_sd": 0.6916865076199371,
+    "n": 19
+   },
+   "CIRBP": {
+    "share": 0.22088385566538693,
+    "p_perm": 0.13838616138386162,
+    "null_q95": 0.31582478986073265,
+    "peak_hours_after_arntl": 8.121848551260378,
+    "amplitude_in_sd": 0.6654601194319664,
+    "n": 19
+   },
+   "RBM3": {
+    "share": 0.38879901253619176,
+    "p_perm": 0.019498050194980503,
+    "null_q95": 0.3097137699635633,
+    "peak_hours_after_arntl": 4.787232623063305,
+    "amplitude_in_sd": 0.9279118892618943,
+    "n": 19
+   },
+   "heat_shock": {
+    "share": 0.34805925305186136,
+    "p_perm": 0.0314968503149685,
+    "null_q95": 0.30701354568145095,
+    "peak_hours_after_arntl": 20.07344357281046,
+    "amplitude_in_sd": 0.8352109642846967,
+    "n": 19
+   },
+   "random_signatures_share_q50_q95_max": [
+    0.10018611957026086,
+    0.33514206532665497,
+    0.6363927650921786
+   ],
+   "signature_p_random_higher": 0.1848151848151848,
+   "signature_donors_with_4_phase_tissues": {
+    "share": 0.22617196162825326,
+    "p_perm": 0.14142928535732133,
+    "null_q95": 0.33614731741453135,
+    "peak_hours_after_arntl": 17.704993706333276,
+    "amplitude_in_sd": 0.7254062698035223,
+    "n": 18
+   }
+  },
+  "all": {
+   "signature": {
+    "share": 0.07048407053022676,
+    "p_perm": 9.999000099990002e-05,
+    "null_q95": 0.016001264207254805,
+    "peak_hours_after_arntl": 1.562411805722721,
+    "amplitude_in_sd": 0.38021761326638714,
+    "n": 367
+   },
+   "CIRBP": {
+    "share": 0.11207851846117334,
+    "p_perm": 9.999000099990002e-05,
+    "null_q95": 0.016057532845940855,
+    "peak_hours_after_arntl": 13.136169090243719,
+    "amplitude_in_sd": 0.4806457980639125,
+    "n": 367
+   },
+   "RBM3": {
+    "share": 0.05180276181435173,
+    "p_perm": 9.999000099990002e-05,
+    "null_q95": 0.016518853357960585,
+    "peak_hours_after_arntl": 13.988172530033992,
+    "amplitude_in_sd": 0.3251834516861186,
+    "n": 367
+   },
+   "heat_shock": {
+    "share": 0.07952123489002694,
+    "p_perm": 9.999000099990002e-05,
+    "null_q95": 0.01609385701332028,
+    "peak_hours_after_arntl": 23.362569113097063,
+    "amplitude_in_sd": 0.40838994459735495,
+    "n": 367
+   },
+   "random_signatures_share_q50_q95_max": [
+    0.023052322485148546,
+    0.07542733837559286,
+    0.14372933959436718
+   ],
+   "signature_p_random_higher": 0.08491508491508491,
+   "signature_donors_with_4_phase_tissues": {
+    "share": 0.06135031178596717,
+    "p_perm": 0.0004997501249375312,
+    "null_q95": 0.02111010456697973,
+    "peak_hours_after_arntl": 0.0963034243602652,
+    "amplitude_in_sd": 0.35416337727619196,
+    "n": 285
+   },
+   "signature_longer_half_of_donor_vectors": {
+    "share": 0.13615866018274048,
+    "p_perm": 0.0004997501249375312,
+    "null_q95": 0.030875480193216984,
+    "peak_hours_after_arntl": 1.5416706475614936,
+    "amplitude_in_sd": 0.5127271321100959,
+    "n": 184
+   }
+  }
+ },
+ "corrected_share_fast": {
+  "split_half_agreement": 0.7358916380355712,
+  "signature_4_tissues_observed": 0.12510927281609996,
+  "signature_4_tissues_corrected": 0.1458419846912977,
+  "signature_all_observed_over_same_factor": 0.14764143727036527
+ },
+ "spread_slow_over_fast": {
+  "signature": {
+   "sd_fast": 0.5885809652475544,
+   "sd_slow": 1.4971505392955944,
+   "ratio_before": 2.543661157417654,
+   "ratio_after_fast_harmonic_removed": 2.6677479633052728,
+   "ratio_after_own_harmonic_removed_in_each_class": 2.531622575220102
+  },
+  "CIRBP": {
+   "sd_fast": 0.6030219987250919,
+   "sd_slow": 1.3356483719257262,
+   "ratio_before": 2.214924786740039,
+   "ratio_after_fast_harmonic_removed": 2.304305934465106,
+   "ratio_after_own_harmonic_removed_in_each_class": 2.1873916926188546
+  },
+  "RBM3": {
+   "sd_fast": 0.6621725503496051,
+   "sd_slow": 1.3704640156191672,
+   "ratio_before": 2.069647880896917,
+   "ratio_after_fast_harmonic_removed": 2.0730778103009246,
+   "ratio_after_own_harmonic_removed_in_each_class": 1.9496135305265105
+  },
+  "heat_shock": {
+   "sd_fast": 0.8117658369265741,
+   "sd_slow": 1.2540235900745935,
+   "ratio_before": 1.544809516525666,
+   "ratio_after_fast_harmonic_removed": 1.6259565475472197,
+   "ratio_after_own_harmonic_removed_in_each_class": 1.5795256515994656
+  }
+ },
+ "variants": {
+  "plane_from_all_samples": {
+   "brain_donors_fast": 224,
+   "signature": {
+    "share": 0.12334196146765597,
+    "peak_hours_after_arntl": 1.821787958797664
+   },
+   "CIRBP": {
+    "share": 0.14263653439607304,
+    "peak_hours_after_arntl": 12.86863716206198
+   },
+   "heat_shock": {
+    "share": 0.1226094237264207,
+    "peak_hours_after_arntl": 0.32423516078400033
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 2.657574030243178,
+   "tissue_agreement_fast": 0.4697332074289516
+  },
+  "centred_per_sample": {
+   "brain_donors_fast": 224,
+   "signature": {
+    "share": 0.11512291405553465,
+    "peak_hours_after_arntl": 23.49564587403684
+   },
+   "CIRBP": {
+    "share": 0.1442539653291608,
+    "peak_hours_after_arntl": 11.54373193433194
+   },
+   "heat_shock": {
+    "share": 0.12504518066706571,
+    "peak_hours_after_arntl": 22.505321210447562
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 2.6578844528582573,
+   "tissue_agreement_fast": 0.6567740890577173
+  },
+  "unit_vectors": {
+   "brain_donors_fast": 224,
+   "signature": {
+    "share": 0.12426609834573232,
+    "peak_hours_after_arntl": 23.539427307272838
+   },
+   "CIRBP": {
+    "share": 0.13965890935307612,
+    "peak_hours_after_arntl": 11.557049149629705
+   },
+   "heat_shock": {
+    "share": 0.11841649820643152,
+    "peak_hours_after_arntl": 22.52143412176154
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 2.6648547200546813,
+   "tissue_agreement_fast": 0.6274174595629237
+  },
+  "with_per1": {
+   "brain_donors_fast": 224,
+   "signature": {
+    "share": 0.11824463987980183,
+    "peak_hours_after_arntl": 1.2941489678730975
+   },
+   "CIRBP": {
+    "share": 0.1348644547622171,
+    "peak_hours_after_arntl": 12.829495209534429
+   },
+   "heat_shock": {
+    "share": 0.11790628849603502,
+    "peak_hours_after_arntl": 0.40310315796891577
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 2.677135154509177,
+   "tissue_agreement_fast": 0.5616327290609497
+  },
+  "at_least_3_tissues": {
+   "brain_donors_fast": 215,
+   "signature": {
+    "share": 0.122162662574121,
+    "peak_hours_after_arntl": 23.358817192193122
+   },
+   "CIRBP": {
+    "share": 0.14117732725513987,
+    "peak_hours_after_arntl": 11.407353824276065
+   },
+   "heat_shock": {
+    "share": 0.1254992844180285,
+    "peak_hours_after_arntl": 22.52001570241819
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 2.610594331118675
+  },
+  "only_pituitary": {
+   "brain_donors_fast": 172,
+   "signature": {
+    "share": 0.07436312389640132,
+    "peak_hours_after_arntl": 23.205519330258234
+   },
+   "CIRBP": {
+    "share": 0.11185009265283685,
+    "peak_hours_after_arntl": 11.293594630173871
+   },
+   "heat_shock": {
+    "share": 0.04711763590431006,
+    "peak_hours_after_arntl": 22.588027031792976
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 2.102898283752037
+  },
+  "only_heart_left_ventricle": {
+   "brain_donors_fast": 106,
+   "signature": {
+    "share": 0.10471938946914616,
+    "peak_hours_after_arntl": 21.19035475306736
+   },
+   "CIRBP": {
+    "share": 0.13499896109724763,
+    "peak_hours_after_arntl": 10.57929054613478
+   },
+   "heat_shock": {
+    "share": 0.0560932484778518,
+    "peak_hours_after_arntl": 21.423528873639444
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 2.772256217896206
+  },
+  "only_muscle_skeletal": {
+   "brain_donors_fast": 203,
+   "signature": {
+    "share": 0.0564816198539877,
+    "peak_hours_after_arntl": 0.9632088451646802
+   },
+   "CIRBP": {
+    "share": 0.058853104978642046,
+    "peak_hours_after_arntl": 11.258221593986958
+   },
+   "heat_shock": {
+    "share": 0.07533802984347715,
+    "peak_hours_after_arntl": 20.151252721801203
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 2.501910663722368
+  },
+  "only_thyroid": {
+   "brain_donors_fast": 172,
+   "signature": {
+    "share": 0.12302244859989142,
+    "peak_hours_after_arntl": 0.25418315854617163
+   },
+   "CIRBP": {
+    "share": 0.11228289578192985,
+    "peak_hours_after_arntl": 12.369945451958039
+   },
+   "heat_shock": {
+    "share": 0.08053749963000967,
+    "peak_hours_after_arntl": 22.63634804444033
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 2.8679119535535067
+  },
+  "only_lung": {
+   "brain_donors_fast": 155,
+   "signature": {
+    "share": 0.025498604944926173,
+    "peak_hours_after_arntl": 0.8249629798375828
+   },
+   "CIRBP": {
+    "share": 0.05071890586873984,
+    "peak_hours_after_arntl": 12.416214799680072
+   },
+   "heat_shock": {
+    "share": 0.08624008897441016,
+    "peak_hours_after_arntl": 1.5225440543797004
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 2.9831223489446037
+  },
+  "only_adipose_subcutaneous": {
+   "brain_donors_fast": 172,
+   "signature": {
+    "share": 0.0815918684782817,
+    "peak_hours_after_arntl": 22.634508409430637
+   },
+   "CIRBP": {
+    "share": 0.09556409891641515,
+    "peak_hours_after_arntl": 11.338557191450189
+   },
+   "heat_shock": {
+    "share": 0.1259610875276831,
+    "peak_hours_after_arntl": 22.560157255481585
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 3.191940560376381
+  },
+  "only_nerve_tibial": {
+   "brain_donors_fast": 161,
+   "signature": {
+    "share": 0.12645550730420374,
+    "peak_hours_after_arntl": 23.409810266400722
+   },
+   "CIRBP": {
+    "share": 0.1256125779462639,
+    "peak_hours_after_arntl": 11.18767480452548
+   },
+   "heat_shock": {
+    "share": 0.12667778848972644,
+    "peak_hours_after_arntl": 22.146669182714046
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 2.289487719928943
+  }
+ },
+ "brain_own_clock": {
+  "variance_share_pc1_to_pc3": [
+   0.35338411717689394,
+   0.18067269280604914,
+   0.15371410813054667
+  ],
+  "gene_peak_hours_after_arntl": {
+   "ARNTL": 24.0,
+   "NPAS2": 0.9062011496283456,
+   "NR1D1": 6.013758970648241,
+   "NR1D2": 7.292939205935705,
+   "DBP": 6.236666187024612,
+   "TEF": 4.5804508167278675,
+   "CIART": 6.295143167948941,
+   "PER2": 6.185416830641115,
+   "PER3": 8.825214978339478,
+   "CRY1": 11.92840621595929,
+   "CRY2": 4.714201431515344
+  },
+  "share_of_gene_variance_in_plane": {
+   "ARNTL": 0.6548025585645265,
+   "NPAS2": 0.7918179065459481,
+   "NR1D1": 0.5804245888013839,
+   "NR1D2": 0.3504463111182474,
+   "DBP": 0.5578513857741989,
+   "TEF": 0.5460454715157517,
+   "CIART": 0.7384805064550456,
+   "PER2": 0.32137758310760434,
+   "PER3": 0.6789041965797535,
+   "CRY1": 0.0020280572492932247,
+   "CRY2": 0.5601102263912459
+  },
+  "tissue_agreement_fast": 0.5563946857158377,
+  "agreement_with_phase_from_other_organs": {
+   "fast": 0.15255037237907584,
+   "fast_null_q95": 0.07555884884246551,
+   "fast_p": 0.000999000999000999,
+   "slow": 0.1825628717926946,
+   "n_fast": 210
+  },
+  "axis_against_brain_phase": {
+   "brain_donors_fast": 215,
+   "signature": {
+    "share": 0.11663988318849439,
+    "peak_hours_after_arntl": 20.40296304487154
+   },
+   "CIRBP": {
+    "share": 0.15313467310043327,
+    "peak_hours_after_arntl": 10.308466488364983
+   },
+   "heat_shock": {
+    "share": 0.103755164700428,
+    "peak_hours_after_arntl": 21.966884826276882
+   },
+   "sd_ratio_slow_over_fast_after_harmonic": 2.4187045525353943
+  }
+ },
+ "by_tissue": {
+  "heat_shock_genes_other_organs": [
+   "HSPA1A",
+   "HSPA1B",
+   "HSPB1",
+   "DNAJB1",
+   "HSPH1",
+   "HSP90AA1",
+   "HSPD1",
+   "HSPE1",
+   "BAG3",
+   "DNAJA1",
+   "HSPA8",
+   "CRYAB",
+   "HSPA4",
+   "CHORDC1",
+   "FKBP4",
+   "STIP1",
+   "HSP90AB1",
+   "DNAJB6"
+  ],
+  "median_heat_shock_share": {
+   "brain": 0.10884895277599738,
+   "other": 0.01655917709688426
+  },
+  "median_signature_share": {
+   "brain": 0.0758448211799364,
+   "other": 0.019497966350822238
+  }
+ },
+ "daily_part_after_adjustment_fast": {
+  "cirbp_rbm3_mean": {
+   "share": 0.11102235877033884,
+   "after_removing_signature_without_cirbp": {
+    "share": 0.009955009336937826,
+    "p_perm": 0.3213393303348326,
+    "null_q95": 0.027127307141118988,
+    "r_between_the_two": -0.8026197453898407
+   },
+   "after_removing_heat_shock": {
+    "share": 0.051766819149347554,
+    "p_perm": 0.005997001499250375,
+    "null_q95": 0.028535151438668686,
+    "r_between_the_two": -0.393996464624737
+   }
+  },
+  "signature_without_cirbp": {
+   "share": 0.12569160080339115,
+   "after_removing_cirbp_rbm3_mean": {
+    "share": 0.024624251369989913,
+    "p_perm": 0.06546726636681659,
+    "null_q95": 0.02745381417933858,
+    "r_between_the_two": -0.8026197453898406
+   },
+   "after_removing_heat_shock": {
+    "share": 0.05575509626987707,
+    "p_perm": 0.00399800099950025,
+    "null_q95": 0.02829471664585591,
+    "r_between_the_two": 0.42273146507769016
+   }
+  },
+  "heat_shock": {
+   "share": 0.12090701534380255,
+   "after_removing_cirbp_rbm3_mean": {
+    "share": 0.061651475722811155,
+    "p_perm": 0.0009995002498750624,
+    "null_q95": 0.02641266549072408,
+    "r_between_the_two": -0.39399646462473703
+   },
+   "after_removing_signature_without_cirbp": {
+    "share": 0.05097051081028836,
+    "p_perm": 0.0034982508745627187,
+    "null_q95": 0.02559067852141939,
+    "r_between_the_two": 0.42273146507769016
+   }
+  }
+ },
+ "signature_genes_in_heat_shock_set": []
+}

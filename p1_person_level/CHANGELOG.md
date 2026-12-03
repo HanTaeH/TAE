@@ -152,3 +152,63 @@ Analysis added (in no plan, reported as such):
   other fever genes are in no marker set of this study. Five of the seven genes other than CIRBP and RBM3
   are measured in only one to three of the 20 SEA-AD subclasses. Neither SEA-AD nor the open GTEx files
   hold a record of fever, so the link between the axis and body temperature stays indirect.
+
+## 2026-12-03 (night): time of day in GTEx (addendum of GTEX_CHECK_PLAN.md, written first: commit ba32b1b)
+
+Planned part (`gtex_daytime.py`, T1 and T2 of the addendum, run as planned).
+
+- Estimate of the internal time. In the plane of the first two components of the eleven reference genes
+  (51% and 15% of their variance in the fast deaths; 4,031 samples of 925 donors, seven tissues other than
+  brain) the genes peak in the order known for the mammalian clock: ARNTL 0, NPAS2 1.7, NR1D1 7.6,
+  NR1D2 10.2, DBP 10.4, TEF 11.0, CIART 11.1, PER3 12.0, CRY2 13.7, PER2 14.2, CRY1 19.0 hours after the
+  ARNTL peak, and in every tissue. Only "NR1D1 before PER2" was used to orient the plane; check (a) is
+  passed by all other genes. Check (b): mean cosine between the phase of a tissue and the phase from the
+  other tissues of the donor 0.65 in the fast deaths (donors shuffled within tissue: at most 0.06).
+  Check (c): split-half agreement 0.74. Check (d): the donor vectors do not form a ring (20% within half
+  the root-mean-square length, 22% for a normal cloud); the strength of the rhythm differs between donors,
+  and the phase of a donor near the centre is poorly determined. The third component has the same sign for
+  ten of the eleven genes (a common factor) and is not part of the plane.
+- Phase by death class. Uniform over the cycle in the fast deaths (mean resultant length 0.06, p 0.39), but
+  concentrated in the slow (0.44), intermediate (0.37) and ventilator deaths (0.36), near the ARNTL peak.
+  Either these deaths cluster in time or the clock genes themselves are disturbed there; the phase is not
+  read as a time of day outside the fast deaths.
+- The axis against the internal time in the fast deaths (224 brain donors with a phase). Share of the
+  variance of the signature score in the first harmonic 0.127 (permutation p 0.0001; random signatures:
+  median 0.022, 95th percentile 0.070, one of 1,000 higher). CIRBP 0.139, heat-shock set 0.121, RBM3 0.056.
+  The signature and the heat-shock set peak together (23.5 and 22.6 hours after the ARNTL peak), CIRBP half
+  a cycle away (11.6). With the rough correction for the error of the phase 0.146 (0.125 observed in the
+  donors with four or more tissues); in the half of the donors with the longer vector 0.205.
+- Spread. Standard deviation of the score, slow over fast: 2.54 before and 2.67 after the harmonic of the
+  fast deaths is removed.
+
+Outcome under the reading rules of the addendum:
+
+- "The axis follows the time of day": met.
+- "The time of day is the larger part of the axis in sudden deaths": not met (0.13 to 0.20, far below 0.5).
+- "The wider spread in slow deaths is not the time of day": met.
+
+Added after the first run (reported as such):
+
+- Other ways to estimate the phase (plane from all samples, values centred per sample, unit vectors, PER1
+  added, at least three tissues): share 0.115 to 0.124. One tissue alone: 0.025 (lung) to 0.126 (tibial
+  nerve). Ratio of the standard deviations after removal 2.1 to 3.2 in every variant.
+- Tissue by tissue (fast deaths). The heat-shock set follows the donor phase in every brain tissue (share
+  0.06 to 0.15, median 0.11, peak 21 to 23.5 hours after the ARNTL peak) and hardly in the other organs
+  (median 0.02; skeletal muscle with 0.14 is the exception). With a phase estimated without the brain this
+  reproduces the published statement that the heat-shock rhythm is strongest in brain. The signature:
+  median 0.08 in the brain tissues, 0.02 in the other organs.
+- The clock genes of the brain itself do not form a clean cycle (ARNTL and NPAS2 lie a quarter of a cycle
+  from the other genes instead of half a cycle, CRY1 outside the plane). A phase from them agrees only
+  weakly with the phase from the other organs (mean cosine 0.15; shuffled, 95th percentile 0.08) and is
+  not used.
+- One program or two. In the fast deaths the daily share of the mean of CIRBP and RBM3 (0.111) falls to
+  0.010 after the signature (computed without CIRBP) is removed, and that of the signature (0.126) to 0.025
+  after the mean of CIRBP and RBM3 is removed (the two correlate at -0.80). For the heat-shock set, which
+  is tied less tightly to the other two (r about 0.4), 0.05 to 0.06 of 0.121 is left, about what two equally
+  noisy readouts of one factor with that correlation would leave (0.05). The daily variation runs along
+  the axis; it is not a separate signal in a few genes.
+
+Limits: the internal time is estimated, not recorded, and its error is known only from the agreement
+between tissues; a first harmonic is assumed; the correction for the error of the phase assumes independent
+errors in the two halves. What the larger part of the axis is (the part that does not follow the time of
+day, and that widens in slow deaths) is not shown by this analysis.
