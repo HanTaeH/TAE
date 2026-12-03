@@ -32,6 +32,11 @@
 
 - Section 5.2 is reported as planned: T1 is significant, T2 is not, so the fixed sequence stops at T2 and
   T3 is descriptive.
+- Note on Null 1c (added 2026-12-04, when the manuscript was drafted). The reason given above, that the
+  agreement of Nulls 1a and 1b across cell types is "zero by construction", was too strong. Independent
+  random gene sets still share person-level variation: across cell types Null 1a gives 0.16 to 0.25 and
+  Null 1b 0.21 to 0.28 (medians, `response.json`). What holds is that 1a and 1b are not a reference for
+  the agreement between cell types of one shared direction; Null 1c is.
 - Section 5.4, scale of CPS_Local. CPS_Local entered on its raw 0 to 1 scale while AT8 and 6E10 were
   z-scores within region, so the slopes and reliability corrections of that row were not comparable with
   the other two. It is now z-scored within region. The AT8 and 6E10 rows are unchanged to the last digit;
