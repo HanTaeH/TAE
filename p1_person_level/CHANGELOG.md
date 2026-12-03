@@ -249,3 +249,90 @@ error of the phase assumes independent errors in the two halves; the temperature
 not have followed the clock (illness, unusual hours), and such variation would count here as not daily.
 What the larger part of the axis is (the part that does not follow the time of day, and that widens in
 slow deaths) is not shown by this analysis.
+
+## 2026-12-04: comparison with experiments that changed the temperature (exploratory; plan in `TEMPERATURE_PLAN.md`, written first: commit 775b854)
+
+Scripts `recount_catalog.py` (screen of the 18,918 human and mouse studies of recount3 by their metadata),
+`temperature_design.py` (runs of each contrast, from the metadata), `temperature_signatures.py` (readouts A,
+B and D), `temperature_seaad.py` (readout C), `temperature_markers.py` (description, added after the
+results). Outputs in `results/temperature/`. 24 contrasts from 20 studies; candidate pool 5,105 genes, of
+which 211 are removed in the strict version (axis signature, CIRBP, RBM3, heat-shock set, fever genes).
+The plan was followed without change. The two loadings of the axis (SEA-AD, GTEx) correlate at 0.47 over
+the pool (0.44 without the removed genes), which is why both were required.
+
+Check of the experiments (rule 1). All temperature contrasts pass: CIRBP or RBM3 falls at the warmer
+temperature (percentile of d: T1 RBM3 0.009; T2 CIRBP 0.0001; T3 RBM3 0.018; T4 CIRBP 0.053, RBM3 0.054 and
+heat-shock genes 0.999; T5 CIRBP 0.001 and heat-shock genes 1.000), and the heat-shock genes are at the top
+in H1 to H4 (0.996 to 1.000). Not valid: X2 (sleep deprivation; CIRBP 0.075, RBM3 0.088), C6 and C6b
+(corticosterone in the arcuate nucleus; glucocorticoid markers 0.64 and 0.86) and C3b (tunicamycin after
+135 min; ER-stress markers 0.39). The glucocorticoid class therefore rests on C5 alone.
+
+Result by the rules fixed in advance (delta = mean loading of the up genes minus that of the down genes;
+SEA-AD loading, then GTEx loading; strict version; p against 10,000 matched random signed sets):
+
+- Rule 2, mild range in cell culture: **not met; no consistent direction.** T3 (0.180, p 0.0001; 0.133,
+  p 0.0001) and T4 (0.109, p 0.001; 0.321, p 0.0001) are positive in both loadings; T2 is positive and not
+  significant (0.026, p 0.24; 0.055, p 0.054); T1 is negative (-0.102, two-sided p 0.012; -0.068, p 0.12).
+  In the full version T2 joins the positive contrasts (0.075, p 0.032; 0.107, p 0.002) and T1 stays negative
+  (-0.158; -0.091), so the rule is not met there either.
+- Rule 3, more than other stresses: **not met.** Median delta of T1 to T4 0.067 and 0.094. Median absolute
+  delta of the comparison classes: hypoxia 0.172 and 0.097, ER stress 0.041 and 0.022, glucocorticoid (C5)
+  0.051 and 0.102, inflammation 0.076 and 0.022. Hypoxia is larger in both loadings, glucocorticoid in the
+  GTEx loading, inflammation in the SEA-AD loading. The two hypoxia experiments point in opposite
+  directions in the SEA-AD loading (cortical spheroids -0.171, astroglial cells 0.173, each p 0.0001
+  two-sided), so "hypoxia" has no single direction either.
+- Rule 4, heat shock: **not met.** Only H3 is positive in both loadings (0.193 and 0.215). H1 and H2 are
+  positive in the GTEx loading alone (0.132 and 0.172; SEA-AD 0.002 and 0.016), H4 is small (0.058, p 0.039;
+  0.039, p 0.097). H3 shares its three control samples with C3b (tunicamycin at the same time point, where
+  the drug had not yet moved its markers): the d of H3 and C3b correlate at 0.63 and C3b gives 0.174
+  (p 0.0001) in the SEA-AD loading and 0.072 (p 0.035) in the GTEx loading. In the SEA-AD loading the
+  agreement of H3 can therefore not be put down to heat.
+- Rule 5, described and not counted. T5 (hypothalamus of mice kept at 36 against 25 degrees): 0.242
+  (z 6.2) and 0.435 (z 12.2), the largest delta of the 24 contrasts in both loadings; pituitary and mammary
+  gland of the same mice 0.217 and 0.340, 0.182 and 0.290. X1 (37 against 4 degrees): 0.019 (p 0.49) and
+  0.240 (z 6.3). X2 (not valid): 0.072 (p 0.021) and 0.105 (p 0.001).
+- Rule 6, donor level. GTEx (382 donors; a random signed set correlates with the axis score at up to 0.24
+  to 0.43 at its 95th percentile): beyond the random sets in the expected direction are, of T1 to T4, only
+  T4 (r 0.57 with the axis score, p 0.005; -0.51 with the mean of CIRBP and RBM3, p 0.007; ratio of the
+  standard deviation in slow to fast deaths 1.85, p 0.005; T1 -0.30, T2 0.11, T3 0.23). T5: 0.70 (p 0.002),
+  -0.58 (p 0.001), ratio 1.78 (p 0.005); pituitary 0.60, -0.57, 2.28 (p 0.001); mammary gland 0.62, -0.53,
+  1.92 (p 0.001). Of H1 to H4: H2 (0.32, p 0.029) and H3 (0.45, p 0.043). Of the valid comparison
+  contrasts: C2 (0.53, p 0.008) and C5 (0.37, p 0.047). The axis score itself: ratio 2.40, correlation
+  with the anchor -0.82.
+  SEA-AD (80 donors; random signed sets correlate with R between -0.63 and 0.66 at their 5th and 95th
+  percentile): beyond the random sets are T5 (0.76, p 0.013), its two other tissues (0.76 and 0.70) and C2
+  (0.68, p 0.043); T1 to T4 give -0.50, 0.20, 0.62 (p 0.066) and 0.41. The axis signature as positive
+  control: 0.88. The association with dementia is not interpreted because rule 2 is not met; for the
+  record, the partial correlation of the score with dementia (set A) is 0.24 to 0.27 for T4 and the three
+  tissues of T5 and none exceeds the random sets (95th percentile of the absolute value 0.29; axis
+  signature 0.32, p 0.023).
+- Readout D, agreement between experiments. The d of the four mild-range experiments correlate at -0.05 to
+  0.17 with each other (median 0.05), those of the four heat-shock experiments at -0.22 to 0.14. Only the
+  three tissues of the mice of T5 agree (0.35 to 0.41). Beyond the markers there is no temperature program
+  that these experiments share.
+- Variants. 50 or 200 genes per side and random sets matched also by gene length leave every reading
+  above unchanged (`temperature.json`).
+
+Reading.
+
+1. The comparison does not turn the temperature reading of the axis from an inference into a finding.
+   Signatures of temperature from cell culture do not line up with the axis in one direction, and
+   signatures of other stresses line up as much. Of the eight counted temperature contrasts three are
+   positive in both loadings (T3, T4, H3), and for H3 a contrast without heat does the same.
+2. This is not evidence against temperature either. The experiments do not agree with each other beyond
+   the markers, so the signature of one cell type is a weak instrument for a brain.
+3. The tissues of an animal kept in heat resemble the axis more than any other contrast, at the gene level
+   and in the donors of both cohorts, including the wider spread in slow deaths. In these tissues the
+   heat-shock genes, the glucocorticoid markers (percentile 0.98 in hypothalamus, 0.99 in mammary gland)
+   and the immediate-early genes (0.99) are at the top together and CIRBP is at the bottom
+   (`temperature_marker_percentiles.csv`, looked at after the results). This is the state of a whole
+   animal under heat, not a change of temperature alone, and it is one study (16 animals, three tissues
+   of the same animals).
+4. For the wording of the paper: the axis is shared across the body and its markers are temperature
+   related; it is closest to the state of tissues in an animal under heat; it is not the response of cells
+   to temperature as such, and hypoxia can produce the same agreement in some cells.
+
+Limits beyond those of the plan: the p values against random gene sets are too small where genes are
+correlated (the comparison contrasts reach |z| of 4 to 5 against the same reference, which is the scale to
+judge the temperature contrasts by; only T4 and the tissues of T5 in the GTEx loading, z 8 to 12, lie
+clearly outside it); statements that a contrast is "the largest" are descriptions made after the results.
