@@ -4,11 +4,16 @@ Question: does the manner of death, as far as a GTEx expression signature can re
   of the response across cell types or its association with dementia?
 Method: signature = the 100 genes most increased and the 100 most decreased in slow against fast deaths
   (donor means over the GTEx cortical tissues; gtex_axis.py), among genes measured in at least 15 SEA-AD
-  subclasses; a second signature for ventilator against fast. In SEA-AD the deviation of every gene is
+  subclasses; a second signature for ventilator against fast. A third signature, added after the first run,
+  defines the axis in GTEx alone: the 100 genes that move most against, minus the 100 that move most with,
+  the mean of CIRBP and RBM3 across GTEx donors (cortical tissues). In SEA-AD the deviation of every gene is
   computed as for the response (within-region residual on CPS_Global, age, sex, PMI, genes detected);
   score of a sample = mean of the increased genes minus mean of the decreased genes; donor value = mean over
-  CORE regions, then over subclasses. Reference for the agreement: 300 random signed sets of the same size.
-Inputs: aggregated counts, main response run, gtex/gtex_gene_death_class.csv, systemic_state_donor.csv.
+  CORE regions, then over subclasses. Reference for the agreement and for the dementia associations: 300
+  random signed sets of the same size (100 genes per side) scored in the same way. Variants of the GTEx axis:
+  50 or 200 genes per side, CIRBP or RBM3 alone as anchor, all 13 brain tissues.
+Inputs: aggregated counts, main response run, gtex/gtex_gene_death_class.csv, gtex/gtex_gene_cold_shock.csv,
+  systemic_state_donor.csv.
 Outputs: gtex/gtex_reverse.json, gtex_reverse_donor.csv.
 """
 import os, sys, json
@@ -28,6 +33,13 @@ if __name__ == "__main__":
     for nm, col in (("slow_death", "d_slow_vs_fast"), ("ventilator", "d_ventilator_vs_fast")):
         o = gd[col].sort_values(); sets[nm] = (list(o.index[-NSIDE:]), list(o.index[:NSIDE]))
     o = gd.sea_ad_mean_r.sort_values(); sets["response_signature"] = (list(o.index[-NSIDE:]), list(o.index[:NSIDE]))   # positive control of the method
+    # axis defined in GTEx alone (added after the first run): genes that move against, minus genes that move with, CIRBP and RBM3 across GTEx donors
+    CS = pd.read_csv(f"{out}/gtex_gene_cold_shock.csv").set_index("gene").drop(["CIRBP", "RBM3"], errors="ignore")
+    def cold(col, n): cs = CS[col].dropna().sort_values(); return (list(cs.index[:n]), list(cs.index[-n:]))
+    sets["gtex_cold_shock_axis"] = cold("r_with_cold_shock_anchor", NSIDE)
+    sets["gtex_cold_shock_axis_50_per_side"] = cold("r_with_cold_shock_anchor", 50); sets["gtex_cold_shock_axis_200_per_side"] = cold("r_with_cold_shock_anchor", 200)
+    sets["gtex_cold_shock_axis_cirbp_only"] = cold("r_with_cirbp", NSIDE); sets["gtex_cold_shock_axis_rbm3_only"] = cold("r_with_rbm3", NSIDE)
+    sets["gtex_cold_shock_axis_all_tissues"] = cold("r_with_anchor_all_tissues", NSIDE)
     rand = [rng.choice(universe, 2 * NSIDE, replace=False) for _ in range(NRAND)]
     don = cm.load_donors(); subs = cm.primary_subclasses(); donors = np.array(sorted(don.index))
     R = pd.read_csv(f"{cm.OUT}/{tag}/donor_response.csv", index_col=0)["R"].reindex(donors)
@@ -67,6 +79,17 @@ if __name__ == "__main__":
     res = {"agreement_observed": dict(zip(names, [float(x) for x in agreement(Dc, types)])),
            "random_signed_sets": {"n": NRAND, "donor_share_after_removal_q05_q50_q95_min": [float(x) for x in (*np.quantile(ref, [.05, .5, .95]), ref.min())],
                                   "abs_spearman_with_response_q50_q95_max": [float(x) for x in (*np.quantile(rr, [.5, .95]), rr.max())]}}
+    # dementia: the same partial correlations with a random signed set in place of the signature
+    rdem = {nm: [] for nm in cm.COVSETS}; rmed = {nm: [] for nm in cm.COVSETS}
+    for j in range(NRAND):
+        v = pd.Series(Rnd[:, j], index=donors, name="s")
+        for nm, cv in cm.COVSETS.items():
+            d = pd.concat([v, R.rename("R"), don[["dementia"] + cv]], axis=1).dropna()
+            rdem[nm].append(cm.partial_spearman(d.s.values, d.dementia.values, d[cv].values)); rmed[nm].append(cm.partial_spearman(d.R.values, d.dementia.values, d[cv + ["s"]].values))
+    rdem = {k: np.array(v) for k, v in rdem.items()}; rmed = {k: np.array(v) for k, v in rmed.items()}
+    for nm in cm.COVSETS:
+        res["random_signed_sets"][f"abs_score_dementia_{nm}_q50_q95_max"] = [float(x) for x in (*np.quantile(np.abs(rdem[nm]), [.5, .95]), np.abs(rdem[nm]).max())]
+        res["random_signed_sets"][f"response_dementia_{nm}_plus_score_min_q05_q50"] = [float(x) for x in (rmed[nm].min(), *np.quantile(rmed[nm], [.05, .5]))]
     cons = {}
     for k in sets:
         P = pd.concat(per[k], axis=1); v = P.mean(1)[P.notna().sum(1) >= 0.5 * P.shape[1]].rename(k).reindex(donors); cons[k] = v
@@ -81,10 +104,14 @@ if __name__ == "__main__":
             e[f"score_dementia_{nm}"] = fl(d[k].values, d.dementia.values, d[cv].values)
             e[f"response_dementia_{nm}"] = fl(d.R.values, d.dementia.values, d[cv].values)
             e[f"response_dementia_{nm}_plus_score"] = fl(d.R.values, d.dementia.values, d[cv + [k]].values)
+            e[f"score_dementia_{nm}_plus_response"] = fl(d[k].values, d.dementia.values, d[cv + ["R"]].values)
+            e[f"score_dementia_{nm}_p_within_random"] = cm.emp_p(e[f"score_dementia_{nm}"]["r"], rdem[nm])
+            e[f"response_dementia_{nm}_plus_score_p_lower_within_random"] = float(((rmed[nm] <= e[f"response_dementia_{nm}_plus_score"]["r"]).sum() + 1) / (NRAND + 1))
         d = pd.concat([v, don[DONORVARS]], axis=1); e["score_spearman_with"] = {x: float(d[k].corr(d[x], method="spearman")) for x in DONORVARS}
         res[k] = e
     C = pd.DataFrame(cons); C.join(R.rename("R")).to_csv(f"{out}/gtex_reverse_donor.csv")
     M = pd.read_csv(f"{cm.OUT}/systemic_state/systemic_state_donor.csv", index_col=0).reindex(donors)
     res["spearman_with_sea_ad_markers"] = {k: {m: float(C[k].corr(M[m], method="spearman")) for m in ("CIRBP", "heat_shock", "osmotic", "glucocorticoid", "oxidative_phosphorylation")} for k in sets}
+    res["spearman_between_scores"] = C.corr(method="spearman").round(3).to_dict()
     json.dump(res, open(f"{out}/gtex_reverse.json", "w"), indent=1)
     print(json.dumps(res, indent=1))

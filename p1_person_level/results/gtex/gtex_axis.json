@@ -1077,6 +1077,20 @@
   "share_of_genes_abs_d_above_0.3_ventilator": 0.3580270424681013,
   "spearman_between_slow_and_ventilator_effects": 0.3043466311477195
  },
+ "cold_shock_anchor": {
+  "genes": [
+   "CIRBP",
+   "RBM3"
+  ],
+  "donors": 336,
+  "tissues": [
+   "brain_cortex",
+   "brain_frontal_cortex_ba9",
+   "brain_anterior_cingulate_cortex_ba24"
+  ],
+  "spearman_of_gene_correlations_with_sea_ad_mean_r": -0.4455790600713718,
+  "share_of_genes_abs_r_above_0.3": 0.13197486193106076
+ },
  "donor_components": {
   "n_donors": 299,
   "table": [

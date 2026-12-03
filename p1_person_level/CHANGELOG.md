@@ -83,3 +83,16 @@ Analyses added after these results were seen (not in the plan, reported as such)
   parts.
 - `gtex_markers.py`: the marker sets of `systemic_state.py` (unchanged) against the signature score in
   GTEx; the signature is recomputed without the marker genes.
+- `gtex_axis.py` and `gtex_reverse.py`: an axis defined in GTEx alone and carried to SEA-AD. Genes are
+  ranked by their correlation, across GTEx donors (cortical tissues), with the mean of the two
+  cold-inducible genes CIRBP and RBM3; the 100 genes that move most against them minus the 100 that move
+  most with them form the score (CIRBP and RBM3 themselves left out). This definition (anchor, tissues,
+  100 genes per side) was fixed before its result in SEA-AD was seen. After the first result the variants
+  (50 or 200 genes per side, CIRBP or RBM3 alone, all 13 tissues) and a random reference for the dementia
+  associations (300 random signed sets as covariate in place of the score) were added; all variants agree.
+- Correction of an earlier statement. The first report said that the dementia association of the response
+  is not carried by the person-level axis, because adding four marker values (1 to 11 genes each) to set A
+  lowered it only from 0.38 to 0.32. With the axis measured by the 200 GTEx-defined genes the association
+  falls to 0.23 under set A (p 0.052) and to 0.08 and 0.03 under sets B and C, lower than with 99% of the
+  random signed sets, and the axis score itself goes with dementia (0.31, p 0.011). The statement is
+  withdrawn: a large part of the dementia association is carried by the axis.

@@ -12,7 +12,7 @@ Method: TPM is rescaled to the sum over non-mitochondrial genes (see CHANGELOG.m
   death class is compared (log ratio of standard deviations) against the same random signatures.
 Inputs: arrays written by gtex_prepare.py (P1_GTEX), programs/gene_correlation_with_response.csv.gz.
 Outputs: gtex/gtex_axis.json, gtex_donor_scores.csv, gtex_gene_death_class.csv, gtex_signature.csv,
-  gtex_tissue_score_correlation.csv, gtex_donor_components.csv.
+  gtex_tissue_score_correlation.csv, gtex_donor_components.csv, gtex_gene_cold_shock.csv.
 """
 import os, sys, json
 import numpy as np, pandas as pd
@@ -213,6 +213,16 @@ if __name__ == "__main__":
     conc["spearman_between_slow_and_ventilator_effects"] = float(pd.Series(dd["slow"]).corr(pd.Series(dd["ventilator"]), method="spearman"))
     res["gene_wise_concordance_cortical"] = conc
     pd.DataFrame({"gene": gc, "sea_ad_mean_r": mr, "d_slow_vs_fast": dd["slow"], "d_ventilator_vs_fast": dd["ventilator"], "d_intermediate_vs_fast": dd["intermediate"]}).to_csv(f"{out}/gtex_gene_death_class.csv", index=False)
+    # ---- genes that move with the two cold-inducible genes across donors (added after the first run; used by gtex_reverse.py)
+    def anchor_r(Mx, tissues, cols):
+        Ea, Ta = load(tissues, ["CIRBP", "RBM3"]); a = pd.DataFrame(Ea, index=Ta.donor.values, columns=["CIRBP", "RBM3"]).groupby(level=0).mean().reindex(Mx.index)[cols].mean(1)
+        return cm.zs(Mx.values).T @ ((a.values - a.mean()) / a.std(ddof=1)) / (len(a) - 1)
+    rc = anchor_r(M, CORT, ["CIRBP", "RBM3"]); Mall = pd.DataFrame(E, index=T.donor.values, columns=genes).groupby(level=0).mean()
+    CS = pd.DataFrame({"gene": gc, "sea_ad_mean_r": mr, "r_with_cold_shock_anchor": rc, "r_with_cirbp": anchor_r(M, CORT, ["CIRBP"]), "r_with_rbm3": anchor_r(M, CORT, ["RBM3"])})
+    CS["r_with_anchor_all_tissues"] = pd.Series(anchor_r(Mall, all13, ["CIRBP", "RBM3"]), index=genes).reindex(gc).values
+    CS.to_csv(f"{out}/gtex_gene_cold_shock.csv", index=False)
+    res["cold_shock_anchor"] = {"genes": ["CIRBP", "RBM3"], "donors": int(len(M)), "tissues": CORT, "spearman_of_gene_correlations_with_sea_ad_mean_r": float(pd.Series(rc).corr(pd.Series(mr), method="spearman")),
+                                "share_of_genes_abs_r_above_0.3": float((np.abs(rc) > 0.3).mean())}
     # ---- leading donor-level components of GTEx brain expression (added after the first run)
     Md = pd.DataFrame(E, index=T.donor.values).groupby(level=0).mean(); nt = T.groupby("donor").size().reindex(Md.index); Md = Md[nt >= 4]
     X = Md.values - Md.values.mean(0); U, Sv, Vt = np.linalg.svd(X, full_matrices=False); ve = Sv ** 2 / (Sv ** 2).sum()

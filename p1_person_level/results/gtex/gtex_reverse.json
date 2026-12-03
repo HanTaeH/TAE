@@ -16,6 +16,36 @@
    0.2952062822315987,
    0.6902777777777779,
    0.7706751054852321
+  ],
+  "abs_score_dementia_A_q50_q95_max": [
+   0.11158563472355292,
+   0.2771468750508412,
+   0.3739727960450736
+  ],
+  "response_dementia_A_plus_score_min_q05_q50": [
+   0.22534137111717556,
+   0.2768424394357519,
+   0.3710780634424916
+  ],
+  "abs_score_dementia_B_q50_q95_max": [
+   0.09872358948963397,
+   0.2642334545996134,
+   0.4095792989377258
+  ],
+  "response_dementia_B_plus_score_min_q05_q50": [
+   0.06770197794455568,
+   0.15181258335800002,
+   0.23559919843167065
+  ],
+  "abs_score_dementia_C_q50_q95_max": [
+   0.09948709652713938,
+   0.25938769863739713,
+   0.43842951871379443
+  ],
+  "response_dementia_C_plus_score_min_q05_q50": [
+   0.011393227006385637,
+   0.10060927120164162,
+   0.19413009006994347
   ]
  },
  "slow_death": {
@@ -50,6 +80,13 @@
    "p": 0.001999600079984003,
    "n": 80
   },
+  "score_dementia_A_plus_response": {
+   "r": -0.048106799502088245,
+   "p": 0.6732653469306139,
+   "n": 80
+  },
+  "score_dementia_A_p_within_random": 0.4019933554817276,
+  "response_dementia_A_plus_score_p_lower_within_random": 0.31561461794019935,
   "score_dementia_B": {
    "r": 0.04761523360197699,
    "p": 0.6986602679464107,
@@ -65,6 +102,13 @@
    "p": 0.04779044191161767,
    "n": 79
   },
+  "score_dementia_B_plus_response": {
+   "r": -0.08040505382483082,
+   "p": 0.5154969006198761,
+   "n": 79
+  },
+  "score_dementia_B_p_within_random": 0.7574750830564784,
+  "response_dementia_B_plus_score_p_lower_within_random": 0.7308970099667774,
   "score_dementia_C": {
    "r": 0.044395524904007035,
    "p": 0.73125374925015,
@@ -80,6 +124,13 @@
    "p": 0.1287742451509698,
    "n": 79
   },
+  "score_dementia_C_plus_response": {
+   "r": -0.057507551371384816,
+   "p": 0.6564687062587482,
+   "n": 79
+  },
+  "score_dementia_C_p_within_random": 0.7242524916943521,
+  "response_dementia_C_plus_score_p_lower_within_random": 0.654485049833887,
   "score_spearman_with": {
    "ph": 0.24104303404126412,
    "RIN": 0.14671810954663794,
@@ -127,6 +178,13 @@
    "p": 0.003999200159968006,
    "n": 80
   },
+  "score_dementia_A_plus_response": {
+   "r": 0.06479480344453142,
+   "p": 0.5864827034593081,
+   "n": 80
+  },
+  "score_dementia_A_p_within_random": 0.2159468438538206,
+  "response_dementia_A_plus_score_p_lower_within_random": 0.2059800664451827,
   "score_dementia_B": {
    "r": -0.11185569070982591,
    "p": 0.384123175364927,
@@ -142,6 +200,13 @@
    "p": 0.08398320335932813,
    "n": 79
   },
+  "score_dementia_B_plus_response": {
+   "r": 0.04312631816414979,
+   "p": 0.7260547890421916,
+   "n": 79
+  },
+  "score_dementia_B_p_within_random": 0.4584717607973422,
+  "response_dementia_B_plus_score_p_lower_within_random": 0.31893687707641194,
   "score_dementia_C": {
    "r": -0.0971711668219169,
    "p": 0.46250749850029993,
@@ -157,6 +222,13 @@
    "p": 0.18156368726254749,
    "n": 79
   },
+  "score_dementia_C_plus_response": {
+   "r": 0.03386754227037179,
+   "p": 0.7996400719856028,
+   "n": 79
+  },
+  "score_dementia_C_p_within_random": 0.5116279069767442,
+  "response_dementia_C_plus_score_p_lower_within_random": 0.3089700996677741,
   "score_spearman_with": {
    "ph": -0.030389734581708766,
    "RIN": 0.14448022548218858,
@@ -204,6 +276,13 @@
    "p": 0.0625874825034993,
    "n": 80
   },
+  "score_dementia_A_plus_response": {
+   "r": -0.03389866139016455,
+   "p": 0.7660467906418716,
+   "n": 80
+  },
+  "score_dementia_A_p_within_random": 0.009966777408637873,
+  "response_dementia_A_plus_score_p_lower_within_random": 0.0033222591362126247,
   "score_dementia_B": {
    "r": 0.2302365575683725,
    "p": 0.0637872425514897,
@@ -219,6 +298,13 @@
    "p": 0.5134973005398921,
    "n": 79
   },
+  "score_dementia_B_plus_response": {
+   "r": 0.04270628225229308,
+   "p": 0.737252549490102,
+   "n": 79
+  },
+  "score_dementia_B_p_within_random": 0.09966777408637874,
+  "response_dementia_B_plus_score_p_lower_within_random": 0.013289036544850499,
   "score_dementia_C": {
    "r": 0.19671898045910033,
    "p": 0.13277344531093782,
@@ -234,6 +320,13 @@
    "p": 0.6838632273545291,
    "n": 79
   },
+  "score_dementia_C_plus_response": {
+   "r": 0.051402860745689505,
+   "p": 0.6940611877624475,
+   "n": 79
+  },
+  "score_dementia_C_p_within_random": 0.16943521594684385,
+  "response_dementia_C_plus_score_p_lower_within_random": 0.029900332225913623,
   "score_spearman_with": {
    "ph": 0.07579885225322265,
    "RIN": -0.17218543272351655,
@@ -247,6 +340,594 @@
    "braak": 0.10566519786321237,
    "q_neun": -0.2030576085856029,
    "mmse": -0.15404657708071703
+  }
+ },
+ "gtex_cold_shock_axis": {
+  "n_subclasses": 20,
+  "genes_per_side_used_median": 98.0,
+  "icc_core_median": 0.91778480408416,
+  "spearman_with_response_other_subclasses_mean": 0.7566282633466819,
+  "spearman_with_response_other_subclasses_range": [
+   0.6791553748870822,
+   0.8093061415846228
+  ],
+  "spearman_consensus_with_R": 0.8102906704172527,
+  "abs_spearman_with_R_p_within_random": 0.0033222591362126247,
+  "agreement_after_removal": {
+   "same_subclass_other_region": 0.6511540080971595,
+   "other_subclass_same_region": 0.6173833623601412,
+   "other_subclass_other_region": 0.4769094317752289
+  },
+  "donor_share_after_removal_p_lower": 0.0033222591362126247,
+  "score_dementia_A": {
+   "r": 0.3084090332656471,
+   "p": 0.010797840431913617,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_score": {
+   "r": 0.22740073069328548,
+   "p": 0.051789642071585686,
+   "n": 80
+  },
+  "score_dementia_A_plus_response": {
+   "r": 0.007628370735319381,
+   "p": 0.944011197760448,
+   "n": 80
+  },
+  "score_dementia_A_p_within_random": 0.009966777408637873,
+  "response_dementia_A_plus_score_p_lower_within_random": 0.006644518272425249,
+  "score_dementia_B": {
+   "r": 0.2434463920790328,
+   "p": 0.05018996200759848,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_score": {
+   "r": 0.0756490814597054,
+   "p": 0.5422915416916617,
+   "n": 79
+  },
+  "score_dementia_B_plus_response": {
+   "r": 0.08558882804181883,
+   "p": 0.49190161967606477,
+   "n": 79
+  },
+  "score_dementia_B_p_within_random": 0.07641196013289037,
+  "response_dementia_B_plus_score_p_lower_within_random": 0.006644518272425249,
+  "score_dementia_C": {
+   "r": 0.2210246234166017,
+   "p": 0.09018196360727855,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_score": {
+   "r": 0.03394706894398661,
+   "p": 0.7930413917216557,
+   "n": 79
+  },
+  "score_dementia_C_plus_response": {
+   "r": 0.10629727318900918,
+   "p": 0.4179164167166567,
+   "n": 79
+  },
+  "score_dementia_C_p_within_random": 0.11295681063122924,
+  "response_dementia_C_plus_score_p_lower_within_random": 0.009966777408637873,
+  "score_spearman_with": {
+   "ph": 0.12725701356090546,
+   "RIN": -0.14635356734609417,
+   "PMI": -0.0041723421592004635,
+   "age": 0.10569376839009323,
+   "female": -0.0025132753090777887,
+   "brain_wt": -0.0996557444407633,
+   "severe": 0.0021831099065557666,
+   "dementia": 0.26414664781006475,
+   "cps_global": 0.053376531335425734,
+   "braak": 0.10234854376529262,
+   "q_neun": -0.16223549660828185,
+   "mmse": -0.13974813619812948
+  }
+ },
+ "gtex_cold_shock_axis_50_per_side": {
+  "n_subclasses": 20,
+  "genes_per_side_used_median": 49.0,
+  "icc_core_median": 0.9094541922086403,
+  "spearman_with_response_other_subclasses_mean": 0.7277233142647198,
+  "spearman_with_response_other_subclasses_range": [
+   0.646093044263776,
+   0.797934595524957
+  ],
+  "spearman_consensus_with_R": 0.7804969526488513,
+  "abs_spearman_with_R_p_within_random": 0.0033222591362126247,
+  "agreement_after_removal": {
+   "same_subclass_other_region": 0.6601885899897618,
+   "other_subclass_same_region": 0.6305993518435876,
+   "other_subclass_other_region": 0.4919642296811503
+  },
+  "donor_share_after_removal_p_lower": 0.006644518272425249,
+  "score_dementia_A": {
+   "r": 0.2940414165351062,
+   "p": 0.013397320535892822,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_score": {
+   "r": 0.24626259418525387,
+   "p": 0.032993401319736056,
+   "n": 80
+  },
+  "score_dementia_A_plus_response": {
+   "r": 0.002013983604000343,
+   "p": 0.9872025594881024,
+   "n": 80
+  },
+  "score_dementia_A_p_within_random": 0.023255813953488372,
+  "response_dementia_A_plus_score_p_lower_within_random": 0.013289036544850499,
+  "score_dementia_B": {
+   "r": 0.22482286159121415,
+   "p": 0.0691861627674465,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_score": {
+   "r": 0.10657816384525826,
+   "p": 0.40071985602879423,
+   "n": 79
+  },
+  "score_dementia_B_plus_response": {
+   "r": 0.06166294495942509,
+   "p": 0.6252749450109978,
+   "n": 79
+  },
+  "score_dementia_B_p_within_random": 0.10299003322259136,
+  "response_dementia_B_plus_score_p_lower_within_random": 0.029900332225913623,
+  "score_dementia_C": {
+   "r": 0.2053553052790664,
+   "p": 0.11477704459108179,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_score": {
+   "r": 0.06156513329973146,
+   "p": 0.6422715456908619,
+   "n": 79
+  },
+  "score_dementia_C_plus_response": {
+   "r": 0.08356826317590574,
+   "p": 0.5266946610677864,
+   "n": 79
+  },
+  "score_dementia_C_p_within_random": 0.1461794019933555,
+  "response_dementia_C_plus_score_p_lower_within_random": 0.03986710963455149,
+  "score_spearman_with": {
+   "ph": 0.14529059586873333,
+   "RIN": -0.14516880519432684,
+   "PMI": -0.0014177861706020994,
+   "age": 0.10238925429254164,
+   "female": -0.014576996792651177,
+   "brain_wt": -0.07677533128848694,
+   "severe": -0.035657461807077524,
+   "dementia": 0.25039923863035884,
+   "cps_global": 0.049610205527994326,
+   "braak": 0.09037882416831303,
+   "q_neun": -0.12605042016806722,
+   "mmse": -0.1296038925431579
+  }
+ },
+ "gtex_cold_shock_axis_200_per_side": {
+  "n_subclasses": 20,
+  "genes_per_side_used_median": 195.0,
+  "icc_core_median": 0.9135813207710295,
+  "spearman_with_response_other_subclasses_mean": 0.7746112359833044,
+  "spearman_with_response_other_subclasses_range": [
+   0.7015356820234868,
+   0.8205813408345056
+  ],
+  "spearman_consensus_with_R": 0.8300515705578997,
+  "abs_spearman_with_R_p_within_random": 0.0033222591362126247,
+  "agreement_after_removal": {
+   "same_subclass_other_region": 0.6336095978372831,
+   "other_subclass_same_region": 0.5977482396953099,
+   "other_subclass_other_region": 0.4517139154508115
+  },
+  "donor_share_after_removal_p_lower": 0.0033222591362126247,
+  "score_dementia_A": {
+   "r": 0.322200826367606,
+   "p": 0.006998600279944011,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_score": {
+   "r": 0.20695942181133745,
+   "p": 0.07638472305538892,
+   "n": 80
+  },
+  "score_dementia_A_plus_response": {
+   "r": 0.019913429819004527,
+   "p": 0.8652269546090782,
+   "n": 80
+  },
+  "score_dementia_A_p_within_random": 0.009966777408637873,
+  "response_dementia_A_plus_score_p_lower_within_random": 0.0033222591362126247,
+  "score_dementia_B": {
+   "r": 0.2528728593519618,
+   "p": 0.041791641671665665,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_score": {
+   "r": 0.056694702994321076,
+   "p": 0.6522695460907818,
+   "n": 79
+  },
+  "score_dementia_B_plus_response": {
+   "r": 0.09884485379537979,
+   "p": 0.4259148170365927,
+   "n": 79
+  },
+  "score_dementia_B_p_within_random": 0.07641196013289037,
+  "response_dementia_B_plus_score_p_lower_within_random": 0.0033222591362126247,
+  "score_dementia_C": {
+   "r": 0.23070229809159987,
+   "p": 0.07538492301539693,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_score": {
+   "r": 0.013460156022448733,
+   "p": 0.9138172365526894,
+   "n": 79
+  },
+  "score_dementia_C_plus_response": {
+   "r": 0.12200997318225089,
+   "p": 0.34573085382923413,
+   "n": 79
+  },
+  "score_dementia_C_p_within_random": 0.09634551495016612,
+  "response_dementia_C_plus_score_p_lower_within_random": 0.006644518272425249,
+  "score_spearman_with": {
+   "ph": 0.09974728439641707,
+   "RIN": -0.163942728522332,
+   "PMI": 0.0024709987544779444,
+   "age": 0.10798462785649403,
+   "female": -0.012566376545388946,
+   "brain_wt": -0.0985117237831495,
+   "severe": 0.0327466485983365,
+   "dementia": 0.28083993038542204,
+   "cps_global": 0.057568087475954245,
+   "braak": 0.10443208287808838,
+   "q_neun": -0.1804394046775337,
+   "mmse": -0.16227259368724276
+  }
+ },
+ "gtex_cold_shock_axis_cirbp_only": {
+  "n_subclasses": 20,
+  "genes_per_side_used_median": 98.0,
+  "icc_core_median": 0.87462481796313,
+  "spearman_with_response_other_subclasses_mean": 0.6910197733292824,
+  "spearman_with_response_other_subclasses_range": [
+   0.5766034327009937,
+   0.7622377622377621
+  ],
+  "spearman_consensus_with_R": 0.7602906704172527,
+  "abs_spearman_with_R_p_within_random": 0.009966777408637873,
+  "agreement_after_removal": {
+   "same_subclass_other_region": 0.6784482263501553,
+   "other_subclass_same_region": 0.6449908906856139,
+   "other_subclass_other_region": 0.5144765875398024
+  },
+  "donor_share_after_removal_p_lower": 0.013289036544850499,
+  "score_dementia_A": {
+   "r": 0.3098304133428335,
+   "p": 0.010197960407918417,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_score": {
+   "r": 0.22869666962765106,
+   "p": 0.04879024195160968,
+   "n": 80
+  },
+  "score_dementia_A_plus_response": {
+   "r": 0.04064385407045056,
+   "p": 0.7316536692661467,
+   "n": 80
+  },
+  "score_dementia_A_p_within_random": 0.009966777408637873,
+  "response_dementia_A_plus_score_p_lower_within_random": 0.006644518272425249,
+  "score_dementia_B": {
+   "r": 0.25001434287598145,
+   "p": 0.04299140171965607,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_score": {
+   "r": 0.0789612068672357,
+   "p": 0.5282943411317736,
+   "n": 79
+  },
+  "score_dementia_B_plus_response": {
+   "r": 0.1060892160375576,
+   "p": 0.39912017596480703,
+   "n": 79
+  },
+  "score_dementia_B_p_within_random": 0.07641196013289037,
+  "response_dementia_B_plus_score_p_lower_within_random": 0.006644518272425249,
+  "score_dementia_C": {
+   "r": 0.23708033478255391,
+   "p": 0.06778644271145771,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_score": {
+   "r": 0.0283022578729222,
+   "p": 0.8270345930813837,
+   "n": 79
+  },
+  "score_dementia_C_plus_response": {
+   "r": 0.13638027450698248,
+   "p": 0.29374125174965005,
+   "n": 79
+  },
+  "score_dementia_C_p_within_random": 0.08970099667774087,
+  "response_dementia_C_plus_score_p_lower_within_random": 0.009966777408637873,
+  "score_spearman_with": {
+   "ph": 0.17079774062124772,
+   "RIN": -0.1381918725228082,
+   "PMI": -0.02181365293912087,
+   "age": 0.09578022609743847,
+   "female": 0.013571686669020063,
+   "brain_wt": -0.10129305840945833,
+   "severe": -0.05021152785078263,
+   "dementia": 0.25138119642890927,
+   "cps_global": 0.03790624683608383,
+   "braak": 0.07395500820265277,
+   "q_neun": -0.11898349701326313,
+   "mmse": -0.1069617524130357
+  }
+ },
+ "gtex_cold_shock_axis_rbm3_only": {
+  "n_subclasses": 20,
+  "genes_per_side_used_median": 98.0,
+  "icc_core_median": 0.8553448051769778,
+  "spearman_with_response_other_subclasses_mean": 0.7599517031866367,
+  "spearman_with_response_other_subclasses_range": [
+   0.6730788701022579,
+   0.8201275690999291
+  ],
+  "spearman_consensus_with_R": 0.8244960150023442,
+  "abs_spearman_with_R_p_within_random": 0.0033222591362126247,
+  "agreement_after_removal": {
+   "same_subclass_other_region": 0.6407516717441497,
+   "other_subclass_same_region": 0.60829568722381,
+   "other_subclass_other_region": 0.4663517176486051
+  },
+  "donor_share_after_removal_p_lower": 0.0033222591362126247,
+  "score_dementia_A": {
+   "r": 0.30200001901845036,
+   "p": 0.011597680463907219,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_score": {
+   "r": 0.23653392997123968,
+   "p": 0.03959208158368326,
+   "n": 80
+  },
+  "score_dementia_A_plus_response": {
+   "r": -0.014913997345840287,
+   "p": 0.8998200359928015,
+   "n": 80
+  },
+  "score_dementia_A_p_within_random": 0.019933554817275746,
+  "response_dementia_A_plus_score_p_lower_within_random": 0.009966777408637873,
+  "score_dementia_B": {
+   "r": 0.21204455258000487,
+   "p": 0.08858228354329134,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_score": {
+   "r": 0.11893823543433618,
+   "p": 0.3453309338132374,
+   "n": 79
+  },
+  "score_dementia_B_plus_response": {
+   "r": 0.02775390667972709,
+   "p": 0.8298340331933614,
+   "n": 79
+  },
+  "score_dementia_B_p_within_random": 0.11960132890365449,
+  "response_dementia_B_plus_score_p_lower_within_random": 0.03986710963455149,
+  "score_dementia_C": {
+   "r": 0.1861508133452836,
+   "p": 0.15576884623075385,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_score": {
+   "r": 0.07998866932470947,
+   "p": 0.5380923815236952,
+   "n": 79
+  },
+  "score_dementia_C_plus_response": {
+   "r": 0.042529253357749854,
+   "p": 0.7394521095780844,
+   "n": 79
+  },
+  "score_dementia_C_p_within_random": 0.1893687707641196,
+  "response_dementia_C_plus_score_p_lower_within_random": 0.04318936877076412,
+  "score_spearman_with": {
+   "ph": 0.0497859000976839,
+   "RIN": -0.19690341915483295,
+   "PMI": 0.012041055406042113,
+   "age": 0.10965715799789283,
+   "female": 0.0005026550618155578,
+   "brain_wt": -0.12040555031326348,
+   "severe": 0.13025889109116073,
+   "dementia": 0.2837858037810733,
+   "cps_global": 0.07680469778272755,
+   "braak": 0.1190806384772339,
+   "q_neun": -0.20903108231244305,
+   "mmse": -0.22174940045316666
+  }
+ },
+ "gtex_cold_shock_axis_all_tissues": {
+  "n_subclasses": 20,
+  "genes_per_side_used_median": 98.0,
+  "icc_core_median": 0.9148159403989171,
+  "spearman_with_response_other_subclasses_mean": 0.7392794003461134,
+  "spearman_with_response_other_subclasses_range": [
+   0.67016711833785,
+   0.7872430900070871
+  ],
+  "spearman_consensus_with_R": 0.7880450070323488,
+  "abs_spearman_with_R_p_within_random": 0.0033222591362126247,
+  "agreement_after_removal": {
+   "same_subclass_other_region": 0.666263515359808,
+   "other_subclass_same_region": 0.6336875588382548,
+   "other_subclass_other_region": 0.4993621945224771
+  },
+  "donor_share_after_removal_p_lower": 0.006644518272425249,
+  "score_dementia_A": {
+   "r": 0.3098289064459296,
+   "p": 0.010197960407918417,
+   "n": 80
+  },
+  "response_dementia_A": {
+   "r": 0.37664137857622004,
+   "p": 0.0009998000399920016,
+   "n": 80
+  },
+  "response_dementia_A_plus_score": {
+   "r": 0.2265272259268425,
+   "p": 0.05338932213557288,
+   "n": 80
+  },
+  "score_dementia_A_plus_response": {
+   "r": 0.024708825688766006,
+   "p": 0.8240351929614077,
+   "n": 80
+  },
+  "score_dementia_A_p_within_random": 0.009966777408637873,
+  "response_dementia_A_plus_score_p_lower_within_random": 0.006644518272425249,
+  "score_dementia_B": {
+   "r": 0.24432300023195094,
+   "p": 0.05098980203959208,
+   "n": 79
+  },
+  "response_dementia_B": {
+   "r": 0.24030676153088135,
+   "p": 0.05638872225554889,
+   "n": 79
+  },
+  "response_dementia_B_plus_score": {
+   "r": 0.08155479157141383,
+   "p": 0.5116976604679064,
+   "n": 79
+  },
+  "score_dementia_B_plus_response": {
+   "r": 0.09329051902959287,
+   "p": 0.4539092181563687,
+   "n": 79
+  },
+  "score_dementia_B_p_within_random": 0.07641196013289037,
+  "response_dementia_B_plus_score_p_lower_within_random": 0.006644518272425249,
+  "score_dementia_C": {
+   "r": 0.2254247528910899,
+   "p": 0.08338332333533294,
+   "n": 79
+  },
+  "response_dementia_C": {
+   "r": 0.19771335040059895,
+   "p": 0.133373325334933,
+   "n": 79
+  },
+  "response_dementia_C_plus_score": {
+   "r": 0.036403804608101845,
+   "p": 0.7768446310737852,
+   "n": 79
+  },
+  "score_dementia_C_plus_response": {
+   "r": 0.11624039179174654,
+   "p": 0.3683263347330534,
+   "n": 79
+  },
+  "score_dementia_C_p_within_random": 0.09634551495016612,
+  "response_dementia_C_plus_score_p_lower_within_random": 0.009966777408637873,
+  "score_spearman_with": {
+   "ph": 0.1146324736854198,
+   "RIN": -0.15604431417721656,
+   "PMI": 0.0011949912009360552,
+   "age": 0.10796435476387102,
+   "female": 0.008545136050864483,
+   "brain_wt": -0.10700266609516397,
+   "severe": 0.024014208972113434,
+   "dementia": 0.27789405698977077,
+   "cps_global": 0.06613344132833857,
+   "braak": 0.10786567029356298,
+   "q_neun": -0.16233674192568592,
+   "mmse": -0.1619430822924177
   }
  },
  "spearman_with_sea_ad_markers": {
@@ -270,6 +951,149 @@
    "osmotic": 0.7112078566366306,
    "glucocorticoid": 0.35628227194492257,
    "oxidative_phosphorylation": -0.6001822415713273
+  },
+  "gtex_cold_shock_axis": {
+   "CIRBP": -0.8777969018932875,
+   "heat_shock": 0.7109648678748607,
+   "osmotic": 0.7298572441024603,
+   "glucocorticoid": 0.32056292396476666,
+   "oxidative_phosphorylation": -0.48834666396679155
+  },
+  "gtex_cold_shock_axis_50_per_side": {
+   "CIRBP": -0.8474840538625088,
+   "heat_shock": 0.7215146299483649,
+   "osmotic": 0.7185582666801661,
+   "glucocorticoid": 0.2870304748405386,
+   "oxidative_phosphorylation": -0.4772096790523439
+  },
+  "gtex_cold_shock_axis_200_per_side": {
+   "CIRBP": -0.8712362053255037,
+   "heat_shock": 0.6858357800951707,
+   "osmotic": 0.7473929330768453,
+   "glucocorticoid": 0.35480409031082316,
+   "oxidative_phosphorylation": -0.49519084742330666
+  },
+  "gtex_cold_shock_axis_cirbp_only": {
+   "CIRBP": -0.861293915156424,
+   "heat_shock": 0.7759238635213123,
+   "osmotic": 0.7488306165839831,
+   "glucocorticoid": 0.2909992912827782,
+   "oxidative_phosphorylation": -0.38511693834160166
+  },
+  "gtex_cold_shock_axis_rbm3_only": {
+   "CIRBP": -0.8164827376733826,
+   "heat_shock": 0.5843069758023692,
+   "osmotic": 0.6838513718740508,
+   "glucocorticoid": 0.38568391211906455,
+   "oxidative_phosphorylation": -0.5877493165941076
+  },
+  "gtex_cold_shock_axis_all_tissues": {
+   "CIRBP": -0.8515541156221524,
+   "heat_shock": 0.7387263339070568,
+   "osmotic": 0.7445580641895313,
+   "glucocorticoid": 0.3304849650703655,
+   "oxidative_phosphorylation": -0.4608281866963653
+  }
+ },
+ "spearman_between_scores": {
+  "slow_death": {
+   "slow_death": 1.0,
+   "ventilator": -0.32,
+   "response_signature": 0.476,
+   "gtex_cold_shock_axis": 0.463,
+   "gtex_cold_shock_axis_50_per_side": 0.453,
+   "gtex_cold_shock_axis_200_per_side": 0.432,
+   "gtex_cold_shock_axis_cirbp_only": 0.5,
+   "gtex_cold_shock_axis_rbm3_only": 0.338,
+   "gtex_cold_shock_axis_all_tissues": 0.444
+  },
+  "ventilator": {
+   "slow_death": -0.32,
+   "ventilator": 1.0,
+   "response_signature": -0.712,
+   "gtex_cold_shock_axis": -0.632,
+   "gtex_cold_shock_axis_50_per_side": -0.663,
+   "gtex_cold_shock_axis_200_per_side": -0.625,
+   "gtex_cold_shock_axis_cirbp_only": -0.587,
+   "gtex_cold_shock_axis_rbm3_only": -0.624,
+   "gtex_cold_shock_axis_all_tissues": -0.601
+  },
+  "response_signature": {
+   "slow_death": 0.476,
+   "ventilator": -0.712,
+   "response_signature": 1.0,
+   "gtex_cold_shock_axis": 0.97,
+   "gtex_cold_shock_axis_50_per_side": 0.961,
+   "gtex_cold_shock_axis_200_per_side": 0.973,
+   "gtex_cold_shock_axis_cirbp_only": 0.931,
+   "gtex_cold_shock_axis_rbm3_only": 0.954,
+   "gtex_cold_shock_axis_all_tissues": 0.957
+  },
+  "gtex_cold_shock_axis": {
+   "slow_death": 0.463,
+   "ventilator": -0.632,
+   "response_signature": 0.97,
+   "gtex_cold_shock_axis": 1.0,
+   "gtex_cold_shock_axis_50_per_side": 0.992,
+   "gtex_cold_shock_axis_200_per_side": 0.994,
+   "gtex_cold_shock_axis_cirbp_only": 0.98,
+   "gtex_cold_shock_axis_rbm3_only": 0.942,
+   "gtex_cold_shock_axis_all_tissues": 0.993
+  },
+  "gtex_cold_shock_axis_50_per_side": {
+   "slow_death": 0.453,
+   "ventilator": -0.663,
+   "response_signature": 0.961,
+   "gtex_cold_shock_axis": 0.992,
+   "gtex_cold_shock_axis_50_per_side": 1.0,
+   "gtex_cold_shock_axis_200_per_side": 0.983,
+   "gtex_cold_shock_axis_cirbp_only": 0.977,
+   "gtex_cold_shock_axis_rbm3_only": 0.93,
+   "gtex_cold_shock_axis_all_tissues": 0.988
+  },
+  "gtex_cold_shock_axis_200_per_side": {
+   "slow_death": 0.432,
+   "ventilator": -0.625,
+   "response_signature": 0.973,
+   "gtex_cold_shock_axis": 0.994,
+   "gtex_cold_shock_axis_50_per_side": 0.983,
+   "gtex_cold_shock_axis_200_per_side": 1.0,
+   "gtex_cold_shock_axis_cirbp_only": 0.97,
+   "gtex_cold_shock_axis_rbm3_only": 0.956,
+   "gtex_cold_shock_axis_all_tissues": 0.99
+  },
+  "gtex_cold_shock_axis_cirbp_only": {
+   "slow_death": 0.5,
+   "ventilator": -0.587,
+   "response_signature": 0.931,
+   "gtex_cold_shock_axis": 0.98,
+   "gtex_cold_shock_axis_50_per_side": 0.977,
+   "gtex_cold_shock_axis_200_per_side": 0.97,
+   "gtex_cold_shock_axis_cirbp_only": 1.0,
+   "gtex_cold_shock_axis_rbm3_only": 0.879,
+   "gtex_cold_shock_axis_all_tissues": 0.977
+  },
+  "gtex_cold_shock_axis_rbm3_only": {
+   "slow_death": 0.338,
+   "ventilator": -0.624,
+   "response_signature": 0.954,
+   "gtex_cold_shock_axis": 0.942,
+   "gtex_cold_shock_axis_50_per_side": 0.93,
+   "gtex_cold_shock_axis_200_per_side": 0.956,
+   "gtex_cold_shock_axis_cirbp_only": 0.879,
+   "gtex_cold_shock_axis_rbm3_only": 1.0,
+   "gtex_cold_shock_axis_all_tissues": 0.946
+  },
+  "gtex_cold_shock_axis_all_tissues": {
+   "slow_death": 0.444,
+   "ventilator": -0.601,
+   "response_signature": 0.957,
+   "gtex_cold_shock_axis": 0.993,
+   "gtex_cold_shock_axis_50_per_side": 0.988,
+   "gtex_cold_shock_axis_200_per_side": 0.99,
+   "gtex_cold_shock_axis_cirbp_only": 0.977,
+   "gtex_cold_shock_axis_rbm3_only": 0.946,
+   "gtex_cold_shock_axis_all_tissues": 1.0
   }
  }
 }
