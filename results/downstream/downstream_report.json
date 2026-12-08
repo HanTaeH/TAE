@@ -1,0 +1,186 @@
+{
+  "plan": "manuscript/downstream_plan_2026-12-08.md",
+  "sets": {
+    "A": {
+      "pooled_median_S": 0.556,
+      "cohort_median_S": {
+        "GSE33000_PFC": 0.548,
+        "GSE132903_MTG": 0.842,
+        "GSE118553_Temporal_Cortex": 0.801,
+        "GSE125583_FG": 0.382
+      },
+      "cohorts_ge_0.5": 3,
+      "n_genes_by_cohort": {
+        "GSE33000_PFC": 17,
+        "GSE132903_MTG": 19,
+        "GSE118553_Temporal_Cortex": 19,
+        "GSE125583_FG": 21
+      },
+      "n_assoc_by_cohort": {
+        "GSE33000_PFC": 14,
+        "GSE132903_MTG": 18,
+        "GSE118553_Temporal_Cortex": 18,
+        "GSE125583_FG": 18
+      }
+    },
+    "B": {
+      "pooled_median_S": 0.23,
+      "cohort_median_S": {
+        "GSE33000_PFC": 0.068,
+        "GSE132903_MTG": 0.934,
+        "GSE118553_Temporal_Cortex": 0.854,
+        "GSE125583_FG": 0.0
+      },
+      "cohorts_ge_0.5": 2,
+      "n_genes_by_cohort": {
+        "GSE33000_PFC": 8,
+        "GSE132903_MTG": 8,
+        "GSE118553_Temporal_Cortex": 8,
+        "GSE125583_FG": 8
+      },
+      "n_assoc_by_cohort": {
+        "GSE33000_PFC": 8,
+        "GSE132903_MTG": 8,
+        "GSE118553_Temporal_Cortex": 8,
+        "GSE125583_FG": 8
+      }
+    },
+    "C1": {
+      "pooled_median_S": 0.735,
+      "cohort_median_S": {
+        "GSE33000_PFC": 0.69,
+        "GSE132903_MTG": 0.837,
+        "GSE118553_Temporal_Cortex": 0.793,
+        "GSE125583_FG": 0.738
+      },
+      "cohorts_ge_0.5": 4,
+      "n_genes_by_cohort": {
+        "GSE33000_PFC": 58,
+        "GSE132903_MTG": 56,
+        "GSE118553_Temporal_Cortex": 62,
+        "GSE125583_FG": 56
+      },
+      "n_assoc_by_cohort": {
+        "GSE33000_PFC": 50,
+        "GSE132903_MTG": 47,
+        "GSE118553_Temporal_Cortex": 41,
+        "GSE125583_FG": 45
+      }
+    },
+    "C2": {
+      "pooled_median_S": 0.593,
+      "cohort_median_S": {
+        "GSE33000_PFC": 0.495,
+        "GSE132903_MTG": 0.829,
+        "GSE118553_Temporal_Cortex": 0.413,
+        "GSE125583_FG": 0.669
+      },
+      "cohorts_ge_0.5": 2,
+      "n_genes_by_cohort": {
+        "GSE33000_PFC": 8,
+        "GSE132903_MTG": 7,
+        "GSE118553_Temporal_Cortex": 8,
+        "GSE125583_FG": 8
+      },
+      "n_assoc_by_cohort": {
+        "GSE33000_PFC": 8,
+        "GSE132903_MTG": 7,
+        "GSE118553_Temporal_Cortex": 5,
+        "GSE125583_FG": 7
+      }
+    },
+    "union": {
+      "pooled_median_S": 0.647,
+      "cohort_median_S": {
+        "GSE33000_PFC": 0.582,
+        "GSE132903_MTG": 0.856,
+        "GSE118553_Temporal_Cortex": 0.793,
+        "GSE125583_FG": 0.613
+      },
+      "cohorts_ge_0.5": 4,
+      "n_genes_by_cohort": {
+        "GSE33000_PFC": 88,
+        "GSE132903_MTG": 87,
+        "GSE118553_Temporal_Cortex": 94,
+        "GSE125583_FG": 90
+      },
+      "n_assoc_by_cohort": {
+        "GSE33000_PFC": 77,
+        "GSE132903_MTG": 77,
+        "GSE118553_Temporal_Cortex": 69,
+        "GSE125583_FG": 75
+      }
+    }
+  },
+  "union_vs_background": {
+    "null_median": 0.652,
+    "null_q05_q95": [
+      0.602,
+      0.706
+    ],
+    "p_two_sided": 0.877
+  },
+  "verdict_primary": "inherit the axis",
+  "neff_regulators_median_S_by_cohort": {
+    "GSE118553_Temporal_Cortex": 0.517,
+    "GSE125583_FG": 0.701,
+    "GSE132903_MTG": 0.691,
+    "GSE33000_PFC": 0.396
+  },
+  "specificity": [
+    {
+      "set": "A",
+      "n_in_ref": 21,
+      "neuron": 4,
+      "glia": 4,
+      "nonspecific": 13,
+      "frac_specific": 0.381,
+      "null_median": 0.381,
+      "p_two_sided": 1.0,
+      "q_bh": 1.0
+    },
+    {
+      "set": "B",
+      "n_in_ref": 8,
+      "neuron": 3,
+      "glia": 1,
+      "nonspecific": 4,
+      "frac_specific": 0.5,
+      "null_median": 0.375,
+      "p_two_sided": 0.9697,
+      "q_bh": 1.0
+    },
+    {
+      "set": "C1",
+      "n_in_ref": 66,
+      "neuron": 4,
+      "glia": 26,
+      "nonspecific": 36,
+      "frac_specific": 0.455,
+      "null_median": 0.394,
+      "p_two_sided": 0.3849,
+      "q_bh": 0.7698
+    },
+    {
+      "set": "C2",
+      "n_in_ref": 8,
+      "neuron": 0,
+      "glia": 6,
+      "nonspecific": 2,
+      "frac_specific": 0.75,
+      "null_median": 0.375,
+      "p_two_sided": 0.0937,
+      "q_bh": 0.3748
+    },
+    {
+      "set": "union",
+      "n_in_ref": 100,
+      "neuron": 10,
+      "glia": 36,
+      "nonspecific": 54,
+      "frac_specific": 0.46,
+      "null_median": 0.4,
+      "p_two_sided": 0.2389
+    }
+  ]
+}

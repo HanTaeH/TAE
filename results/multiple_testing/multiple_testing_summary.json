@@ -1,8 +1,8 @@
 {
-  "n_tests": 2530,
+  "n_tests": 2536,
   "by_family": {
     "exploratory": {
-      "n": 2479,
+      "n": 2485,
       "n_adjusted_for_neuron": 126,
       "n_p05": 947,
       "n_q05_family": 697,

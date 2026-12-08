@@ -5,8 +5,8 @@ Neff et al. (2021) subtypes inherit the neuron–glia axis?
 
 ## Gene sets (read from the papers before any analysis)
 - Lüleci et al. (2026) Table 2, candidate drug-target genes common to MSBB and ROSMAP:
-  class A (21), class B (8), subtype C1 (67), subtype C2 (8). Primary set: the union (A ∪ B ∪ C1 ∪ C2).
-- Neff et al. (2021) key regulators as already used in seaad_regulators_copath_v11.py (13 genes): descriptive only.
+  class A (21), class B (8), subtype C1 (66), subtype C2 (8). Primary set: the union (A ∪ B ∪ C1 ∪ C2).
+- Neff et al. (2021) key regulators as already used in seaad_regulators_copath_v11.py (12 unique genes; "13" in the first version of this plan was a miscount, corrected after the run): descriptive only.
 - Background: the 3,067 genes of Human-GEM v1.11.0 (the network Lüleci et al. drew targets from),
   minus the target genes, the classifier genes and the marker genes.
 

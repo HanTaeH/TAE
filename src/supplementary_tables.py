@@ -379,7 +379,21 @@ def main() -> None:
         sheets["S35_seaad_within_subclass"] = pd.DataFrame(wrows)
         sheets["S35b_within_subclass_power"] = pd.DataFrame(prow)
 
+    # v17: downstream-consequence test (Luleci 2026 drug targets)
+    if (R / "downstream/downstream_per_cohort.csv").exists():
+        sheets["S36_downstream_targets"] = pd.read_csv(R / "downstream/downstream_per_cohort.csv")
+        sheets["S36b_downstream_per_gene"] = pd.read_csv(R / "downstream/downstream_per_gene.csv")
+        dr = jl("downstream/downstream_report.json")
+        sheets["S36c_downstream_summary"] = pd.DataFrame(
+            [{"item": k, "value": json.dumps(v)} for k, v in dr.items() if k != "specificity"] + [
+             {"item": "specificity_" + r["set"], "value": json.dumps(r)} for r in dr["specificity"]])
+
     titles = {
+        "S36": "Downstream consequence: drug-target genes nominated from the Neff subtypes (Luleci et al. 2026, Table 2) in AD samples "
+               "of the four independent cohorts: Spearman with the C-A score, partial Spearman adjusted for the neuron score and share "
+               "of the subtype association carried by the neuron score (S = 1 - partial^2/rho^2, genes with |rho| >= 0.1); union "
+               "against 1,000 Human-GEM background sets matched on expression and |rho| deciles; sheet b: per gene; sheet c: summary "
+               "and SEA-AD specificity class against expression-matched Human-GEM genes (10,000 draws, BH over four lists)",
         "S34": "Power for a small composition-independent component in the bulk cohorts: detection rate (with Monte Carlo SE) by share "
                "of C-A score variance for the neuron coupling and the share of C-A variance not explained by five cell scores, per cohort "
                "and pooled (Stouffer, unweighted and sqrt(n)-weighted; p capped at N/(N+1)); 400 random specificity-matched "
