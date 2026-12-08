@@ -117,6 +117,7 @@ python3 seaad_within_subclass.py --donors "$REF_DIR/donors" --cps "$REF_DIR/Glob
 python3 seaad_within_subclass.py --donors "$REF_DIR/donors_dfc_all" --cps "$REF_DIR/Global_and_Local_CPS.20260105.csv" --data "$DATA" --out "$OUT/seaad_within" --label DLPFC
 # figures (Fig. 1a and 2-5, S1, S3) and the literature flow (Fig. S2)
 python3 main_figures.py "$OUT" "$OUT/figures"
+python3 fig1a_design.py --out "$OUT/figures"   # v17: redrawn Fig. 1a (replaces the panel from main_figures.py)
 python3 prisma_plot.py "$OUT/literature/prisma_counts.json" "$OUT/figures/FigS2_prisma.png"
 # literature search: re-run screening only if the PubMed export is supplied (LIT); the coded tables are in results/literature
 if [ -n "${LIT:-}" ] && [ -f "$LIT/pubmed_search2_2026-11-17.txt" ]; then
@@ -128,6 +129,6 @@ fi
 python3 multiple_testing.py "$OUT"
 MS=${MS:-$(cd .. && pwd)/manuscript}
 mkdir -p "$OUT/manuscript"
-python3 manuscript_tokens.py --src "$MS/draft_v16_src_2026-12-01.md" --out "$OUT/manuscript/draft_v16.md" --ren "$OUT/supplementary/ren_v16.json" \
-  --extra "$MS/Supplementary_Note_v16_src_2026-12-01.md" "$OUT/manuscript/Supplementary_Note_v16.md"
-python3 supplementary_tables.py --res "$OUT" --ren "$OUT/supplementary/ren_v16.json" --out "$OUT/supplementary/Supplementary_Tables_v16.xlsx"
+python3 manuscript_tokens.py --src "$MS/draft_v17_src_2026-12-08.md" --out "$OUT/manuscript/draft_v17.md" --ren "$OUT/supplementary/ren_v17.json" \
+  --extra "$MS/Supplementary_Note_v17_src_2026-12-08.md" "$OUT/manuscript/Supplementary_Note_v17.md"
+python3 supplementary_tables.py --res "$OUT" --ren "$OUT/supplementary/ren_v17.json" --out "$OUT/supplementary/Supplementary_Tables_v17.xlsx"
